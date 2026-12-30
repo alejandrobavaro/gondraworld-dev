@@ -1,0 +1,2240 @@
+{
+  "categorias": [
+    {
+      "id": "tiendas",
+      "numero": "01",
+      "titulo": "Tiendas y comercios",
+      "icono": "bi-shop",
+      "proyectos": [
+        {
+          "nombre": "Sistema de Gestión para Comercios",
+          "logo": "/img/02-logos/claro/sistema-comercios.png",
+          "descripcion": "Sistema de gestión para verdulerías, almacenes, polirrubros y ferreterías: tienda online con pedido por WhatsApp y panel con caja por turnos y arqueo, precios con margen y carteles, stock, compras y proveedores, merma, etiquetas de balanza y usuarios con roles. Un mismo motor con un perfil por comercio.",
+          "tech": "React, Express, Mercado Pago, Vite, PostgreSQL",
+          "fecha": "2026",
+          "proximamente": true,
+          "logoAnterior": "/img/02-logos/sin-fondo/sistema-comercios.png"
+        },
+        {
+          "nombre": "Sistema para Comercios · Vidriera",
+          "logo": "/img/02-logos/claro/sistema-comercios-vidriera.png",
+          "descripcion": "La web que vende el sistema de gestión: se elige el rubro (ferretería, almacén, verdulería, polirrubro, bazar, pastelería, vivero o usados) y se prueba su demo, con las tiendas ya armadas con el sistema, los precios por módulo y el contacto.",
+          "tech": "React, Express, Mercado Pago, Vite",
+          "fecha": "2026",
+          "proximamente": true,
+          "logoAnterior": "/img/02-logos/sin-fondo/sistema-comercios-vidriera.png"
+        },
+        {
+          "nombre": "Mundo Libros Digitales",
+          "url": "https://mundolibrosdigitales.com.ar/",
+          "logo": "/img/02-logos/logotiedalibrosdigitales.webp",
+          "descripcion": "Tienda online de libros digitales: el cliente paga con Mercado Pago y recibe el libro por mail al instante. Tiene su cuenta para ver sus compras, y la tienda, un panel para administrar todo.",
+          "tech": "React, Express, Mercado Pago, Node.js",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Lina Bazar",
+          "url": "https://tiendalinabazar.netlify.app/",
+          "logo": "/img/02-logos/logolinatiendabazar.webp",
+          "descripcion": "Bazar online de decoración y regalos con catálogo por categorías, productos destacados y carrito de compra. Vende las 24 horas.",
+          "tech": "React, Express, Mercado Pago, Vite, PostgreSQL",
+          "fecha": "2024",
+          "proximamente": true,
+          "vistaPrevia": "tiendalinabazar-netlify-app"
+        },
+        {
+          "nombre": "La Feria — Usados Seleccionados",
+          "url": "https://tiendaferiausados.netlify.app/",
+          "logo": "/img/02-logos/logoferiusados.webp",
+          "descripcion": "Compra y venta de usados entre particulares: publicaciones, búsqueda por categoría y contacto directo entre vendedor y comprador.",
+          "tech": "React, Express, Mercado Pago, Vite, PostgreSQL",
+          "fecha": "2024",
+          "proximamente": true,
+          "vistaPrevia": "tiendaferiausados-netlify-app"
+        },
+        {
+          "nombre": "Polirubro Don Juan",
+          "url": "https://tiendapolirubrodonjuan.netlify.app/",
+          "logo": "/img/02-logos/logopolirubrodonjuan3.webp",
+          "descripcion": "Catálogo y gestión para polirrubros: productos por categoría, control de stock y precios. Todo el surtido del negocio en un solo lugar.",
+          "tech": "React, Express, Mercado Pago, Vite, PostgreSQL",
+          "fecha": "2026",
+          "proximamente": true,
+          "vistaPrevia": "tiendapolirubrodonjuan-netlify-app"
+        },
+        {
+          "nombre": "Deira",
+          "url": "https://tiendadeiracarteras.netlify.app/",
+          "logo": "/img/02-logos/logodeira.webp",
+          "descripcion": "Tienda de carteras y accesorios con opción de personalización, galería de productos y carrito, con una estética elegante que acompaña a la marca.",
+          "tech": "React, Express, Mercado Pago, Vite, PostgreSQL",
+          "fecha": "2024",
+          "proximamente": true,
+          "vistaPrevia": "tiendadeiracarteras-netlify-app"
+        },
+        {
+          "nombre": "Tejidos con Amor",
+          "url": "https://tejidosconamor-crochet.netlify.app/",
+          "logo": "/img/02-logos/claro/tejidosconamor.png",
+          "descripcion": "Tienda de crochet hecho a mano con estética de revista: colecciones para bebé, amigurumis y hogar, un taller de ideas con paso a paso de tejido, costura y restauración, servicios de arreglos y pedido directo por WhatsApp.",
+          "tech": "React, Express, Mercado Pago, Vite, PostgreSQL",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-tejidosconamor.png"
+        },
+        {
+          "nombre": "Picado",
+          "url": "https://picado-deportes.netlify.app/",
+          "logo": "/img/02-logos/sin-fondo/picado.png",
+          "descripcion": "Tienda online de ropa y artículos deportivos para fútbol, pádel, tenis y running: catálogo con filtros y talles, carrito y pedido por WhatsApp con el detalle y el total ya escritos, más una sección para equipos que encargan camisetas por cantidad.",
+          "tech": "React, Vite, SCSS",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-picado.jpg"
+        },
+        {
+          "nombre": "Las Plantitas de Elina",
+          "url": "https://tiendaplantitasdeelina.netlify.app/",
+          "logo": "/img/02-logos/logolasplantitasdeelina.webp",
+          "descripcion": "Vivero online con catálogo de plantas, guía de cuidados de cada especie y carrito de compra.",
+          "tech": "React, Express, Mercado Pago, Vite, PostgreSQL",
+          "fecha": "2025",
+          "proximamente": true,
+          "vistaPrevia": "tiendaplantitasdeelina-netlify-app"
+        },
+        {
+          "nombre": "La Huerta de las Mellis",
+          "url": "https://lahuertadelasmellis.com.ar/",
+          "logo": "/img/02-logos/original/la-huerta-de-las-mellis.png",
+          "descripcion": "Verdulería, frutería y dietética de Mar del Plata: catálogo de frutas y verduras seleccionadas cada mañana, sucursales con su horario, envío a domicilio en el día y pedido directo por WhatsApp.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-tienda-lahuerta.webp"
+        },
+        {
+          "nombre": "Corralón Bloquera JM",
+          "url": "",
+          "logo": "/img/02-logos/logogondraworld1.webp",
+          "descripcion": "Página comercial de Bloquera JM, S.A. (Venezuela), empresa de venta al por mayor y al detalle de materiales para la construcción. La hizo Fabiola Lutrario, del equipo de Gondra World Dev. Ya no está en línea.",
+          "tech": "",
+          "fecha": "2019",
+          "proximamente": true
+        }
+      ]
+    },
+    {
+      "id": "puchulita",
+      "numero": "02",
+      "titulo": "Puchulita · Mundo infantil",
+      "icono": "bi-balloon-heart",
+      "proyectos": [
+        {
+          "nombre": "Puchulita",
+          "url": "https://tiendapuchulitamusicalinfantil.netlify.app/",
+          "logo": "/img/02-logos/original/puchulita.png",
+          "descripcion": "Tienda online de instrumentos musicales infantiles con catálogo por edad, carrito y pago online. Colorida y amigable, pensada para que comprar sea tan divertido como tocar.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "logoAnterior": "/img/02-logos/logopuchulita.webp",
+          "proximamente": true,
+          "vistaPrevia": "tiendapuchulitamusicalinfantil-netlify-app"
+        },
+        {
+          "nombre": "Puchulita Juegos Infantiles",
+          "url": "https://puchulita-juegos-infantiles.netlify.app/",
+          "logo": "/img/02-logos/armados/puchulita-juegos-infantiles.png",
+          "descripcion": "Parque de juegos para chicas y chicos de 2 a 8 años: memoria, números, letras, música, formas, emociones y acertijos. Cada juego dice qué practica, se adapta a la edad y anda sin internet.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/con-texto/puchulita-juegos.png",
+          "proximamente": true,
+          "vistaPrevia": "puchulita-juegos-infantiles-netlify-app"
+        },
+        {
+          "nombre": "Puchulita Libros Infantiles",
+          "url": "https://puchulita-libros-infantiles.netlify.app/",
+          "logo": "/img/02-logos/armados/puchulita-libros-infantiles.png",
+          "descripcion": "14 cuentos ilustrados para chicas y chicos de 2 a 8 años: se leen en voz alta, tienen retos de colores y letras, y el lector elige el final. Andan sin internet.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/con-texto/puchulita-libros.png",
+          "proximamente": true,
+          "vistaPrevia": "puchulita-libros-infantiles-netlify-app"
+        },
+        {
+          "nombre": "Chulus Games",
+          "url": "https://chulusgames.netlify.app/",
+          "logo": "/img/02-logos/logochulusgames.webp",
+          "descripcion": "Plataforma de minijuegos casuales para jugar al instante. Diversión rápida y variada, sin descargas ni instalaciones.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true,
+          "vistaPrevia": "chulusgames-netlify-app"
+        }
+      ]
+    },
+    {
+      "id": "tiendas-musica",
+      "numero": "03",
+      "titulo": "Tiendas de música",
+      "icono": "bi-music-note-beamed",
+      "proyectos": [
+        {
+          "nombre": "Instrumentos Musicales",
+          "url": "https://tiendainstrumentosmusicales.netlify.app/",
+          "logo": "/img/02-logos/logo-tienda-instrumentos.png",
+          "descripcion": "Tienda online de instrumentos musicales y accesorios.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true,
+          "vistaPrevia": "tiendainstrumentosmusicales-netlify-app"
+        },
+        {
+          "nombre": "PistasMagic",
+          "url": "https://tiendapistasmusicales.netlify.app/",
+          "logo": "/img/02-logos/logo-tienda-pistasmagic.png",
+          "descripcion": "Miles de pistas, karaokes, multipistas (cada instrumento por separado) y MIDIs para cantantes y músicos: cumbia, cuarteto, tango, rock nacional, baladas, bandas sonoras, infantil y más.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true,
+          "vistaPrevia": "tiendapistasmusicales-netlify-app"
+        },
+        {
+          "nombre": "Enganchados para Fiestas",
+          "url": "https://tiendaenganchadosdj.netlify.app/",
+          "logo": "/img/02-logos/logo-tienda-enganchados.png",
+          "descripcion": "Mixes enganchados descargables para fiestas, eventos y DJs: cumbia, cuarteto, retro, pop y más. Listos para poner y bailar sin cortes.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true,
+          "vistaPrevia": "tiendaenganchadosdj-netlify-app"
+        },
+        {
+          "nombre": "SoundBank",
+          "url": "https://tiendasonidosparacine.netlify.app/",
+          "logo": "/img/02-logos/logo-tienda-soundbank.png",
+          "descripcion": "Biblioteca de loops, bases rítmicas, baterías, presets y proyectos para producción musical: cumbia, cuarteto, reggaetón, salsa y más. Para músicos y productores.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true,
+          "vistaPrevia": "tiendasonidosparacine-netlify-app"
+        }
+      ]
+    },
+    {
+      "id": "gastronomia",
+      "numero": "04",
+      "titulo": "Gastronomía",
+      "icono": "bi-cup-hot",
+      "corto": "Gastronomía",
+      "proyectos": [
+        {
+          "nombre": "Casa del Mar",
+          "url": "https://casadelmar.com.ar/",
+          "logo": "/img/02-logos/logo-casa-del-mar-2.webp",
+          "descripcion": "Sitio para un salón de eventos frente al mar: galería del salón, servicios, capacidad y formulario de reserva, pensado para cerrar fechas.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "90s Bar",
+          "url": "https://90sbar.netlify.app/",
+          "logo": "/img/02-logos/sin-fondo/90sbar.png",
+          "descripcion": "Web para un bar temático de los 90: carta, ambiente, eventos y reservas, con una estética retro que invita a ir.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "logoAnterior": "/img/02-logos/logo90sbar.webp"
+        },
+        {
+          "nombre": "Pirula Tequeños",
+          "url": "https://pirulatequenos.netlify.app/",
+          "logo": "/img/02-logos/logotequenospirula2.webp",
+          "descripcion": "Delivery de tequeños artesanales con catálogo, combos y pedido directo por WhatsApp. Antojo resuelto en pocos clics.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Menú QR",
+          "url": "https://sistemaqrmenurpedidos.netlify.app/",
+          "logo": "/img/02-logos/sistemaqrmenurpedidos1.webp",
+          "descripcion": "Un QR para tu negocio: carta digital, reseñas de Google, WiFi, tarjeta digital, catálogo, pedidos en mesa y eventos. El pedido entra a cocina ya identificado por mesa, y todo se actualiza sin reimprimir.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Only Tortas",
+          "url": "https://onlytortas.netlify.app/",
+          "logo": "/img/02-logos/logo-only-tortas.webp",
+          "descripcion": "Tienda online de tortas personalizadas con catálogo de diseños, armado del pedido a medida y contacto directo. Pensada para endulzar cada celebración y cerrar encargos sin vueltas.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true
+        },
+        {
+          "nombre": "Mostrador",
+          "url": "https://mostrador-gastronomico.netlify.app/",
+          "logo": "/img/02-logos/logo-gastro-mostrador.png",
+          "descripcion": "Sistema de gestión para bares y restaurantes: el mozo toma el pedido en el celular, la comanda aparece sola en la cocina y la caja cobra y divide la cuenta. Descuenta el stock según la receta de cada plato, avisa qué hay que comprar, y lleva gastos, proveedores, cuentas corrientes y facturación. Sirve igual para un local con mesas que para un carrito de eventos.",
+          "tech": "React, Express, Node.js, SSE",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Strachatella",
+          "url": "https://strachatella-helados.netlify.app/",
+          "logo": "/img/02-logos/logo-gastro-strachatella.png",
+          "descripcion": "Carrito de helado artesanal para casamientos y fiestas. Sitio con los sabores, cómo funciona el servicio en el evento y formulario de consulta con la fecha. La gestión de los eventos va por Mostrador.",
+          "tech": "React, Vite",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Recetas VS",
+          "url": "",
+          "logo": "/img/02-logos/con-texto/recetas-vs.png",
+          "descripcion": "Una biblioteca de recetas donde cada plato tiene varias versiones, enviadas por la gente, para comparar y elegir.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true,
+          "logoAnterior": "/img/02-logos/logo-recetas-vs.svg"
+        }
+      ]
+    },
+    {
+      "id": "eventos",
+      "numero": "05",
+      "titulo": "Eventos y Celebraciones",
+      "icono": "bi-balloon-heart",
+      "corto": "Eventos",
+      "proyectos": [
+        {
+          "nombre": "Cosmocam",
+          "url": "https://cabinafotograficacosmocam.netlify.app/",
+          "logo": "/img/02-logos/logocosmocam.webp",
+          "descripcion": "Cabina fotográfica para eventos con foto al instante, filtros divertidos e impresión en el momento. Los invitados se llevan la foto y la comparten en sus redes.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Nos Casamos",
+          "url": "https://noscasamos-aleyfabi.netlify.app/",
+          "logo": "/img/02-logos/logonoscasamos.webp",
+          "descripcion": "Web de casamiento completa: historia de la pareja, galería, cronograma del gran día, ubicación con mapa y confirmación de asistencia online. Todo lo que los invitados necesitan, en un solo lugar elegante.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Heyou",
+          "url": "https://heyoueventos.netlify.app/",
+          "logo": "/img/02-logos/logoheyoueventos.webp",
+          "descripcion": "Gestión de eventos sociales y corporativos: invitados, proveedores y cronograma desde un panel simple.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Mensajes en Pantalla",
+          "url": "https://msjspantallaeventos.netlify.app/",
+          "logo": "/img/02-logos/logomsjpantallaeventos.webp",
+          "descripcion": "Sistema para mostrar saludos y mensajes de los invitados en vivo en la pantalla del evento. Moderá y proyectá en segundos para que la fiesta sea más participativa y memorable.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Celebra",
+          "url": "https://celebra-eventos.netlify.app/",
+          "logo": "/img/02-logos/logo-celebra.svg",
+          "descripcion": "Plataforma para organizar un evento de punta a punta: cada invitado entra con su código, confirma si viene, elige menú y ve en qué mesa está. Con panel para los organizadores, planes y cobro. Le saca de encima al salón la parte más pesada, que es perseguir confirmaciones.",
+          "tech": "React, Supabase, PostgreSQL",
+          "fecha": "2026",
+          "reemplaza": {
+            "nota": "Antes esto eran cuatro webs sueltas, una por tarea. Hoy son secciones del panel de Celebra: los mismos servicios, sin cuatro links ni cuatro claves.",
+            "items": [
+              {
+                "nombre": "Lista de tareas",
+                "donde": "Panel › Tareas",
+                "detalle": "Checklist del evento por etapa, con responsable y fecha límite en cada punto. Se llega al gran día sin olvidos."
+              },
+              {
+                "nombre": "Asignación de mesas",
+                "donde": "Panel › Mesas",
+                "detalle": "El plano del salón armado arrastrando invitados, con control de capacidad por mesa."
+              },
+              {
+                "nombre": "Tarjetas de invitación",
+                "donde": "Panel › Tarjetas",
+                "detalle": "Invitaciones digitales personalizadas, con QR propio por invitado, listas para mandar por WhatsApp."
+              },
+              {
+                "nombre": "Confirmar asistencia",
+                "donde": "Panel › Invitados",
+                "detalle": "RSVP online: el invitado confirma desde el link, elige menú y el conteo se actualiza solo."
+              }
+            ]
+          }
+        },
+        {
+          "nombre": "Salón Manager",
+          "url": "https://salonmanager-casadelmar.netlify.app/",
+          "logo": "/img/02-logos/logo-salon-manager.svg",
+          "descripcion": "Gestión completa para un salón de eventos: agenda, clientes, reservas, presupuestos, armado de mesas, comisiones de vendedores, facturación y auditoría de quién tocó qué. Cada usuario entra con su clave, guardada de forma segura.",
+          "tech": "React, Express, Node.js, JWT, bcrypt",
+          "fecha": "2026",
+          "reemplaza": {
+            "nota": "El módulo Coordinación absorbió las webs sueltas que antes resolvían cada parte por separado. El salón manda un QR y el cliente organiza su evento solo.",
+            "items": [
+              {
+                "nombre": "Asignación de mesas",
+                "donde": "Coordinación › Mesas",
+                "detalle": "Armado del plano de mesas del salón, con capacidad y ubicación de cada invitado."
+              },
+              {
+                "nombre": "Tarjetas de invitación",
+                "donde": "Coordinación › Tarjetas",
+                "detalle": "Invitaciones digitales con el QR de acceso de cada invitado."
+              },
+              {
+                "nombre": "Confirmar asistencia",
+                "donde": "Coordinación › Invitados",
+                "detalle": "Confirmaciones y menús que entran solos, sin llamados ni planillas."
+              }
+            ]
+          }
+        },
+        {
+          "nombre": "QR Social",
+          "url": "https://qrsocial.netlify.app/",
+          "logo": "/img/02-logos/logoqrsocial11a.webp",
+          "descripcion": "Tarjeta de presentación digital con un QR que reúne todas tus redes y contactos en un solo perfil. Ideal para conocer gente en eventos: compartís tus datos al instante.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Web interactiva Kinect",
+          "url": "",
+          "logo": "/img/02-logos/armados/web-interactiva-kinect.png",
+          "descripcion": "Web interactiva con Kinect 360 y visuales animadas para eventos. Proyecto en camino: todavía no está publicado.",
+          "tech": "",
+          "proximamente": true
+        }
+      ]
+    },
+    {
+      "id": "diseno-marketing",
+      "numero": "06",
+      "titulo": "Diseño, marketing y redes",
+      "icono": "bi-palette",
+      "proyectos": [
+        {
+          "nombre": "Silvana Mattioli",
+          "url": "https://silvana-mattioli-diseno.netlify.app/",
+          "logo": "/img/02-logos/claro/silvana-mattioli-puntos.png",
+          "descripcion": "Diseño gráfico y ambientación de eventos en Mar del Plata: invitaciones, cartelería, fondos para fotos y detalles de mesa, con un estudio para gestionar cada evento y un portal para sus clientas.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/sin-fondo/silvana-mattioli-puntos-tinta.png"
+        },
+        {
+          "nombre": "Juli · Community Manager",
+          "url": "https://julicm.com.ar/",
+          "logo": "/img/02-logos/sin-fondo/juli-claro.png",
+          "descripcion": "Web para una community manager de Mar del Plata: paquetes con precio y Mercado Pago, sus reels, blog de consejos, chatbot con más de 200 respuestas, autochequeo y test de paquetes, SEO local y un sistema interno con portal de aprobación para sus clientes.",
+          "tech": "React, Vite, Node",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logojulicommunity.webp"
+        },
+        {
+          "nombre": "Fabiola Lutrario · Web personal",
+          "url": "",
+          "logo": "/img/02-logos/logogondraworld1.webp",
+          "descripcion": "Web personal de Fabiola Lutrario, programadora del equipo de Gondra World Dev: su presentación, sus proyectos (Bloquera JM, CONTPRO y PlusSystem), el CV para bajar y contacto por WhatsApp y mail. Es de 2021 y hoy no está en línea.",
+          "tech": "HTML, CSS, Bootstrap, jQuery, PHP",
+          "fecha": "2021",
+          "proximamente": true
+        }
+      ]
+    },
+    {
+      "id": "consorcios",
+      "numero": "07",
+      "titulo": "Consorcios y edificios",
+      "icono": "bi-buildings",
+      "proyectos": [
+        {
+          "nombre": "Grupo Administración Bavaro",
+          "url": "https://oficesistemawebadmbavaropagina.netlify.app/",
+          "logo": "/img/02-logos/con-texto/administracion-gaba.png",
+          "descripcion": "La página institucional de la administración de consorcios: quiénes son, qué servicios prestan y cómo contactarlos. Es la puerta de entrada al resto de los sistemas de la oficina.",
+          "tech": "React, Vite, SCSS",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logogrupoadministracionbavaro.webp"
+        },
+        {
+          "nombre": "Expensas",
+          "url": "https://expensasconsorciosadm.netlify.app/",
+          "logo": "/img/02-logos/logoexpensasconsorciosadm.webp",
+          "descripcion": "Liquidación de expensas para consorcios: carga de gastos, prorrateo por coeficiente, emisión de recibos y resúmenes de cuenta, y consulta histórica por unidad funcional. El sistema más grande de la oficina, con más de 150 pantallas.",
+          "tech": "React, Vite, SCSS",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Asambleas",
+          "url": "https://asambleasvotaciones.netlify.app/",
+          "logo": "/img/02-logos/logo-oficina-asambleas.png",
+          "descripcion": "Asambleas de consorcio de principio a fin: convocatoria, registro de asistentes, votación por porcentaje de copropiedad y cómputo automático del quórum. Cada voto pesa lo que dice el reglamento, sin cuentas a mano.",
+          "tech": "React, Vite, Firebase",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Datos Rápidos",
+          "url": "https://datosrapidosconsorcios.netlify.app/",
+          "logo": "/img/02-logos/logo-oficina-datos-rapidos.png",
+          "descripcion": "El buscador que usa la oficina todos los días: padrón de unidades, datos de cada consorcio, reglamentos y documentación a mano en dos clics. Pensado para responder una consulta mientras el propietario espera en el teléfono.",
+          "tech": "React, Vite",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Atención GABA",
+          "url": "https://atenciongaba.netlify.app/",
+          "logo": "/img/02-logos/con-texto/atencion-gaba.png",
+          "descripcion": "La mesa de entrada del consorcio: recibe las consultas de los consorcistas, responde lo que puede, deriva lo demás a quien corresponde y agenda turnos. En construcción, de uso interno de la administración.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-atenciongaba.svg"
+        },
+        {
+          "nombre": "Pagos Online",
+          "url": "https://pagosonlineserviciosimpuestos.netlify.app/",
+          "logo": "/img/02-logos/logo-oficina-pagos-online.png",
+          "descripcion": "Pago de servicios e impuestos de los consorcios: padrón de cuentas por edificio, vencimientos del mes y el código de pago de cada boleta. Para no perseguir facturas los días 10 de cada mes.",
+          "tech": "React, Vite",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Turnos de Reuniones",
+          "url": "https://turnosreunionesadm.netlify.app/",
+          "logo": "/img/02-logos/logo-oficina-turnos-reuniones.png",
+          "descripcion": "Agenda de reuniones de la administración: turnos con propietarios, consejos y proveedores, con recordatorios y vista por día y por semana.",
+          "tech": "React, Vite",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Gestión de Edificios",
+          "url": "https://gestionedificiostimbreqr.netlify.app/",
+          "logo": "/img/02-logos/claro/gestion-de-edificios.png",
+          "descripcion": "Administración edificio por edificio: unidades, consejo de administración, personal, proveedores y el historial de cada torre. La ficha completa de cada consorcio, siempre actualizada.",
+          "tech": "React, Vite, SCSS",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-oficina-gestion-edificios.png"
+        },
+        {
+          "nombre": "Puerta de Entrada",
+          "url": "https://puertaentradaedificios.netlify.app/",
+          "logo": "/img/02-logos/claro/puerta-de-entrada.png",
+          "descripcion": "Pantalla de acceso para la entrada de un edificio: directorio de unidades, llamado al departamento y registro de visitas. Reemplaza el tablero de timbres de toda la vida.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-oficina-puerta-entrada.png"
+        },
+        {
+          "nombre": "Timbre por QR",
+          "url": "https://timbreqredificios.netlify.app/",
+          "logo": "/img/02-logos/armados/timbre-por-qr.png",
+          "descripcion": "Timbre sin tablero: cada unidad tiene su código QR y el visitante lo escanea con el teléfono para avisar que llegó. Sin cables, sin llaves y sin botones que se rompan.",
+          "tech": "React, Vite, QR",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-oficina-timbre-qr.png"
+        },
+        {
+          "nombre": "Picaporte",
+          "url": "https://picaporte-edificios.netlify.app/",
+          "logo": "/img/02-logos/con-texto/picaporte.png",
+          "descripcion": "Control de acceso y portería para edificios: el residente invita y manda un QR por WhatsApp, la portería lo escanea, y si alguien llega sin invitación el residente responde desde el celular. Con libro de guardia.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-picaporte-edificios.png"
+        },
+        {
+          "nombre": "Tranquera",
+          "url": "https://tranquera-ingreso-barrios.netlify.app/",
+          "logo": "/img/02-logos/con-texto/tranquera.png",
+          "descripcion": "Control de ingreso para barrios privados y countries: el propietario invita con un QR por WhatsApp, la guardia lo escanea y da ingreso con un toque. Libro de guardia y quién está adentro.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-tranquera-ingreso-barrios.png"
+        },
+        {
+          "nombre": "Pagos a Gremios",
+          "url": "https://pagosagremioscqsystem.netlify.app/",
+          "logo": "/img/02-logos/claro/pagos-a-gremios.png",
+          "descripcion": "Pagos con cheques y transferencias a gremios y proveedores: chequeras, cuentas, beneficiarios y el seguimiento de cada pago hasta que se acredita. Con validación de CBU antes de emitir.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-oficina-pagos-gremios.png"
+        },
+        {
+          "nombre": "Red de Gremios",
+          "url": "https://redsocialgremios.netlify.app/",
+          "logo": "/img/02-logos/logo-oficina-red-gremios.png",
+          "descripcion": "Directorio de gremios y oficios para el hogar: plomeros, electricistas, gasistas y más, con su especialidad, zona y contacto. La agenda de confianza de la administración, abierta para consultar.",
+          "tech": "React, Vite",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "id": "inmobiliaria",
+      "numero": "08",
+      "titulo": "Inmobiliaria y alquileres",
+      "icono": "bi-house-door",
+      "proyectos": [
+        {
+          "nombre": "Inmo System",
+          "url": "https://inmosysteminmobiliaria.netlify.app/",
+          "logo": "/img/02-logos/logoinmosystem3.webp",
+          "descripcion": "Gestión inmobiliaria completa: propiedades en alquiler y en venta, contratos con sus actualizaciones, inquilinos, propietarios y cálculo de comisiones. Todo el circuito de una inmobiliaria en un solo lugar.",
+          "tech": "React, Vite, SCSS",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Contratos de Temporada",
+          "url": "https://contratostemporada.netlify.app/",
+          "logo": "/img/02-logos/con-texto/contratos-temporada.png",
+          "descripcion": "Arma el contrato de locación por temporada con los importes en letras, el inventario incluido y controles que evitan los errores de siempre. Los datos no salen de la oficina.",
+          "tech": "React",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-contratostemporada.png"
+        }
+      ]
+    },
+    {
+      "id": "finanzas",
+      "numero": "09",
+      "titulo": "Finanzas y contabilidad",
+      "icono": "bi-cash-coin",
+      "proyectos": [
+        {
+          "nombre": "ContaSystem",
+          "url": "https://contasystemcontadores.netlify.app/",
+          "logo": "/img/02-logos/logo-oficina-contasystem.png",
+          "descripcion": "Agenda contable para estudios: clientes con su CUIT y condición fiscal, vencimientos impositivos del mes y seguimiento de la facturación de cada uno. Para que ningún vencimiento se pase de largo.",
+          "tech": "React, Vite",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Facturación ARCA",
+          "url": "https://facturacionarca.netlify.app/",
+          "logo": "/img/02-logos/logo-oficina-facturacion-arca.png",
+          "descripcion": "Facturación electrónica conectada a ARCA (ex AFIP): honorarios de consorcios y recibos de alquiler, con el CAE pedido de verdad, el código QR que exige ARCA y aviso de tope de monotributo. La facturación de todo un mes en una pantalla.",
+          "tech": "React, Vite, WSAA/WSFE, Node.js",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Mis Gastos",
+          "url": "https://oficesistemamisgastosintegrales.netlify.app/",
+          "logo": "/img/02-logos/logomisgastosintegrales.webp",
+          "descripcion": "Control integral de gastos e ingresos de la administración: comprobantes que se leen solos desde la foto o el escaneo, gastos por consorcio y por rubro, propiedades, alquileres y tickets de reparación. El sistema del que nacieron varios de los demás.",
+          "tech": "React, Vite, OCR, XLSX",
+          "fecha": "2026",
+          "proximamente": true,
+          "vistaPrevia": "oficesistemamisgastosintegrales-netlify-app"
+        },
+        {
+          "nombre": "Mis Ingresos",
+          "url": "https://misingresosintegrales-porfolio.netlify.app/",
+          "logo": "/img/02-logos/logomisingresos.webp",
+          "descripcion": "Registro y seguimiento de ingresos con totales y categorías. Complementa el control de gastos para tener tus finanzas siempre claras.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true
+        },
+        {
+          "nombre": "Cuentas Claras",
+          "url": "https://cuentas-claras-gondra.netlify.app/",
+          "logo": "/img/02-logos/con-texto/cuentas-claras.png",
+          "descripcion": "Dividí los gastos de un viaje, un asado o la casa sin vueltas: cada uno carga lo que pagó y el sistema dice quién le debe a quién. Tiene vaquita (pozo común), lectura del ticket con la cámara, gastos en dólares, carga sin señal, gráfico de en qué se fue la plata, cierre en PDF y planilla, e importación desde Splitwise.",
+          "tech": "React, Vite, Netlify, Tesseract.js (OCR), Web Push",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-cuentas-claras.webp"
+        },
+        {
+          "nombre": "Dolar Chito",
+          "url": "https://dolarchito.netlify.app/",
+          "logo": "/img/02-logos/logodolarchito.webp",
+          "descripcion": "Cotización del dólar en tiempo real con conversor de monedas. Consultá el valor del día al instante, simple y al grano.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Finanzas e Inversiones",
+          "url": "https://finanzasplazosfijos.netlify.app/",
+          "logo": "/img/02-logos/con-texto/finanzas-inversiones.png",
+          "descripcion": "Para documentar inversiones y seguir el mercado: avisa los vencimientos de plazos fijos, compara las tasas de más de treinta bancos, muestra el dólar en todas sus formas y explica cada instrumento.",
+          "tech": "React",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "id": "herramientas",
+      "numero": "10",
+      "titulo": "Herramientas de oficina",
+      "icono": "bi-tools",
+      "proyectos": [
+        {
+          "nombre": "Útiles Oficina",
+          "url": "https://oficeutilesutilesoficina.netlify.app/",
+          "logo": "/img/02-logos/logoutilesoficina.webp",
+          "descripcion": "La caja de herramientas del día a día: calculadoras, conversores, plantillas y utilidades chicas que en una oficina se usan cien veces y nunca están donde uno las busca.",
+          "tech": "React, Vite",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Tareas en Proceso",
+          "url": "https://tareasenproceso.netlify.app/",
+          "logo": "/img/02-logos/sin-fondo/tareas-en-proceso.png",
+          "descripcion": "Gestor de tareas y proyectos personales en un tablero por columnas (por hacer, en proceso, hecho). El avance se ve de un vistazo.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true,
+          "logoAnterior": "/img/02-logos/logotareasenproceso.webp"
+        },
+        {
+          "nombre": "Mini Notas",
+          "url": "https://mininotas.netlify.app/",
+          "logo": "/img/02-logos/logomininotas.webp",
+          "descripcion": "Bloc de notas minimalista que guarda tus apuntes al instante en el navegador. Rápido, simple y siempre a mano.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true
+        },
+        {
+          "nombre": "Temporizador",
+          "url": "https://temporizadordetareas.netlify.app/",
+          "logo": "/img/02-logos/logotemporizadordetareas.webp",
+          "descripcion": "Temporizador con técnica Pomodoro: ciclos de trabajo y descanso configurables para mantener el foco. Más productividad y menos distracciones.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true
+        },
+        {
+          "nombre": "Calculadora Retro",
+          "url": "https://calculadoraretro.netlify.app/",
+          "logo": "/img/02-logos/logocalculadoraretro.webp",
+          "descripcion": "Calculadora web con estética vintage y funciones básicas. Una herramienta simple y con onda retro para el día a día.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true
+        },
+        {
+          "nombre": "PlusSystem",
+          "url": "",
+          "logo": "/img/02-logos/logogondraworld1.webp",
+          "descripcion": "Software administrativo para una empresa de servicio técnico de computadoras e impresoras: ordena la información del negocio en un solo sistema. Lo empezó Fabiola Lutrario, del equipo de Gondra World Dev, en 2021; no está publicado.",
+          "tech": "",
+          "fecha": "2021",
+          "proximamente": true
+        }
+      ]
+    },
+    {
+      "id": "automotor",
+      "numero": "11",
+      "titulo": "Automotor y Talleres",
+      "icono": "bi-car-front",
+      "corto": "Automotor",
+      "proyectos": [
+        {
+          "nombre": "Auto Ventas",
+          "url": "https://auto-ventas-system.netlify.app/",
+          "logo": "/img/02-logos/logo-auto-ventas-system-1a-largo.webp",
+          "descripcion": "Sistema para concesionarias: catálogo de vehículos con fichas detalladas, fotos, control de stock y seguimiento de ventas.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true
+        },
+        {
+          "nombre": "Taller Mecánico",
+          "url": "https://taller-mecanico-system.netlify.app/",
+          "logo": "/img/02-logos/logo-taller-mecanico-system-1.webp",
+          "descripcion": "Gestión de taller mecánico: turnos, órdenes de trabajo, clientes y vehículos con su historial completo.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true
+        },
+        {
+          "nombre": "El Taller de Emilio",
+          "url": "https://tiendatallerdeemilio.netlify.app/",
+          "logo": "/img/02-logos/logotalleremilio.webp",
+          "descripcion": "Sitio de carpintería a medida con galería de trabajos, servicios y presupuesto por contacto. Mostrá el oficio con orgullo y conseguí más encargos.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true,
+          "vistaPrevia": "tiendatallerdeemilio-netlify-app"
+        },
+        {
+          "nombre": "Cocheras Controler",
+          "url": "https://cocheras-controler.netlify.app/",
+          "logo": "/img/02-logos/logo-cocheras-controler.webp",
+          "descripcion": "Ticket con código al entrar, cobro por tiempo, y la barrera que abre sola cuando está pago. Efectivo, tarjetas y Mercado Pago, con caja, gastos y cierre del día.",
+          "tech": "Node.js, JavaScript",
+          "fecha": "2026",
+          "proximamente": true
+        }
+      ]
+    },
+    {
+      "id": "turnos",
+      "numero": "12",
+      "titulo": "Turnos y reservas",
+      "icono": "bi-calendar-check",
+      "corto": "Turnos",
+      "proyectos": [
+        {
+          "nombre": "Turnos Banco",
+          "url": "https://sistematurnosbancos.netlify.app/",
+          "logo": "/img/02-logos/logosistematurnosbancarios3.webp",
+          "descripcion": "Sistema de turnos para bancos: pantalla de llamado, mostrador y despacho por número. Pensado para una sala de espera con pantalla a la vista.",
+          "tech": "React, Vite",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Staff Service",
+          "url": "https://staffserviceparaelhogar.netlify.app/",
+          "logo": "/img/02-logos/logostaffserviceparaelhogar.webp",
+          "descripcion": "Plataforma de servicios para el hogar que conecta clientes con profesionales por rubro y zona. Pedí, compará y contratá de forma rápida y confiable.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true
+        },
+        {
+          "nombre": "Turno Seguro",
+          "url": "https://turnoseguro-canchas.netlify.app/",
+          "logo": "/img/02-logos/sin-fondo/turno-seguro.png",
+          "descripcion": "Reservas de canchas online con seña: el cliente elige cancha, día y horario desde el celular y el turno se confirma al pagar el 50%. El club lo maneja desde un panel con reservas, turnos fijos, calendario e ingresos, y una pantalla para la tele del club.",
+          "tech": "React, Node.js, Vite, SCSS",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-turno-seguro.jpg"
+        }
+      ]
+    },
+    {
+      "id": "audiovisual",
+      "numero": "13",
+      "titulo": "Audiovisual y Fotografía",
+      "icono": "bi-camera-reels-fill",
+      "corto": "Audiovisual",
+      "proyectos": [
+        {
+          "nombre": "Gondra Fotografía",
+          "url": "https://gondrafotografia.netlify.app/",
+          "logo": "/img/02-logos/logogondrafotografia.webp",
+          "descripcion": "Sitio para fotógrafos: galerías organizadas por categoría, reserva de sesiones online y formulario de contacto directo.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Gondra Live",
+          "url": "https://gondralivestreaming.netlify.app/",
+          "logo": "/img/02-logos/logogondralivestreaming.webp",
+          "descripcion": "Plataforma para transmitir eventos en vivo con agenda de transmisiones, reproductor integrado y diseño inmersivo. Ideal para shows, conferencias y ceremonias que necesitan llegar a una audiencia a distancia.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "VHS Videoclub",
+          "url": "https://vhsvideoclubonline.netlify.app/",
+          "logo": "/img/02-logos/logovhsvideoclibonline.webp",
+          "descripcion": "Videoclub online de cine clásico y de culto con catálogo por género, fichas de películas y una estética retro ochentosa.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true
+        },
+        {
+          "nombre": "Gondra Producciones",
+          "url": "https://gondraproducciones.netlify.app/",
+          "logo": "/img/02-logos/logo-gondra-producciones.svg",
+          "descripcion": "La productora audiovisual y los años de formación en Mar del Plata: la carrera materia por materia, los cursos y los primeros trabajos de 2001 a 2005, con el archivo de fotos y videos abierto para recorrer.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Gondra VJ Visuales",
+          "url": "https://gondravjvisuales.netlify.app/",
+          "logo": "/img/02-logos/logo-gondra-vj-visuales.svg",
+          "descripcion": "Mapping y visuales en vivo para recitales, teatro y eventos. Explica qué hace un VJ y qué se le puede pedir, y lo respalda con 18 piezas reales de proyección, cada una con su duración, su forma y su tono.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Leitmotiv Arte Producciones",
+          "url": "https://leitmotivarteproducciones.netlify.app/",
+          "logo": "/img/02-logos/logo-leitmotivarte-producciones.svg",
+          "descripcion": "Productora audiovisual de Mar del Plata: cine, video, fotografía y eventos. 48 producciones del archivo con sus videos y sus fotos, abiertas para ver sin registrarse.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Toma",
+          "url": "https://red-obras-audiovisuales.netlify.app/",
+          "logo": "/img/02-logos/logo-toma-red-audiovisual.svg",
+          "descripcion": "La red de los que hacen cine, video y sonido: se sube lo que se filmó y se mira con los demás. Perfiles, obras con ficha propia y un muro común, sobre un archivo real de 66 producciones.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tu Partido",
+          "url": "https://tupartido-video.netlify.app/",
+          "logo": "/img/02-logos/sin-fondo/tu-partido.png",
+          "descripcion": "El video de tu partido con las jugadas marcadas: el club sube la grabación del turno, marca goles y mejores jugadas y le pasa un código al que reservó, que mira el partido, salta a cada jugada y lo descarga. Si el club lo cobra, el video se libera con el pago.",
+          "tech": "React, Node.js, Vite, SCSS",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-tu-partido.jpg"
+        }
+      ]
+    },
+    {
+      "id": "musica",
+      "numero": "14",
+      "titulo": "Música",
+      "icono": "bi-music-note-beamed",
+      "corto": "Música",
+      "proyectos": [
+        {
+          "nombre": "Almango Pop",
+          "url": "https://almangopop.com.ar/",
+          "logo": "/img/02-logos/original/almango-pop-portal.png",
+          "descripcion": "La portada de la banda Almango Pop, de Mar del Plata: reparte a los tres proyectos, la banda de covers en vivo para fiestas y eventos, la música original de Almango Pop Music y el proyecto solista de Ale Gondra.",
+          "tech": "HTML, CSS",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Almango Pop Music",
+          "url": "https://original.almangopop.com.ar/",
+          "logo": "/img/02-logos/logoalmangopopmusic.webp",
+          "descripcion": "Plataforma de streaming y descubrimiento musical con artistas, lanzamientos y reproductor integrado. Hecha para que la música llegue más lejos.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Almango Covers",
+          "url": "https://covers.almangopop.com.ar/",
+          "logo": "/img/02-logos/logoalmangopopcovers.webp",
+          "descripcion": "Comunidad de covers y versiones donde subir, descubrir y compartir interpretaciones. El punto de encuentro de quienes versionan sus canciones favoritas.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Alegondra Music",
+          "url": "https://alegondra.almangopop.com.ar/",
+          "logo": "/img/02-logos/logoalegondramusic.webp",
+          "descripcion": "Porfolio y promoción para artistas: biografía, música, shows y redes en una web atractiva. Tu presencia profesional online, lista para sonar.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "La Banda en Juego",
+          "url": "https://la-banda-en-juego.netlify.app/",
+          "logo": "/img/02-logos/armados/la-banda-en-juego.png",
+          "descripcion": "Juego web de la banda Almango Pop.",
+          "tech": "HTML, CSS, JavaScript"
+        },
+        {
+          "nombre": "Manojo de Uvas",
+          "url": "https://manojodeuvas.netlify.app/",
+          "logo": "/img/02-logos/logo-musica-manojo-de-uvas.png",
+          "descripcion": "Dinámicas y sorteos musicales interactivos para shows y redes. Sumá participación del público y dale un plus de diversión a tus eventos.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Rockola Chords",
+          "url": "https://tmp-rockola-chords.netlify.app/",
+          "logo": "/img/02-logos/logorockolacancioneros.webp",
+          "descripcion": "Cancionero online para músicos: miles de acordes, tablaturas y letras, con transposición de tono y vista en hoja A4 para tocar en vivo.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "MP3 DJ",
+          "url": "https://reproductormp3dj.netlify.app/",
+          "logo": "/img/02-logos/logoreproductormp3dj.webp",
+          "descripcion": "Reproductor estilo DJ con mezcla de pistas, efectos y controles en vivo. Animá tu fiesta o practicá como un profesional desde el navegador.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true
+        },
+        {
+          "nombre": "Gondra Estudio",
+          "url": "https://gondraestudioturnossalaensayo.netlify.app/",
+          "logo": "/img/02-logos/logogondraestudio.webp",
+          "descripcion": "Reserva de salas de ensayo para músicos con disponibilidad por sala y horario, y confirmación al instante. Optimizá el uso del estudio y evitá superposiciones.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024"
+        },
+        {
+          "nombre": "Café Jazz",
+          "url": "https://cafejazz-lobby-music.netlify.app/",
+          "logo": "/img/02-logos/logo-cafejazz-lobby-music.webp",
+          "descripcion": "Café Jazz — música de ambiente para lugares donde la gente habla. Escuchá los temas, mirá los videos y sumate al proyecto.",
+          "tech": "React, Vite",
+          "fecha": "2026"
+        },
+        {
+          "nombre": "Equilibrio",
+          "url": "https://equilibrio-musica-relax.netlify.app/",
+          "logo": "/img/02-logos/logo-musica-equilibrio.png",
+          "descripcion": "Música relax original: temas instrumentales para respirar, descansar y estar presente. Escuchá los temas, mirá los videos y sumate al proyecto.",
+          "tech": "React, Vite",
+          "fecha": "2026"
+        }
+      ]
+    },
+    {
+      "id": "tributos",
+      "numero": "15",
+      "titulo": "Tributos",
+      "icono": "bi-vinyl-fill",
+      "corto": "Tributos",
+      "proyectos": [
+        {
+          "nombre": "A Sky Full of Stars",
+          "url": "https://tributo-coldplay.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-a-sky-full-of-stars.png",
+          "descripcion": "A Sky Full of Stars · tributo a Coldplay. 14 temas elegidos, 8 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Fiesta Argentina",
+          "url": "https://tributo-cadillacs-pericos-kapanga.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-fiesta-argentina.png",
+          "descripcion": "Fiesta Argentina · tributo a Los Fabulosos Cadillacs, Los Pericos y Kapanga. 27 temas elegidos, 8 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Joyride",
+          "url": "https://tributo-roxette.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-joyride.png",
+          "descripcion": "Joyride · tributo a Roxette. 17 temas elegidos. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Let Me Entertain You",
+          "url": "https://tributo-robbie-williams.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-let-me-entertain-you.png",
+          "descripcion": "Let Me Entertain You · tributo a Robbie Williams. 22 temas elegidos, 14 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Livin on a Prayer",
+          "url": "https://tributo-bon-jovi.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-livin-on-a-prayer.png",
+          "descripcion": "Livin on a Prayer · tributo a Bon Jovi. 30 temas elegidos, 13 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Long Live Queen",
+          "url": "https://tributo-queen.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-long-live-queen.png",
+          "descripcion": "Long Live Queen · tributo a Queen. 52 temas elegidos, 35 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Paradise City",
+          "url": "https://tributo-gunsnroses.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-paradise-city.png",
+          "descripcion": "Paradise City · tributo a Guns N' Roses. 30 temas elegidos, 13 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Proud Mary",
+          "url": "https://tributo-ccr.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-proud-mary.png",
+          "descripcion": "Proud Mary · tributo a Creedence Clearwater Revival. 21 temas elegidos, 5 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Rock del Conurbano",
+          "url": "https://tributo-larenga-pappo-redondos-ratones.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-rock-del-conurbano.png",
+          "descripcion": "Rock del Conurbano · tributo a La Renga, Pappo, Los Redondos y los Ratones Paranoicos. 33 temas elegidos, 4 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Rock Nacional Mayúsculo",
+          "url": "https://tributo-garcia-paez-spinetta.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-rock-nacional-mayusculo.png",
+          "descripcion": "Rock Nacional Mayúsculo · tributo a Charly García, Fito Páez y Spinetta. 39 temas elegidos, 8 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a AC/DC",
+          "url": "https://tributo-acdc.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-acdc.png",
+          "descripcion": "Tributo a AC/DC. 13 temas elegidos, 12 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Aerosmith",
+          "url": "https://tributo-aerosmith.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-aerosmith.png",
+          "descripcion": "Tributo a Aerosmith. 14 temas elegidos, 7 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Alejandro Lerner",
+          "url": "https://tributo-alejandro-lerner.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-alejandro-lerner.png",
+          "descripcion": "Tributo a Alejandro Lerner. 14 temas elegidos, 3 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Andrés Calamaro",
+          "url": "https://tributo-andres-calamaro.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-andres-calamaro.png",
+          "descripcion": "Tributo a Andrés Calamaro. 22 temas elegidos, 5 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Babasónicos",
+          "url": "https://tributo-babasonicos.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-babasonicos.png",
+          "descripcion": "Tributo a Babasónicos. 10 temas elegidos, 1 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Bersuit Vergarabat",
+          "url": "https://tributo-bersuit-vergarabat.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-bersuit-vergarabat.png",
+          "descripcion": "Tributo a Bersuit Vergarabat. 11 temas elegidos, 3 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Bryan Adams",
+          "url": "https://tributo-bryan-adams.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-bryan-adams.png",
+          "descripcion": "Tributo a Bryan Adams. 12 temas elegidos, 6 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Bryan Adams, Sting y Rod Stewart",
+          "url": "https://tributo-adams-sting-steward.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-adams-sting-stewart.png",
+          "descripcion": "Tributo a Bryan Adams, Sting y Rod Stewart. 19 temas elegidos, 10 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Cerati y Soda Stereo",
+          "url": "https://tributo-cerati-soda.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-cerati-soda.png",
+          "descripcion": "Tributo a Cerati y Soda Stereo. 20 temas elegidos, 9 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Charly García",
+          "url": "https://tributo-charly-garcia.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-charly-garcia.png",
+          "descripcion": "Tributo a Charly García. 12 temas elegidos, 5 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Chayanne",
+          "url": "https://tributo-chayanne.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-chayanne.png",
+          "descripcion": "Tributo a Chayanne. 11 temas elegidos, 3 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Cristian Castro",
+          "url": "https://tributo-cristian-castro.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-cristian-castro.png",
+          "descripcion": "Tributo a Cristian Castro. 21 temas elegidos, 1 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Daddy Yankee",
+          "url": "https://tributo-daddy-yankee.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-daddy-yankee.png",
+          "descripcion": "Tributo a Daddy Yankee. 8 temas elegidos. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Diego Torres",
+          "url": "https://tributo-diego-torres.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-diego-torres.png",
+          "descripcion": "Tributo a Diego Torres. 11 temas elegidos, 4 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Divididos",
+          "url": "https://tributo-divididos.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-divididos.png",
+          "descripcion": "Tributo a Divididos. 16 temas elegidos, 1 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Elton John",
+          "url": "https://tributo-elton-john.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-elton-john.png",
+          "descripcion": "Tributo a Elton John. 16 temas elegidos, 8 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Elton John y George Michael",
+          "url": "https://tributo-elton-john-georgemichael.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-elton-george.png",
+          "descripcion": "Tributo a Elton John y George Michael. 24 temas elegidos, 9 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Fito Páez",
+          "url": "https://tributo-fito-paez.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-fito-paez.png",
+          "descripcion": "Tributo a Fito Páez. 23 temas elegidos, 3 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Green Day y The Offspring",
+          "url": "https://tributo-green-day-offpring.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-greenday-offspring.png",
+          "descripcion": "Tributo a Green Day y The Offspring. 17 temas elegidos, 12 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a INXS",
+          "url": "https://tributo-inxs.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-inxs.png",
+          "descripcion": "Tributo a INXS. 17 temas elegidos, 6 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a La Ley",
+          "url": "https://tributo-la-ley.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-la-ley.png",
+          "descripcion": "Tributo a La Ley. 11 temas elegidos. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a La Ley y Maná",
+          "url": "https://tributo-laley-mana.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-laley-mana.png",
+          "descripcion": "Tributo a La Ley y Maná. 18 temas elegidos, 4 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a La Renga",
+          "url": "https://tributo-la-renga.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-la-renga.png",
+          "descripcion": "Tributo a La Renga. 13 temas elegidos, 1 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Lenny Kravitz",
+          "url": "https://tributo-lenny-kravitz.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-lenny-kravitz.png",
+          "descripcion": "Tributo a Lenny Kravitz. 19 temas elegidos, 8 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Los Auténticos Decadentes",
+          "url": "https://tributo-autenticos-decadentes.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-autenticos-decadentes.png",
+          "descripcion": "Tributo a Los Auténticos Decadentes. 11 temas elegidos, 2 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Los Pericos",
+          "url": "https://tributo-pericos.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-pericos.png",
+          "descripcion": "Tributo a Los Pericos. 19 temas elegidos, 3 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Los Piojos",
+          "url": "https://tributo-los-piojos.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-los-piojos.png",
+          "descripcion": "Tributo a Los Piojos. 12 temas elegidos, 2 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Michael Jackson",
+          "url": "https://tributo-michael-jackson.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-michael-jackson.png",
+          "descripcion": "Tributo a Michael Jackson. 10 temas elegidos, 3 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Nirvana, Foo Fighters y System of a Down",
+          "url": "https://tributo-nirvana-foo-fighters-system.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-nirvana-foo-system.png",
+          "descripcion": "Tributo a Nirvana, Foo Fighters y System of a Down. 18 temas elegidos, 9 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Oasis",
+          "url": "https://tributo-oasis.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-oasis.png",
+          "descripcion": "Tributo a Oasis. 14 temas elegidos, 10 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Patricio Rey y sus Redonditos de Ricota",
+          "url": "https://tributo-los-redondos.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-redondos.png",
+          "descripcion": "Tributo a Patricio Rey y sus Redonditos de Ricota. 9 temas elegidos. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Phil Collins",
+          "url": "https://tributo-phil-collins.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-phil-collins.png",
+          "descripcion": "Tributo a Phil Collins. 14 temas elegidos, 3 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Red Hot Chili Peppers",
+          "url": "https://tributo-red-hot-chili-peppers.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-rhcp.png",
+          "descripcion": "Tributo a Red Hot Chili Peppers. 13 temas elegidos, 3 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Ricardo Arjona",
+          "url": "https://tributo-ricardo-arjona.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-ricardo-arjona.png",
+          "descripcion": "Tributo a Ricardo Arjona. 18 temas elegidos. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Ricky Martin",
+          "url": "https://tributo-ricky-martin.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-ricky-martin.png",
+          "descripcion": "Tributo a Ricky Martin. 30 temas elegidos, 19 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Rodrigo",
+          "url": "https://tributo-rodrigo.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-rodrigo.png",
+          "descripcion": "Tributo a Rodrigo. 11 temas elegidos. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Shakira",
+          "url": "https://tributo-shakira.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-shakira.png",
+          "descripcion": "Tributo a Shakira. 13 temas elegidos, 1 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a Soda Stereo",
+          "url": "https://tributo-soda-stereo.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-soda-stereo.png",
+          "descripcion": "Tributo a Soda Stereo. 13 temas elegidos, 6 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a System of a Down",
+          "url": "https://tributo-system-of-a-down.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-system-of-a-down.png",
+          "descripcion": "Tributo a System of a Down. 8 temas elegidos, 4 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a The Beatles",
+          "url": "https://tributo-beatles.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-beatles.png",
+          "descripcion": "Tributo a The Beatles. 24 temas elegidos, 15 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a The Offspring",
+          "url": "https://tributo-offspring.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-offspring.png",
+          "descripcion": "Tributo a The Offspring. 9 temas elegidos, 4 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a The Rolling Stones",
+          "url": "https://tributo-rolling-stones.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-rolling-stones.png",
+          "descripcion": "Tributo a The Rolling Stones. 13 temas elegidos, 7 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Tributo a U2",
+          "url": "https://tributo-u2.netlify.app/",
+          "logo": "/img/02-logos/logo-tributo-u2.png",
+          "descripcion": "Tributo a U2. 16 temas elegidos, 4 con cancionero. Proyecto en armado: el repertorio ya está elegido; los músicos, las fotos y las fechas todavía no.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        }
+      ]
+    },
+    {
+      "id": "mascotas",
+      "numero": "17",
+      "titulo": "Mascotas y Veterinaria",
+      "icono": "bi-heart-pulse",
+      "corto": "Mascotas",
+      "proyectos": [
+        {
+          "nombre": "Felita Vet",
+          "url": "https://felitasistemvet.com.ar/",
+          "logo": "/img/02-logos/logofelitasistem2.webp",
+          "descripcion": "Sistema de gestión hecho a medida para un centro de rehabilitación veterinaria: historia clínica con estudios adjuntos, turnos con recordatorio por correo, seguimiento de los tratamientos sesión por sesión, stock y caja. Cada tutor entra con su usuario a ver el historial de su mascota.",
+          "tech": "React, Node.js, PostgreSQL",
+          "fecha": "2026",
+          "destacado": true
+        },
+        {
+          "nombre": "Tinder Pupis",
+          "url": "https://tinderpupis.netlify.app/",
+          "logo": "/img/02-logos/logotinderpupis.webp",
+          "descripcion": "Para encontrarle pareja a tu mascota: se ven solo las fichas que sí pueden cruzar con la tuya —misma especie, sexo contrario, cerca tuyo— y el teléfono aparece únicamente cuando los dos dueños se eligieron. La edad mínima para cruzar la aplica el sistema, no es un cartel que se puede ignorar.",
+          "tech": "Node.js, PostgreSQL, JavaScript",
+          "fecha": "2026",
+          "destacado": true
+        },
+        {
+          "nombre": "Huellas",
+          "url": "https://huellas-181.netlify.app/",
+          "logo": "/img/02-logos/con-texto/huellas.png",
+          "descripcion": "El libro de vida de una mascota: se carga una vez y se le van agregando recuerdos con fecha —cuándo llegó, sus hitos, su salud, sus aventuras—. El sistema los ordena solo y arma un libro que se lee en la web o se imprime de verdad.",
+          "tech": "Node.js, PostgreSQL, JavaScript",
+          "fecha": "2026",
+          "destacado": true,
+          "logoAnterior": "/img/02-logos/logohuellas.webp"
+        },
+        {
+          "nombre": "Felita Pet Shop",
+          "url": "",
+          "logo": "/img/02-logos/logo-felita-pet-shop.webp",
+          "vistaPrevia": "felita-pet-shop-local",
+          "descripcion": "Pet shop por pedido en Mar del Plata, hermano de Felita Vet: rehabilitación y ortopedia, accesorios, higiene y productos veterinarios, con pedidos por WhatsApp.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Fisiokine Vet",
+          "url": "https://fisiokinevet.com.ar/",
+          "logo": "/img/02-logos/con-texto/fisiokine-vet.png",
+          "descripcion": "Página del consultorio de rehabilitación y fisioterapia para perros y gatos de la MV. Noelia Vaccaro en Mar del Plata: tratamientos, alimentación natural, casos reales, asistente con casi 300 preguntas y turnos por WhatsApp.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logo-fisiokine-vet.webp"
+        }
+      ]
+    },
+    {
+      "id": "salud",
+      "numero": "18",
+      "titulo": "Gondra Salud · Sistemas",
+      "icono": "bi-heart-pulse-fill",
+      "corto": "Salud",
+      "proyectos": [
+        {
+          "nombre": "Sala",
+          "url": "https://gondra-salud.netlify.app/sala/landing.html",
+          "logo": "/img/02-logos/logo-salud-sala.png",
+          "descripcion": "Turnero para un laboratorio de análisis clínicos.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "urlAnterior": "https://gondra-sala.netlify.app/",
+          "vistaPrevia": "gondra-salud-netlify-app-sala-landing-html"
+        },
+        {
+          "nombre": "Espera",
+          "url": "https://gondra-espera.netlify.app/",
+          "logo": "/img/02-logos/logo-salud-espera.png",
+          "descripcion": "Tablero de gestión para clínicas y consultorios.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-espera-netlify-app"
+        },
+        {
+          "nombre": "Nomeolvides",
+          "url": "https://gondra-salud.netlify.app/nomeolvides/",
+          "logo": "/img/02-logos/claro/nomeolvides.png",
+          "descripcion": "Tu secretaria de la salud: le hablás y queda agendado. Recordatorios de remedios y turnos que suenan en voz alta e insisten, una pantalla simple para la persona mayor, y la familia que cuida se entera sola. Web y app de Android.",
+          "tech": "JavaScript, PWA, Capacitor, Android, Node.js, Web Push",
+          "fecha": "2026",
+          "urlAnterior": "https://gondra-nomeolvides.netlify.app/",
+          "logoAnterior": "/img/02-logos/logo-salud-nomeolvides.png",
+          "vistaPrevia": "nomeolvides"
+        },
+        {
+          "nombre": "Plato",
+          "url": "https://gondra-salud.netlify.app/plato/",
+          "logo": "/img/02-logos/logo-logo-salud-plato.webp",
+          "descripcion": "Un contador de calorías con comida argentina de verdad: el alfajor, la milanesa, el mate. Te decimos de dónde sale cada número y no te prometemos kilos en semanas.",
+          "tech": "Node.js, JavaScript",
+          "fecha": "2026",
+          "urlAnterior": "https://gondra-plato.netlify.app/",
+          "vistaPrevia": "gondra-salud-netlify-app-plato"
+        },
+        {
+          "nombre": "La Posta",
+          "url": "https://gondra-la-posta.netlify.app/",
+          "logo": "/img/02-logos/logo-salud-la-posta.png",
+          "descripcion": "Contenido de salud con la fuente adentro de la imagen. Ocho placas que explican el ayuno para un análisis, cómo tomarse la presión y qué preguntar antes de salir del consultorio.",
+          "tech": "Node.js, JavaScript",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-la-posta-netlify-app"
+        }
+      ]
+    },
+    {
+      "id": "salud-medicina",
+      "numero": "19",
+      "titulo": "Gondra Salud · Medicina y diagnóstico",
+      "icono": "bi-clipboard2-pulse",
+      "corto": "Medicina",
+      "proyectos": [
+        {
+          "nombre": "Clínica médica",
+          "url": "https://gondra-salud.netlify.app/clinica-medica",
+          "logo": "/img/02-logos/logo-salud-clinica-medica.png",
+          "descripcion": "El consultorio de clínica médica, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-clinica-medica"
+        },
+        {
+          "nombre": "Pediatría",
+          "url": "https://gondra-salud.netlify.app/pediatria",
+          "logo": "/img/02-logos/logo-salud-pediatria.png",
+          "descripcion": "El consultorio de pediatría, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-pediatria"
+        },
+        {
+          "nombre": "Ginecología y obstetricia",
+          "url": "https://gondra-salud.netlify.app/ginecologia-obstetricia",
+          "logo": "/img/02-logos/logo-salud-ginecologia-obstetricia.png",
+          "descripcion": "El consultorio de ginecología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-ginecologia-obstetricia"
+        },
+        {
+          "nombre": "Urología",
+          "url": "https://gondra-salud.netlify.app/urologia",
+          "logo": "/img/02-logos/logo-salud-urologia.png",
+          "descripcion": "El consultorio de urología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-urologia"
+        },
+        {
+          "nombre": "Odontología",
+          "url": "https://gondra-salud.netlify.app/odontologia",
+          "logo": "/img/02-logos/logo-salud-odontologia.png",
+          "descripcion": "El consultorio de odontología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-odontologia"
+        },
+        {
+          "nombre": "Traumatología",
+          "url": "https://gondra-salud.netlify.app/traumatologia",
+          "logo": "/img/02-logos/logo-salud-traumatologia.png",
+          "descripcion": "El consultorio de traumatología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-traumatologia"
+        },
+        {
+          "nombre": "Kinesiología y rehabilitación",
+          "url": "https://gondra-salud.netlify.app/kinesiologia-rehabilitacion",
+          "logo": "/img/02-logos/logo-salud-kinesiologia-rehabilitacion.png",
+          "descripcion": "El consultorio de kinesiología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-kinesiologia-rehabilitacion"
+        },
+        {
+          "nombre": "Alergia e inmunología",
+          "url": "https://gondra-salud.netlify.app/alergia-inmunologia",
+          "logo": "/img/02-logos/logo-salud-alergia-inmunologia.png",
+          "descripcion": "El consultorio de alergia e inmunología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-alergia-inmunologia"
+        },
+        {
+          "nombre": "Dermatología",
+          "url": "https://gondra-salud.netlify.app/dermatologia",
+          "logo": "/img/02-logos/logo-salud-dermatologia.png",
+          "descripcion": "El consultorio de dermatología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-dermatologia"
+        },
+        {
+          "nombre": "Oftalmología",
+          "url": "https://gondra-salud.netlify.app/oftalmologia",
+          "logo": "/img/02-logos/logo-salud-oftalmologia.png",
+          "descripcion": "El consultorio de oftalmología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-oftalmologia"
+        },
+        {
+          "nombre": "Cardiología",
+          "url": "https://gondra-salud.netlify.app/cardiologia",
+          "logo": "/img/02-logos/logo-salud-cardiologia.png",
+          "descripcion": "El consultorio de cardiología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-cardiologia"
+        },
+        {
+          "nombre": "Fertilidad y reproducción asistida",
+          "url": "https://gondra-salud.netlify.app/fertilidad",
+          "logo": "/img/02-logos/logo-salud-fertilidad.png",
+          "descripcion": "El consultorio de fertilidad, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-fertilidad"
+        },
+        {
+          "nombre": "Psicología",
+          "url": "https://gondra-salud.netlify.app/psicologia",
+          "logo": "/img/02-logos/logo-salud-psicologia.png",
+          "descripcion": "El consultorio de psicología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-psicologia"
+        },
+        {
+          "nombre": "Endocrinología y diabetes",
+          "url": "https://gondra-salud.netlify.app/endocrinologia-diabetes",
+          "logo": "/img/02-logos/logo-salud-endocrinologia-diabetes.png",
+          "descripcion": "El consultorio de endocrinología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-endocrinologia-diabetes"
+        },
+        {
+          "nombre": "Otorrinolaringología",
+          "url": "https://gondra-salud.netlify.app/otorrinolaringologia",
+          "logo": "/img/02-logos/logo-salud-otorrinolaringologia.png",
+          "descripcion": "El consultorio de otorrinolaringología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-otorrinolaringologia"
+        },
+        {
+          "nombre": "Gastroenterología",
+          "url": "https://gondra-salud.netlify.app/gastroenterologia",
+          "logo": "/img/02-logos/logo-salud-gastroenterologia.png",
+          "descripcion": "El consultorio de gastroenterología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-gastroenterologia"
+        },
+        {
+          "nombre": "Neurología",
+          "url": "https://gondra-salud.netlify.app/neurologia",
+          "logo": "/img/02-logos/logo-salud-neurologia.png",
+          "descripcion": "El consultorio de neurología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-neurologia"
+        },
+        {
+          "nombre": "Psiquiatría",
+          "url": "https://gondra-salud.netlify.app/psiquiatria",
+          "logo": "/img/02-logos/logo-salud-psiquiatria.png",
+          "descripcion": "El consultorio de psiquiatría, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-psiquiatria"
+        },
+        {
+          "nombre": "Oncología",
+          "url": "https://gondra-salud.netlify.app/oncologia",
+          "logo": "/img/02-logos/logo-salud-oncologia.png",
+          "descripcion": "El consultorio de oncología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-oncologia"
+        },
+        {
+          "nombre": "Nefrología y diálisis",
+          "url": "https://gondra-salud.netlify.app/nefrologia",
+          "logo": "/img/02-logos/logo-salud-nefrologia.png",
+          "descripcion": "El consultorio de nefrología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-nefrologia"
+        },
+        {
+          "nombre": "Reumatología",
+          "url": "https://gondra-salud.netlify.app/reumatologia",
+          "logo": "/img/02-logos/logo-salud-reumatologia.png",
+          "descripcion": "El consultorio de reumatología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-reumatologia"
+        },
+        {
+          "nombre": "Neumonología",
+          "url": "https://gondra-salud.netlify.app/neumonologia",
+          "logo": "/img/02-logos/logo-salud-neumonologia.png",
+          "descripcion": "El consultorio de neumonología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-neumonologia"
+        },
+        {
+          "nombre": "Infectología",
+          "url": "https://gondra-salud.netlify.app/infectologia",
+          "logo": "/img/02-logos/logo-salud-infectologia.png",
+          "descripcion": "El consultorio de infectología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-infectologia"
+        },
+        {
+          "nombre": "Hematología",
+          "url": "https://gondra-salud.netlify.app/hematologia",
+          "logo": "/img/02-logos/logo-salud-hematologia.png",
+          "descripcion": "El consultorio de hematología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-hematologia"
+        },
+        {
+          "nombre": "Genética médica",
+          "url": "https://gondra-salud.netlify.app/genetica",
+          "logo": "/img/02-logos/logo-salud-genetica.png",
+          "descripcion": "El consultorio de genética médica, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-genetica"
+        },
+        {
+          "nombre": "Diagnóstico por imágenes",
+          "url": "https://gondra-salud.netlify.app/imagenes",
+          "logo": "/img/02-logos/logo-salud-imagenes.png",
+          "descripcion": "El centro de diagnóstico por imágenes, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-imagenes"
+        },
+        {
+          "nombre": "Ecografía",
+          "url": "https://gondra-salud.netlify.app/ecografia",
+          "logo": "/img/02-logos/logo-salud-ecografia.png",
+          "descripcion": "El consultorio de ecografía, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-ecografia"
+        },
+        {
+          "nombre": "Anatomía patológica",
+          "url": "https://gondra-salud.netlify.app/anatomia-patologica",
+          "logo": "/img/02-logos/logo-salud-anatomia-patologica.png",
+          "descripcion": "El laboratorio de anatomía patológica, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-anatomia-patologica"
+        },
+        {
+          "nombre": "Medicina nuclear",
+          "url": "https://gondra-salud.netlify.app/medicina-nuclear",
+          "logo": "/img/02-logos/logo-salud-medicina-nuclear.png",
+          "descripcion": "El servicio de medicina nuclear, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-medicina-nuclear"
+        },
+        {
+          "nombre": "Estudios cardiológicos",
+          "url": "https://gondra-salud.netlify.app/estudios-cardiologicos",
+          "logo": "/img/02-logos/logo-salud-estudios-cardiologicos.png",
+          "descripcion": "El consultorio de estudios cardiológicos, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-estudios-cardiologicos"
+        },
+        {
+          "nombre": "Neurofisiología",
+          "url": "https://gondra-salud.netlify.app/neurofisiologia",
+          "logo": "/img/02-logos/logo-salud-neurofisiologia.png",
+          "descripcion": "El consultorio de neurofisiología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-neurofisiologia"
+        }
+      ]
+    },
+    {
+      "id": "salud-estetica",
+      "numero": "20",
+      "titulo": "Gondra Salud · Estética y bienestar",
+      "icono": "bi-stars",
+      "corto": "Estética",
+      "proyectos": [
+        {
+          "nombre": "Cirugía plástica y estética",
+          "url": "https://gondra-salud.netlify.app/cirugia-plastica",
+          "logo": "/img/02-logos/logo-salud-cirugia-plastica.png",
+          "descripcion": "El consultorio de cirugía plástica, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-cirugia-plastica"
+        },
+        {
+          "nombre": "Medicina estética no quirúrgica",
+          "url": "https://gondra-salud.netlify.app/medicina-estetica",
+          "logo": "/img/02-logos/logo-salud-medicina-estetica.png",
+          "descripcion": "El consultorio de medicina estética no quirúrgica, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-medicina-estetica"
+        },
+        {
+          "nombre": "Tratamientos capilares e implante de pelo",
+          "url": "https://gondra-salud.netlify.app/capilar",
+          "logo": "/img/02-logos/logo-salud-capilar.png",
+          "descripcion": "El consultorio de tratamientos capilares e implante de pelo, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-capilar"
+        },
+        {
+          "nombre": "Láser y depilación definitiva",
+          "url": "https://gondra-salud.netlify.app/laser-depilacion",
+          "logo": "/img/02-logos/logo-salud-laser-depilacion.png",
+          "descripcion": "El consultorio de láser, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-laser-depilacion"
+        },
+        {
+          "nombre": "Cosmetología y spa",
+          "url": "https://gondra-salud.netlify.app/cosmetologia-spa",
+          "logo": "/img/02-logos/logo-salud-cosmetologia-spa.png",
+          "descripcion": "El gabinete de cosmetología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-cosmetologia-spa"
+        },
+        {
+          "nombre": "Odontología estética",
+          "url": "https://gondra-salud.netlify.app/odontologia-estetica",
+          "logo": "/img/02-logos/logo-salud-odontologia-estetica.png",
+          "descripcion": "El consultorio de odontología estética, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-odontologia-estetica"
+        },
+        {
+          "nombre": "Micropigmentación, cejas y tatuajes",
+          "url": "https://gondra-salud.netlify.app/micropigmentacion",
+          "logo": "/img/02-logos/logo-salud-micropigmentacion.png",
+          "descripcion": "El consultorio de micropigmentación, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-micropigmentacion"
+        },
+        {
+          "nombre": "Nutrición y remodelación corporal",
+          "url": "https://gondra-salud.netlify.app/nutricion-corporal",
+          "logo": "/img/02-logos/logo-salud-nutricion-corporal.png",
+          "descripcion": "El consultorio de nutrición, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-nutricion-corporal"
+        },
+        {
+          "nombre": "Podología",
+          "url": "https://gondra-salud.netlify.app/podologia",
+          "logo": "/img/02-logos/logo-salud-podologia.png",
+          "descripcion": "El consultorio de podología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-podologia"
+        },
+        {
+          "nombre": "Uñas y manicuría",
+          "url": "https://gondra-salud.netlify.app/unas-manicuria",
+          "logo": "/img/02-logos/logo-salud-unas-manicuria.png",
+          "descripcion": "El salón de uñas, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-unas-manicuria"
+        },
+        {
+          "nombre": "Masajes y tratamientos corporales",
+          "url": "https://gondra-salud.netlify.app/masajes-corporales",
+          "logo": "/img/02-logos/logo-salud-masajes-corporales.png",
+          "descripcion": "El gabinete de masajes, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-masajes-corporales"
+        },
+        {
+          "nombre": "Homeopatía",
+          "url": "https://gondra-salud.netlify.app/homeopatia",
+          "logo": "/img/02-logos/logo-salud-homeopatia.png",
+          "descripcion": "El consultorio de homeopatía, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-homeopatia"
+        },
+        {
+          "nombre": "Acupuntura y medicina china",
+          "url": "https://gondra-salud.netlify.app/acupuntura",
+          "logo": "/img/02-logos/logo-salud-acupuntura.png",
+          "descripcion": "El consultorio de acupuntura, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-acupuntura"
+        },
+        {
+          "nombre": "Osteopatía y quiropraxia",
+          "url": "https://gondra-salud.netlify.app/osteopatia",
+          "logo": "/img/02-logos/logo-salud-osteopatia.png",
+          "descripcion": "El consultorio de osteopatía, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-osteopatia"
+        }
+      ]
+    },
+    {
+      "id": "salud-terapias",
+      "numero": "21",
+      "titulo": "Gondra Salud · Terapias y servicios",
+      "icono": "bi-person-arms-up",
+      "corto": "Terapias",
+      "proyectos": [
+        {
+          "nombre": "Fonoaudiología",
+          "url": "https://gondra-salud.netlify.app/fonoaudiologia",
+          "logo": "/img/02-logos/logo-salud-fonoaudiologia.png",
+          "descripcion": "El consultorio de fonoaudiología, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-fonoaudiologia"
+        },
+        {
+          "nombre": "Terapia ocupacional",
+          "url": "https://gondra-salud.netlify.app/terapia-ocupacional",
+          "logo": "/img/02-logos/logo-salud-terapia-ocupacional.png",
+          "descripcion": "El consultorio de terapia ocupacional, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-terapia-ocupacional"
+        },
+        {
+          "nombre": "Psicopedagogía",
+          "url": "https://gondra-salud.netlify.app/psicopedagogia",
+          "logo": "/img/02-logos/logo-salud-psicopedagogia.png",
+          "descripcion": "El consultorio de psicopedagogía, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-psicopedagogia"
+        },
+        {
+          "nombre": "Psicomotricidad",
+          "url": "https://gondra-salud.netlify.app/psicomotricidad",
+          "logo": "/img/02-logos/logo-salud-psicomotricidad.png",
+          "descripcion": "El consultorio de psicomotricidad, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-psicomotricidad"
+        },
+        {
+          "nombre": "Farmacia",
+          "url": "https://gondra-salud.netlify.app/farmacia",
+          "logo": "/img/02-logos/logo-salud-farmacia.png",
+          "descripcion": "La farmacia, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-farmacia"
+        },
+        {
+          "nombre": "Medicina laboral",
+          "url": "https://gondra-salud.netlify.app/medicina-laboral",
+          "logo": "/img/02-logos/logo-salud-medicina-laboral.png",
+          "descripcion": "El consultorio de medicina laboral, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-medicina-laboral"
+        },
+        {
+          "nombre": "Geriátrico y residencias",
+          "url": "https://gondra-salud.netlify.app/geriatrico",
+          "logo": "/img/02-logos/logo-salud-geriatrico.png",
+          "descripcion": "El geriátrico, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-geriatrico"
+        },
+        {
+          "nombre": "Internación domiciliaria y enfermería",
+          "url": "https://gondra-salud.netlify.app/internacion-domiciliaria",
+          "logo": "/img/02-logos/logo-salud-internacion-domiciliaria.png",
+          "descripcion": "La internación domiciliaria, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-internacion-domiciliaria"
+        },
+        {
+          "nombre": "Vacunatorio",
+          "url": "https://gondra-salud.netlify.app/vacunatorio",
+          "logo": "/img/02-logos/logo-salud-vacunatorio.png",
+          "descripcion": "El vacunatorio, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-vacunatorio"
+        },
+        {
+          "nombre": "Óptica",
+          "url": "https://gondra-salud.netlify.app/optica",
+          "logo": "/img/02-logos/logo-salud-optica.png",
+          "descripcion": "La óptica, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-optica"
+        },
+        {
+          "nombre": "Ortopedia",
+          "url": "https://gondra-salud.netlify.app/ortopedia",
+          "logo": "/img/02-logos/logo-salud-ortopedia.png",
+          "descripcion": "La ortopedia, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-ortopedia"
+        },
+        {
+          "nombre": "Emergencias y ambulancias",
+          "url": "https://gondra-salud.netlify.app/emergencias",
+          "logo": "/img/02-logos/logo-salud-emergencias.png",
+          "descripcion": "El servicio de emergencias, sin el cuaderno.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "vistaPrevia": "gondra-salud-netlify-app-emergencias"
+        }
+      ]
+    },
+    {
+      "id": "educacion",
+      "numero": "22",
+      "titulo": "Educación y Cursos",
+      "icono": "bi-mortarboard-fill",
+      "corto": "Educación",
+      "proyectos": [
+        {
+          "nombre": "Escuela del Futuro",
+          "url": "https://escuela-del-futuro.netlify.app/",
+          "logo": "/img/02-logos/con-texto/escuela-del-futuro.png",
+          "descripcion": "Plataforma para colegios del jardín a la secundaria: la clase en la TV del aula con respuestas desde el celular, tareas con foto, dibujo o audio, cuentos en voz alta, preceptoría y libreta, comunicados y mensajes con las familias, enfermería, salidas educativas, salas para aprender jugando (programación, música, idiomas y más) y un mapa ilustrado de la escuela. En español, inglés y portugués, adaptada a Argentina, Brasil y EE. UU.",
+          "tech": "React, Vite, SCSS, Node.js",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/logoescueladelfuturo.png"
+        },
+        {
+          "nombre": "Capacitaciones ADM",
+          "url": "https://capacitacionesadm.netlify.app/",
+          "logo": "/img/02-logos/logocapacitacionesadm.webp",
+          "descripcion": "Plataforma de cursos de administración y gestión con módulos y material de apoyo. Capacitá a tu equipo de forma online y ordenada.",
+          "tech": "HTML, CSS, JavaScript",
+          "fecha": "2024",
+          "proximamente": true
+        },
+        {
+          "nombre": "CONTPRO · Préstamos de proyectores",
+          "url": "",
+          "logo": "/img/02-logos/logogondraworld1.webp",
+          "descripcion": "Control de Préstamos de Proyectores Multimedia: programa de escritorio para registrar y seguir el préstamo de proyectores y otros recursos tecnológicos en una universidad. Lo hizo Fabiola Lutrario, del equipo de Gondra World Dev; el código está en su GitHub.",
+          "tech": "Visual Basic .NET",
+          "fecha": "2017",
+          "proximamente": true
+        }
+      ]
+    },
+    {
+      "id": "fabricas",
+      "numero": "23",
+      "titulo": "Fábricas y Productos",
+      "icono": "bi-gear-wide-connected",
+      "proyectos": [
+        {
+          "nombre": "Plásticos Reutilizables",
+          "url": "https://plasticos-reutilizables-3d.netlify.app/",
+          "logo": "/img/02-logos/armados/plasticos-reutilizables.png",
+          "descripcion": "Bloques de plástico reutilizable para construir, jugar y armar espacios en eventos, y figuras impresas en 3D.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/con-texto/plasticos-reutilizables.png"
+        },
+        {
+          "nombre": "Autos para Chicos",
+          "url": "https://fabrica-mini-autos-shoppings.netlify.app/",
+          "logo": "/img/02-logos/armados/autos-para-chicos.png",
+          "descripcion": "Autos eléctricos y animales montables para chicos: paseos en shoppings y venta de unidades para explotación comercial.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/con-texto/autos-para-chicos.png"
+        },
+        {
+          "nombre": "Maletas con Balanza",
+          "url": "https://fabrica-maletas-auto-balanza.netlify.app/",
+          "logo": "/img/02-logos/armados/maletas-con-balanza.png",
+          "descripcion": "Maletas de viaje con balanza incorporada en las ruedas: sabés cuánto pesa tu equipaje antes de llegar al aeropuerto.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "logoAnterior": "/img/02-logos/con-texto/maletas-con-balanza.png"
+        }
+      ]
+    },
+    {
+      "id": "adultos",
+      "numero": "24",
+      "titulo": "Adultos +18",
+      "icono": "bi-heart-fill",
+      "proyectos": [
+        {
+          "nombre": "XXX Animado",
+          "url": "",
+          "logo": "/img/02-logos/sin-fondo/xxx-animado.png",
+          "descripcion": "Sitio de animación erótica para adultos: historietas por series, clips, museo de dominio público, fantasías, foro y juegos. Todo ilustrado, sin personas reales.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "proximamente": true,
+          "logoAnterior": "/img/02-logos/logo-xxx-animado.webp"
+        },
+        {
+          "nombre": "Sombras de Seda",
+          "url": "",
+          "logo": "/img/02-logos/con-texto/sombras-de-seda.png",
+          "descripcion": "Sex shop para adultos: lencería, juguetes, disfraces y juegos de a dos, con pedido y envío por WhatsApp.",
+          "tech": "React, Vite",
+          "fecha": "2026",
+          "proximamente": true
+        },
+        {
+          "nombre": "Match Caliente",
+          "url": "",
+          "logo": "/img/02-logos/con-texto/match-caliente.png",
+          "descripcion": "Citas, encuentros y fiestas privadas entre adultos, con perfiles y mensajes.",
+          "tech": "React, Vite, Node.js",
+          "fecha": "2026",
+          "proximamente": true
+        }
+      ]
+    }
+  ]
+}

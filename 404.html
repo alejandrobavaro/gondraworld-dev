@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Esta página no existe | Gondra World</title>
+
+    <!-- Esta página no se indexa: no es contenido, es un desvío.
+         A diferencia del sitio React —que devuelve 200 a todo y tiene que
+         pedir el noindex desde el navegador— GitHub Pages sí devuelve un
+         404 de verdad cuando sirve este archivo. -->
+    <meta name="robots" content="noindex, follow" />
+    <meta name="description" content="La dirección que buscás no existe en el porfolio de Gondra World." />
+
+    <!-- GitHub Pages sirve este archivo en CUALQUIER dirección que no exista
+         (también /gondraworld-dev/a/b/c), así que las rutas relativas se
+         romperían. Allá se fija la base del sitio; en la PC (servidor local)
+         las rutas quedan como están. -->
+    <script>if (/github\.io$/.test(location.hostname)) document.write('<base href="/gondraworld-dev/">');</script>
+    <meta name="theme-color" content="#0a192f" />
+    <script>/* Modo claro/oscuro ANTES de pintar (así no parpadea). Ver js/tema.js */(function(){var t;try{t=localStorage.getItem("gw-tema")}catch(e){}if(t!=="claro"&&t!=="oscuro")t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"claro":"oscuro";document.documentElement.setAttribute("data-tema",t);if(t==="claro"){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#eef6fb")}})()</script>
+    <link rel="icon" href="./img/08-favicon/logo1.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/08-favicon/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./img/08-favicon/favicon-16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./img/08-favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" />
+    <!-- Modo claro / oscuro: el botón sol/luna y la paleta (si no carga, la página se ve igual) -->
+    <link rel="stylesheet" href="./css/tema.css" />
+
+    <style>
+        /* Los colores son los mismos del sitio (:root de css/estilo.css).
+           Van escritos acá y no importando la hoja entera: esta página tiene
+           que dibujarse aunque el CSS del porfolio no cargue — es justamente
+           la que se ve cuando algo salió mal. */
+        :root {
+            --primary: #64ffda;
+            --text: #e6f1ff;
+            --text-dim: #8892b0;
+            --bg-dark: #0a0a0a;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 1rem;
+            background: var(--bg-dark);
+            color: var(--text);
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+            line-height: 1.6;
+        }
+
+        .caja { width: 100%; max-width: 640px; text-align: center; }
+
+        .logo { width: 180px; max-width: 60%; height: auto; margin-bottom: 2rem; opacity: 0.9; }
+
+        .codigo {
+            display: inline-block;
+            margin-bottom: 0.9rem;
+            padding: 0.22rem 0.8rem;
+            border: 1px solid rgba(100, 255, 218, 0.35);
+            border-radius: 999px;
+            color: var(--primary);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0 0 0.8rem;
+            font-size: 1.7rem;
+            line-height: 1.15;
+            text-wrap: balance;
+        }
+
+        .texto {
+            margin: 0 auto 2rem;
+            max-width: 46ch;
+            color: var(--text-dim);
+            font-size: 1rem;
+        }
+
+        .ruta {
+            padding: 0.12rem 0.42rem;
+            border-radius: 6px;
+            background: rgba(100, 255, 218, 0.08);
+            color: var(--primary);
+            font-family: ui-monospace, Menlo, Consolas, monospace;
+            font-size: 0.88em;
+            word-break: break-all;
+        }
+
+        .destinos {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.75rem;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        @media (min-width: 600px) {
+            .destinos { grid-template-columns: repeat(2, 1fr); }
+            h1 { font-size: 2.1rem; }
+        }
+
+        .destino {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            grid-template-rows: auto auto;
+            column-gap: 0.75rem;
+            align-items: center;
+            padding: 0.9rem 1rem;
+            border: 1px solid rgba(100, 255, 218, 0.15);
+            border-radius: 14px;
+            background: rgba(10, 25, 47, 0.55);
+            color: inherit;
+            text-decoration: none;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .destino:hover, .destino:focus-visible {
+            border-color: rgba(100, 255, 218, 0.5);
+            transform: translateY(-2px);
+        }
+        .destino:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+        .destino i { grid-row: 1 / 3; font-size: 1.4rem; color: var(--primary); }
+        .destino .t { font-weight: 700; font-size: 0.98rem; }
+        /* En px y no en rem: la raíz achica en pantalla angosta y un 0,8rem
+           termina por debajo del piso de lectura. */
+        .destino .q { color: var(--text-dim); font-size: max(11.5px, 0.8rem); line-height: 1.35; }
+
+        /* Buscador: sin cajas ni fondos (regla de Ale), una línea abajo. */
+        .buscar { margin: 0 auto 2rem; max-width: 460px; text-align: left; }
+        .buscar label { display: block; margin-bottom: 0.4rem; font-weight: 700; font-size: 0.95rem; }
+        .buscar__fila { display: flex; gap: 0.75rem; align-items: center; border-bottom: 1px solid rgba(100, 255, 218, 0.4); }
+        .buscar input { flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 0.4rem 0; border: 0; background: transparent; color: var(--text); font: inherit; }
+        .buscar input:focus { outline: none; }
+        .buscar__fila:focus-within { border-bottom-color: var(--primary); box-shadow: 0 1px 0 var(--primary); }
+        .buscar button { min-height: 44px; padding: 0.4rem 0.1rem; border: 0; background: transparent; color: var(--primary); font: 700 0.95rem system-ui, sans-serif; cursor: pointer; }
+        .buscar button:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+        [data-tema="claro"] .buscar__fila { border-bottom-color: rgba(10, 143, 122, 0.45); }
+
+        .volver { font-size: 0.92rem; }
+        .volver a {
+            color: var(--primary);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(100, 255, 218, 0.35);
+        }
+        .volver a:hover { border-bottom-color: var(--primary); }
+
+        /* MODO CLARO (22/12): los mismos colores del sitio, de día. Van acá
+           por lo mismo que los de arriba: tiene que verse aunque no cargue nada. */
+        :root[data-tema="claro"] {
+            --primary: #087a68;
+            --text: #0b1f33;
+            --text-dim: #24506b;
+            --bg-dark: #eef6fb;
+            color-scheme: light;
+        }
+        [data-tema="claro"] body { background: linear-gradient(180deg, #d4ecfb 0%, #eef6fb 45%, #fdf3e1 100%) fixed; }
+        [data-tema="claro"] .codigo { border-color: rgba(10, 143, 122, 0.45); }
+        [data-tema="claro"] .ruta { background: rgba(10, 143, 122, 0.08); }
+        [data-tema="claro"] .destino { background: rgba(255, 255, 255, 0.75); border-color: rgba(10, 143, 122, 0.22); box-shadow: 0 14px 30px -14px rgba(16, 60, 90, 0.28); }
+        [data-tema="claro"] .destino:hover, [data-tema="claro"] .destino:focus-visible { border-color: rgba(10, 143, 122, 0.55); }
+        [data-tema="claro"] .volver a { border-bottom-color: rgba(10, 143, 122, 0.4); }
+        [data-tema="claro"] .logo { filter: brightness(0.75) saturate(1.4) contrast(1.15) drop-shadow(0 1px 1px rgba(6, 34, 58, 0.5)); }
+        /* El sol/luna, arriba a la derecha */
+        .esquina-tema { position: fixed; top: 0.75rem; right: 0.75rem; z-index: 5; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .destino { transition: none; }
+            .destino:hover { transform: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="esquina-tema"><button type="button" class="tema-boton" data-tema-boton hidden aria-pressed="false" aria-label="Cambiar a modo claro"><svg class="tema-boton__sol" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><path d="M12 1.8v2.6M12 19.6v2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M1.8 12h2.6M19.6 12h2.6M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><svg class="tema-boton__luna" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.6 14.6A8.8 8.8 0 0 1 9.4 3.4a8.8 8.8 0 1 0 11.2 11.2z" fill="currentColor"/><circle cx="17.2" cy="5.6" r="1" fill="currentColor"/><circle cx="20.4" cy="9" r=".7" fill="currentColor"/></svg></button></div>
+    <main class="caja">
+        <img class="logo" src="./img/02-logos/logogondraworld.webp" alt="Gondra World Dev" width="250" height="58" />
+
+        <p class="codigo">Error 404</p>
+        <h1>Esta página no existe</h1>
+
+        <p class="texto">
+            La dirección <code class="ruta" id="ruta">que buscaste</code> no corresponde a
+            ninguna página del porfolio. Puede que el enlace esté viejo o que tenga una
+            letra de más.
+        </p>
+
+        <!-- Buscar en el porfolio (22/12): el buscador de la página principal
+             lee ?q= de la dirección. Se completa con las palabras de la
+             dirección que falló: «/gondraworld-dev/veterinaria» → «veterinaria». -->
+        <form class="buscar" action="./" method="get" role="search">
+            <label for="q404">¿Buscabas un proyecto?</label>
+            <span class="buscar__fila">
+                <input id="q404" name="q" type="search" placeholder="Rubro, nombre o tecnología" autocomplete="off" maxlength="80" />
+                <button type="submit">Buscar <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+            </span>
+        </form>
+
+        <div class="destinos">
+            <a class="destino" href="./">
+                <i class="bi bi-grid" aria-hidden="true"></i>
+                <span class="t">El porfolio</span>
+                <span class="q">Los proyectos, rubro por rubro</span>
+            </a>
+            <a class="destino" href="./#contacto">
+                <i class="bi bi-chat-dots" aria-hidden="true"></i>
+                <span class="t">Contacto</span>
+                <span class="q">Escribinos y te respondemos hoy</span>
+            </a>
+            <a class="destino" href="https://gondraworlddev.com.ar/servicios" target="_blank" rel="noopener">
+                <i class="bi bi-briefcase" aria-hidden="true"></i>
+                <span class="t">Servicios y precios</span>
+                <span class="q">En el sitio de la empresa</span>
+            </a>
+            <a class="destino" href="https://gondraworlddev.com.ar/tienda" target="_blank" rel="noopener">
+                <i class="bi bi-bag" aria-hidden="true"></i>
+                <span class="t">Tienda</span>
+                <span class="q">Servicios y productos para contratar</span>
+            </a>
+        </div>
+
+        <p class="volver"><a href="./">Volver al porfolio</a></p>
+    </main>
+
+    <script>
+        /* La dirección que falló es el dato que le dice a la persona si se
+           equivocó al tipear o si el enlace que siguió estaba mal. Se escribe
+           con textContent y nunca con innerHTML: lo que viene de la barra de
+           direcciones lo escribe cualquiera, y con innerHTML se estaría
+           metiendo su HTML en la página. */
+        document.getElementById('ruta').textContent = location.pathname;
+        (function () {
+            var ultimo = location.pathname.replace(/\/+$/, '').split('/').pop() || '';
+            var palabras = '';
+            try { palabras = decodeURIComponent(ultimo); } catch (e) { palabras = ultimo; }
+            palabras = palabras.replace(/\.html?$/i, '').replace(/[-_+.]+/g, ' ').trim();
+            if (palabras && !/^(gondraworld dev|404|index)$/i.test(palabras)) document.getElementById('q404').value = palabras.slice(0, 80);
+        })();
+    </script>
+    <script src="./js/tema.js" defer></script>
+</body>
+</html>

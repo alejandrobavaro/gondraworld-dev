@@ -1,0 +1,2739 @@
+@charset "UTF-8";
+/*---------------------SASS A CSS------------------------*/
+:root {
+  --primary: #64ffda;
+  --primary-dark: #4cd8b5;
+  --text: #e6f1ff;
+  --text-dim: #8892b0;
+  --bg-dark: #0a0a0a;
+  --glass-border: rgba(100, 255, 218, 0.15);
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  --anim-duration: 1.2s;
+}
+
+.page-load-animation {
+  animation: pageFadeIn var(--anim-duration) cubic-bezier(0.2, 0.9, 0.4, 1.1) forwards;
+}
+.page-load-animation .logo-wrapper {
+  animation: slideDownFade 0.8s cubic-bezier(0.2, 0.9, 0.4, 1.1) forwards;
+  animation-delay: 0.1s;
+  opacity: 0;
+}
+.page-load-animation .category-section {
+  animation: slideUpFade 0.6s cubic-bezier(0.2, 0.9, 0.4, 1.1) forwards;
+  opacity: 0;
+}
+.page-load-animation .category-section:nth-child(1) {
+  animation-delay: 0.18s;
+}
+.page-load-animation .category-section:nth-child(2) {
+  animation-delay: 0.26s;
+}
+.page-load-animation .category-section:nth-child(3) {
+  animation-delay: 0.34s;
+}
+.page-load-animation .category-section:nth-child(4) {
+  animation-delay: 0.42s;
+}
+.page-load-animation .category-section:nth-child(5) {
+  animation-delay: 0.5s;
+}
+.page-load-animation .category-section:nth-child(6) {
+  animation-delay: 0.58s;
+}
+.page-load-animation .category-section:nth-child(7) {
+  animation-delay: 0.66s;
+}
+.page-load-animation .category-section:nth-child(8) {
+  animation-delay: 0.74s;
+}
+.page-load-animation .category-section:nth-child(9) {
+  animation-delay: 0.82s;
+}
+.page-load-animation .category-section:nth-child(10) {
+  animation-delay: 0.9s;
+}
+.page-load-animation .category-section:nth-child(11) {
+  animation-delay: 0.98s;
+}
+.page-load-animation .category-section:nth-child(12) {
+  animation-delay: 1.06s;
+}
+.page-load-animation .site-footer {
+  animation: slideUpFade 0.8s cubic-bezier(0.2, 0.9, 0.4, 1.1) forwards;
+  animation-delay: 1.1s;
+  opacity: 0;
+}
+.page-load-animation .footer {
+  animation: slideUpFade 0.8s cubic-bezier(0.2, 0.9, 0.4, 1.1) forwards;
+  animation-delay: 1.3s;
+  opacity: 0;
+}
+
+@keyframes pageFadeIn {
+  0% {
+    opacity: 0;
+    background-color: #000;
+  }
+  100% {
+    opacity: 1;
+    background-color: transparent;
+  }
+}
+@keyframes slideDownFade {
+  0% {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes slideUpFade {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.background-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.layer-space {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(../img/00-fondos/fondo5b-espacioyplaneta.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  animation: slowDriftLayer1 35s ease-in-out infinite alternate;
+}
+
+.layer-space-secondary {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 105%;
+  height: 100%;
+  background-image: url(../img/00-fondos/fondo5-espacio.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  opacity: 0.7;
+  animation: slowDriftLayer2 45s ease-in-out infinite alternate-reverse;
+}
+
+.layer-vignette {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.5) 100%);
+  pointer-events: none;
+}
+
+.layer-glint {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 30% 40%, rgba(100, 255, 218, 0.08) 0%, rgba(0, 0, 0, 0) 70%);
+  pointer-events: none;
+  animation: glintMove 20s ease-in-out infinite alternate;
+}
+
+@keyframes slowDriftLayer1 {
+  0% {
+    transform: scale(1.02) translateX(-1%) translateY(-1%);
+  }
+  50% {
+    transform: scale(1.05) translateX(1%) translateY(1%);
+  }
+  100% {
+    transform: scale(1.08) translateX(-0.5%) translateY(0.5%);
+  }
+}
+@keyframes slowDriftLayer2 {
+  0% {
+    transform: scale(1.03) translateX(1%) translateY(0.5%);
+  }
+  50% {
+    transform: scale(1.06) translateX(-1%) translateY(-0.5%);
+  }
+  100% {
+    transform: scale(1.09) translateX(0.5%) translateY(1%);
+  }
+}
+@keyframes floatingGifScroll {
+  0% {
+    background-position: 0% 0%;
+  }
+  25% {
+    background-position: 10% 5%;
+  }
+  50% {
+    background-position: 20% 10%;
+  }
+  75% {
+    background-position: 10% 5%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
+}
+@keyframes glintMove {
+  0% {
+    background: radial-gradient(circle at 20% 30%, rgba(100, 255, 218, 0.1) 0%, rgba(0, 0, 0, 0) 70%);
+  }
+  50% {
+    background: radial-gradient(circle at 80% 70%, rgba(100, 255, 218, 0.12) 0%, rgba(0, 0, 0, 0) 70%);
+  }
+  100% {
+    background: radial-gradient(circle at 40% 80%, rgba(100, 255, 218, 0.08) 0%, rgba(0, 0, 0, 0) 70%);
+  }
+}
+body {
+  background-color: var(--bg-dark);
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-sm);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+/* El encabezado se comia el 68% de la primera pantalla y el primer proyecto
+   aparecia recien despues de scrollear. En un porfolio conviene que se vea
+   trabajo apenas entras, asi que se le saco aire de arriba y de abajo. */
+.logo-wrapper {
+  text-align: center;
+  padding: var(--spacing-md) 0 var(--spacing-sm);
+}
+
+/* ===== AVISOS DE LA EMPRESA =====
+   Al costado del logo, rotando: el porfolio muestra el trabajo hecho y esta
+   columna cuenta que ademas se vende. Antes ese costado estaba vacio.
+
+   Va suelta, sin caja ni fondo, como el resto de la pagina. En escritorio
+   flota a la derecha en posicion absoluta para no correr el logo, que
+   sigue centrado respecto de la pagina. */
+.zona-cabecera {
+  position: relative;
+}
+
+.avisos {
+  position: relative;
+  /* Alto fijo: los avisos se superponen, asi que sin esto el bloque
+     colapsaria y la pagina saltaria en cada cambio. */
+  min-height: 5.5rem;
+  margin: 0 auto var(--spacing-sm);
+  max-width: 20rem;
+  text-align: center;
+}
+
+.aviso {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  text-decoration: none;
+  opacity: 0;
+  /* Entra desde abajo: el movimiento vertical hace de slider sin
+     necesidad de flechas ni puntitos. */
+  transform: translateY(0.6rem);
+  visibility: hidden;
+  /* El que se va sale rapido y sin demora. */
+  transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s;
+}
+/* El que entra espera a que el anterior se haya ido del todo. Sin esta
+   demora los dos se pisan durante el cruce y, como los textos tienen
+   largos distintos, se ve un amasijo de letras encimadas cada vez que
+   cambia. */
+.aviso.esta-visible {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+  transition: opacity 0.5s ease 0.3s, transform 0.5s cubic-bezier(0.22, 0.85, 0.3, 1) 0.3s, visibility 0s 0.3s;
+}
+
+.aviso__rubro {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--primary);
+  opacity: 0.85;
+}
+
+.aviso__titulo {
+  font-size: 0.86rem;
+  line-height: 1.35;
+  color: var(--text);
+  text-wrap: balance;
+}
+
+.aviso__ir {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding-bottom: 2px;
+  font-size: 0.74rem;
+  color: var(--primary);
+}
+.aviso__ir::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--primary);
+  transform: scaleX(0.25);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.22, 0.85, 0.3, 1);
+}
+.aviso .flecha {
+  transition: transform 0.4s cubic-bezier(0.22, 0.85, 0.3, 1);
+}
+.aviso:hover .aviso__ir::after,
+.aviso:focus-visible .aviso__ir::after {
+  transform: scaleX(1);
+}
+.aviso:hover .flecha,
+.aviso:focus-visible .flecha {
+  transform: translate(3px, -3px);
+}
+
+/* Desde 900px se corre al costado del logo, en posicion absoluta para que
+   el logo siga centrado respecto de la pagina y no del hueco que deja
+   la columna. */
+@media (min-width: 900px) {
+  .avisos {
+    position: absolute;
+    right: var(--spacing-sm);
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0;
+    /* Ancho explicito: los avisos van en posicion absoluta, asi que sin
+       esto el bloque mide cero y el texto se parte palabra por palabra. */
+    width: 15rem;
+    max-width: 26vw;
+    text-align: right;
+  }
+  .aviso {
+    align-items: flex-end;
+  }
+}
+@media (min-width: 1400px) {
+  .avisos {
+    width: 18rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aviso,
+  .aviso.esta-visible {
+    transform: none;
+    transition: opacity 0.2s ease, visibility 0.2s;
+  }
+}
+
+.logo-wrapper .logo {
+  max-width: 240px;
+  height: auto;
+  filter: drop-shadow(0 0 30px rgba(100, 255, 218, 0.3));
+  transition: all 0.4s ease;
+}
+.logo-wrapper .logo:hover {
+  filter: drop-shadow(0 0 45px rgba(100, 255, 218, 0.6));
+  transform: scale(1.02);
+}
+@media (min-width: 768px) {
+  .logo-wrapper .logo {
+    max-width: 300px;
+  }
+}
+@media (min-width: 1024px) {
+  .logo-wrapper .logo {
+    max-width: 360px;
+  }
+}
+
+.hero-text {
+  text-align: center;
+  margin-bottom: var(--spacing-md);
+  padding: 0 var(--spacing-sm);
+}
+
+.main-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--primary);
+  letter-spacing: -0.5px;
+  margin-bottom: var(--spacing-xs);
+  text-shadow: 0 0 10px rgba(100, 255, 218, 0.3);
+}
+@media (min-width: 768px) {
+  .main-title {
+    font-size: 1.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .main-title {
+    font-size: 1.8rem;
+  }
+}
+
+.main-subtitle {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  letter-spacing: 0.5px;
+  text-wrap: balance;
+}
+@media (min-width: 768px) {
+  .main-subtitle {
+    font-size: 0.85rem;
+  }
+}
+
+/* La cifra que da peso al porfolio: 61 proyectos, no una promesa vaga.
+   Cada dato es una pieza indivisible: en pantalla angosta bajan enteros
+   en vez de partirse al medio ("MAR / DEL PLATA"). */
+.hero-datos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem 0;
+  margin-top: var(--spacing-sm);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+.hero-datos .dato {
+  white-space: nowrap;
+}
+.hero-datos .dato + .dato::before {
+  content: "·";
+  margin: 0 0.6rem;
+  opacity: 0.4;
+}
+.hero-datos strong {
+  color: var(--primary);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Contacto al alcance desde arriba, sin recorrer las 11 secciones, y el
+   puente con el sitio de la empresa: el porfolio muestra el trabajo hecho,
+   pero los servicios y la tienda viven en gondraworld-dev-servicios. */
+.hero-contacto {
+  margin-top: var(--spacing-sm);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem 1.6rem;
+}
+.hero-contacto a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding-bottom: 2px;
+  color: var(--primary);
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  position: relative;
+}
+.hero-contacto a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--primary);
+  transform: scaleX(0.3);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.22, 0.85, 0.3, 1);
+}
+.hero-contacto a:hover::after,
+.hero-contacto a:focus-visible::after {
+  transform: scaleX(1);
+}
+.hero-contacto .flecha {
+  transition: transform 0.4s cubic-bezier(0.22, 0.85, 0.3, 1);
+}
+.hero-contacto a:hover .flecha,
+.hero-contacto a:focus-visible .flecha {
+  transform: translateX(4px);
+}
+
+/* (La barra de rubros vieja se saco de aca: la nueva viene compilada del
+   SCSS de React en css/proyectos.css. Si quedaban las dos, se mezclaban.) */
+
+/* El ancla no puede quedar tapada por la barra fija. */
+.category-section {
+  scroll-margin-top: 5rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.category-section {
+  margin-bottom: var(--spacing-xl);
+  /* Al saltar desde los chips, que el titulo del rubro no quede pegado arriba. */
+  scroll-margin-top: var(--spacing-lg);
+}
+.category-section:last-of-type {
+  margin-bottom: var(--spacing-lg);
+}
+
+.category-header {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+  flex-wrap: wrap;
+  border-left: 2px solid rgba(100, 255, 218, 0.3);
+  padding-left: var(--spacing-md);
+}
+@media (min-width: 768px) {
+  .category-header {
+    gap: var(--spacing-lg);
+    padding-left: var(--spacing-lg);
+  }
+}
+
+.category-number {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--primary);
+  opacity: 0.6;
+  letter-spacing: 2px;
+  font-family: monospace;
+}
+@media (min-width: 768px) {
+  .category-number {
+    font-size: 0.9rem;
+  }
+}
+
+.category-title {
+  font-size: 1rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  letter-spacing: -0.3px;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.category-title i {
+  font-size: 1rem;
+  color: var(--text-dim);
+  transition: all 0.2s ease;
+}
+.category-title span {
+  color: var(--text-dim);
+  font-weight: 400;
+  transition: all 0.2s ease;
+}
+.category-title:hover i {
+  color: var(--primary);
+}
+.category-title:hover span {
+  color: var(--text);
+}
+@media (min-width: 768px) {
+  .category-title {
+    font-size: 1.1rem;
+    gap: var(--spacing-sm);
+  }
+  .category-title i {
+    font-size: 1.1rem;
+  }
+}
+
+.category-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(100, 255, 218, 0.3), transparent);
+  min-width: 60px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--spacing-lg) var(--spacing-xl);
+  justify-items: center;
+  align-items: center;
+}
+/* Dos columnas ya desde el celular: con 61 proyectos, una sola columna
+   convierte la pagina en un scroll interminable. */
+@media (min-width: 400px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md) var(--spacing-sm);
+  }
+}
+@media (min-width: 550px) {
+  .projects-grid {
+    gap: var(--spacing-lg) var(--spacing-md);
+  }
+}
+@media (min-width: 768px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg) var(--spacing-xl);
+  }
+}
+@media (min-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg) var(--spacing-xl);
+  }
+}
+@media (min-width: 1400px) {
+  .projects-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg) var(--spacing-xl);
+  }
+}
+
+/* ===== TARJETA DE PROYECTO =====
+   Toda la tarjeta es un unico destino clickeable: no hay boton aparte.
+   El logo vive en una caja de proporcion fija para que los 61 logos,
+   por distintos que sean de origen, ocupen exactamente el mismo lugar. */
+.project-card {
+  display: flex;
+  width: 100%;
+  max-width: 300px;
+  position: relative;
+}
+
+.project-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  width: 100%;
+  padding: var(--spacing-md) var(--spacing-sm);
+  text-decoration: none;
+}
+
+.project-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 116px;
+}
+@media (min-width: 768px) {
+  .project-logo {
+    height: 130px;
+  }
+}
+
+.project-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  /* Los logos son PNG recortados: la sombra sigue su silueta y los despega
+     del fondo sin necesidad de ninguna caja detras. */
+  filter:
+    drop-shadow(0 2px 4px rgba(0, 0, 0, 0.55))
+    drop-shadow(0 9px 20px rgba(0, 0, 0, 0.38));
+  transition:
+    transform 0.55s cubic-bezier(0.22, 0.85, 0.3, 1),
+    filter 0.55s cubic-bezier(0.22, 0.85, 0.3, 1);
+}
+
+/* El nombre siempre visible reemplaza al tooltip flotante:
+   la grilla se puede leer sin pasar el mouse por cada logo. */
+.project-nombre {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--text-dim);
+  position: relative;
+  padding-bottom: 7px;
+  transition: color 0.4s ease;
+}
+/* Filete que se dibuja desde el centro al pasar el mouse. */
+.project-nombre::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 28px;
+  height: 1px;
+  background: var(--primary);
+  transform: translateX(-50%) scaleX(0);
+  transition: transform 0.5s cubic-bezier(0.22, 0.85, 0.3, 1);
+}
+
+/* Un solo gesto: el logo se eleva y su sombra se abre en un halo,
+   mientras el nombre queda anclado abajo y se enciende. */
+.project-link:hover .project-logo img,
+.project-link:focus-visible .project-logo img {
+  transform: translateY(-9px) scale(1.05);
+  filter:
+    drop-shadow(0 4px 7px rgba(0, 0, 0, 0.6))
+    drop-shadow(0 18px 30px rgba(0, 0, 0, 0.5))
+    drop-shadow(0 0 24px rgba(100, 255, 218, 0.42));
+}
+.project-link:hover .project-nombre,
+.project-link:focus-visible .project-nombre {
+  color: var(--primary);
+}
+.project-link:hover .project-nombre::after,
+.project-link:focus-visible .project-nombre::after {
+  transform: translateX(-50%) scaleX(1);
+}
+.project-link:focus-visible {
+  outline: 1px solid var(--primary);
+  outline-offset: 4px;
+  border-radius: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-logo img,
+  .project-nombre,
+  .project-nombre::after {
+    transition-duration: 0.01ms;
+  }
+  .project-link:hover .project-logo img,
+  .project-link:focus-visible .project-logo img {
+    transform: none;
+  }
+}
+
+/* ===== FICHA DEL PROYECTO ===== */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 10, 0.86);
+  backdrop-filter: blur(10px);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-sm);
+  overflow-y: auto;
+}
+
+.modal-content {
+  background: linear-gradient(160deg, rgba(14, 22, 30, 0.97), rgba(8, 12, 17, 0.97));
+  border: 1px solid rgba(100, 255, 218, 0.16);
+  border-radius: 20px;
+  max-width: 520px;
+  width: 100%;
+  /* ⚠ Si la ficha es mas alta que la pantalla, con `align-items: center` en
+     el contenedor el borde de ARRIBA queda fuera y no hay forma de llegar:
+     es el defecto clasico de centrar con flexbox. Con un tope y scroll
+     propio, la ficha se recorre entera. Es lo mismo que hace la version
+     React (.proy-modal__contenido). */
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: var(--spacing-xl) var(--spacing-lg) var(--spacing-lg);
+  position: relative;
+  animation: modalFadeIn 0.28s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  font-size: 26px;
+  line-height: 1;
+  color: var(--text-dim);
+  background: none;
+  border: none;
+  padding: 6px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.modal-close:hover,
+.modal-close:focus-visible {
+  color: var(--primary);
+}
+
+.modal-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+.modal-header img {
+  width: auto;
+  height: 84px;
+  max-width: 78%;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.5));
+}
+.modal-header h2 {
+  font-size: 1.28rem;
+  font-weight: 600;
+  color: var(--text);
+  text-align: center;
+  text-wrap: balance;
+  letter-spacing: 0.01em;
+}
+
+.modal-body p {
+  color: var(--text-dim);
+  line-height: 1.65;
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Ficha tecnica en dos columnas, separada por finas lineas en vez de recuadros. */
+.modal-details {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.7rem var(--spacing-md);
+  font-size: 0.85rem;
+  padding: var(--spacing-md) 0;
+  border-top: 1px solid rgba(100, 255, 218, 0.14);
+  border-bottom: 1px solid rgba(100, 255, 218, 0.14);
+}
+.modal-details dt {
+  color: var(--text-dim);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding-top: 0.1rem;
+}
+.modal-details dd {
+  color: var(--text);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.modal-details dd a {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(100, 255, 218, 0.3);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.modal-details dd a:hover,
+.modal-details dd a:focus-visible {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+.modal-details dd.sin-dato {
+  color: var(--text-dim);
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: center;
+  padding-top: var(--spacing-lg);
+}
+
+/* Enlace de accion sin fondo ni recuadro: solo texto, flecha y subrayado que crece. */
+.modal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.2rem 0;
+  color: var(--primary);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  background: none;
+  border: none;
+  position: relative;
+}
+.modal-btn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--primary);
+  transform: scaleX(0.36);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+}
+.modal-btn:hover::after,
+.modal-btn:focus-visible::after {
+  transform: scaleX(1);
+}
+.modal-btn .flecha {
+  transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+}
+.modal-btn:hover .flecha,
+.modal-btn:focus-visible .flecha {
+  transform: translateX(5px);
+}
+
+/* El buscador entra en la barra de rubros, chico: sirve a quien ya vio
+   un proyecto y lo vuelve a buscar por nombre, no como puerta de entrada. */
+.search-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 220px;
+}
+.search-wrapper i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  pointer-events: none;
+}
+.search-wrapper input {
+  width: 100%;
+  padding: 7px 30px 7px 30px;
+  background: rgba(10, 14, 22, 0.35);
+  border: 1px solid rgba(136, 146, 176, 0.22);
+  border-radius: 50px;
+  color: var(--text);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.78rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+.search-wrapper input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 15px rgba(100, 255, 218, 0.3);
+  background: rgba(10, 10, 10, 0.9);
+}
+.search-wrapper input::placeholder {
+  color: var(--text-dim);
+  font-size: 0.75rem;
+}
+.search-wrapper .clear-search {
+  position: absolute;
+  right: 9px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--text-dim);
+  cursor: pointer;
+  padding: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+.search-wrapper .clear-search:hover {
+  color: var(--primary);
+  background: rgba(100, 255, 218, 0.1);
+}
+.search-wrapper .clear-search i {
+  position: static;
+  transform: none;
+  font-size: 0.9rem;
+}
+
+.search-info {
+  font-size: 0.72rem;
+  color: var(--primary);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+/* Sin resultados que mostrar no debe ocupar lugar en la barra. */
+.search-info:empty {
+  display: none;
+}
+
+.no-results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl);
+  margin: var(--spacing-lg) 0;
+  background: rgba(10, 10, 10, 0.5);
+  backdrop-filter: blur(4px);
+  border-radius: 24px;
+  border: 1px solid var(--glass-border);
+}
+.no-results i {
+  font-size: 3rem;
+  color: var(--text-dim);
+  margin-bottom: var(--spacing-md);
+}
+.no-results p {
+  font-size: 1rem;
+  color: var(--text);
+  margin-bottom: var(--spacing-md);
+}
+.no-results p span {
+  color: var(--primary);
+  font-weight: 600;
+}
+.no-results button {
+  background: rgba(100, 255, 218, 0.1);
+  border: 1px solid var(--primary);
+  padding: 8px 24px;
+  border-radius: 30px;
+  color: var(--primary);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.no-results button:hover {
+  background: rgba(100, 255, 218, 0.2);
+  transform: translateY(-2px);
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(100, 255, 218, 0.15);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+  z-index: 1000;
+}
+.back-to-top i {
+  font-size: 1.5rem;
+}
+.back-to-top:hover {
+  background: rgba(100, 255, 218, 0.3);
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(100, 255, 218, 0.4);
+}
+@media (max-width: 768px) {
+  .back-to-top {
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+  }
+  .back-to-top i {
+    font-size: 1.3rem;
+  }
+}
+
+/* ============================================================
+   FOOTER
+   Es el mismo footer del sitio de la empresa (React), traducido a CSS
+   plano. La intencion es que el porfolio y gondraworld-dev-servicios se
+   lean como dos partes del mismo trabajo: mismo fondo, misma grilla,
+   mismos colores.
+
+   Se fue el slider de marcas que estaba aca: de sus 28 logos, 26 ya
+   figuraban mas arriba en su propia tarjeta.
+   ============================================================ */
+.site-footer {
+  /* Fuera de .container a proposito: en el sitio de la empresa ocupa todo
+     el ancho de la pantalla, no los 1400px del contenido. */
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin-top: var(--spacing-xl);
+  padding: 4.5rem 2rem 3rem;
+  color: var(--text);
+  font-family: "Space Grotesk", sans-serif;
+  /* Fondo cosmico con velo oscuro encima para que el texto se lea. */
+  background:
+    linear-gradient(180deg, rgba(5, 12, 25, 0.82), rgba(5, 12, 25, 0.74)),
+    url("../img/00-fondos/fondo3.webp");
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  /* Esquinas redondeadas y sombra en vez de una linea recta a lo ancho. */
+  border-radius: 28px 28px 0 0;
+  box-shadow: 0 -10px 40px rgba(2, 12, 27, 0.4);
+  overflow: hidden;
+}
+
+.footer-accent {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 4px;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #64ffda, #3aa0ff, #a78bfa, #64ffda);
+  background-size: 200% 100%;
+  animation: gwFooterAccent 8s linear infinite;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.85rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.footer-logo-link {
+  display: inline-block;
+  line-height: 0;
+}
+
+/* El logo ya es redondo: flota y "respira" en vez de tener borde. */
+.footer-logo--planeta {
+  max-height: 80px;
+  width: auto;
+  filter: drop-shadow(0 0 18px rgba(230, 241, 255, 0.5)) drop-shadow(0 8px 16px rgba(0, 0, 0, 0.45));
+  animation: gwPlanetaFlota 6s ease-in-out infinite;
+}
+
+.footer-tagline {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  line-height: 1.5;
+  max-width: 260px;
+  margin: 0;
+}
+
+.footer-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #04111f;
+  text-decoration: none;
+  padding: 0.55rem 1.1rem;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #64ffda, #3aa0ff);
+  box-shadow: 0 8px 22px rgba(100, 255, 218, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.footer-cta:hover,
+.footer-cta:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(100, 255, 218, 0.4);
+}
+
+.footer-col {
+  text-align: center;
+}
+
+.footer-col__title {
+  position: relative;
+  display: inline-block;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 1.1rem;
+  padding-bottom: 0.55rem;
+}
+.footer-col__title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 34px;
+  height: 3px;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #64ffda, #3aa0ff);
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-contact__item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: #ccd6f6;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.footer-contact__item i {
+  color: var(--primary);
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+.footer-contact__item:hover,
+.footer-contact__item:focus-visible {
+  color: var(--primary);
+}
+
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.footer-nav__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: #ccd6f6;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.footer-nav__link i {
+  color: var(--primary);
+  font-size: 0.7rem;
+  transition: transform 0.2s ease;
+}
+.footer-nav__link:hover,
+.footer-nav__link:focus-visible {
+  color: var(--primary);
+}
+.footer-nav__link:hover i,
+.footer-nav__link:focus-visible i {
+  transform: translateX(3px);
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.footer-social__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  color: #ccd6f6;
+  background: rgba(17, 34, 64, 0.6);
+  border: 1px solid rgba(100, 255, 218, 0.18);
+  text-decoration: none;
+  transition: color 0.25s ease, background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.footer-social__icon:hover,
+.footer-social__icon:focus-visible {
+  color: #04111f;
+  background: var(--primary);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(100, 255, 218, 0.4);
+}
+
+.footer-bottom {
+  position: relative;
+  max-width: 1200px;
+  margin: 2.25rem auto 0;
+  padding-top: 1.5rem;
+  text-align: center;
+}
+/* Divisor corto y centrado, no una raya de lado a lado. */
+.footer-bottom::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 160px;
+  height: 2px;
+  border-radius: 50px;
+  background: linear-gradient(90deg, transparent, rgba(100, 255, 218, 0.5), transparent);
+}
+
+.footer-bottom__copy {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  margin: 0 0 0.3rem;
+}
+
+.footer-bottom__credits {
+  font-size: 0.78rem;
+  color: #ccd6f6;
+  margin: 0;
+}
+.footer-bottom__credits i {
+  color: var(--primary);
+  font-size: 0.7rem;
+  margin: 0 0.15rem;
+}
+
+.footer-bottom__credits-link {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+.footer-bottom__credits-link:hover,
+.footer-bottom__credits-link:focus-visible {
+  color: #3aa0ff;
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .site-footer {
+    padding: 5rem 3rem 3rem;
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem;
+    text-align: left;
+  }
+  .footer-brand {
+    align-items: flex-start;
+    text-align: left;
+  }
+  .footer-tagline {
+    max-width: 320px;
+  }
+  .footer-col {
+    text-align: left;
+  }
+  .footer-contact__item,
+  .footer-nav__link,
+  .footer-social {
+    justify-content: flex-start;
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-footer {
+    padding: 6rem 3.5rem 3.5rem;
+  }
+  .footer-grid {
+    grid-template-columns: 1.7fr 1.1fr 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+  }
+}
+
+@keyframes gwFooterAccent {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+@keyframes gwPlanetaFlota {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-9px) scale(1.07); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .footer-accent,
+  .footer-logo--planeta {
+    animation: none;
+  }
+}
+
+@keyframes floatLogo {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+@keyframes glowPulse {
+  0% {
+    filter: drop-shadow(0 5px 15px rgba(100, 255, 218, 0.2));
+  }
+  50% {
+    filter: drop-shadow(0 5px 25px rgba(100, 255, 218, 0.5));
+  }
+  100% {
+    filter: drop-shadow(0 5px 15px rgba(100, 255, 218, 0.2));
+  }
+}
+@keyframes glowIntense {
+  0% {
+    filter: drop-shadow(0 5px 20px rgba(100, 255, 218, 0.5));
+  }
+  50% {
+    filter: drop-shadow(0 5px 35px rgba(100, 255, 218, 0.8));
+  }
+  100% {
+    filter: drop-shadow(0 5px 20px rgba(100, 255, 218, 0.5));
+  }
+}
+
+/* ============================================================================
+   PROYECTOS QUE TODAVIA NO ESTAN PUBLICADOS
+   ----------------------------------------------------------------------------
+   Se listan igual, porque existen y se pueden mostrar, pero SIN link: un link
+   muerto en un porfolio de venta lo ve el cliente. El logo va en gris y una
+   etiqueta lo dice con palabras, no solo con el color.
+   ========================================================================== */
+.project-link.is-proximamente {
+  cursor: default;
+  position: relative;
+}
+
+.project-link.is-proximamente .project-logo img {
+  filter: grayscale(0.6) brightness(0.9);
+  opacity: 0.55;
+}
+
+.project-link.is-proximamente:hover .project-logo img {
+  transform: none;
+}
+
+/* El boton de la ficha se esconde cuando el sitio no responde. Hace falta
+   decirlo aca: `.modal-btn` declara `display: inline-flex` y eso le gana al
+   `display: none` que el navegador le da solo a `[hidden]`. */
+.modal-btn[hidden] {
+  display: none;
+}
+
+.project-proximamente {
+  display: inline-block;
+  margin-top: 0.35rem;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+/* ============================================================
+   SALTAR A LOS PROYECTOS
+   El primer tabulador. Escondido hasta que recibe el foco.
+
+   ⚠ No se esconde con display:none ni visibility:hidden — eso lo
+   sacaria del recorrido del teclado y no habria forma de llegar a
+   el, que es lo contrario de lo que se busca. Se lo corre fuera de
+   la pantalla con posicion.
+   ============================================================ */
+.saltar-al-contenido {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 3000;
+  padding: 0.7rem 1.1rem;
+  background: var(--primary);
+  color: #0a192f;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 0 0 10px 10px;
+  text-decoration: none;
+  transition: top 0.15s ease;
+}
+.saltar-al-contenido:focus {
+  top: 0;
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* El destino lleva tabindex="-1" para poder recibir el foco. Eso le dibujaria
+   un contorno al hacer clic, y no tiene sentido en un ancla vacia. */
+#proyectos:focus { outline: none; }
+
+/* ============================================================
+   SI EL SISTEMA PIDE MENOS MOVIMIENTO, SE LE HACE CASO
+   ------------------------------------------------------------
+   Arriba hay cinco bloques que apagan animaciones puntuales.
+   Esta regla es la red: agarra las que se escriban despues y a
+   las que nadie se acordo de agregarle su bloque.
+
+   Quien enciende esta preferencia suele tener una razon fisica
+   —vertigo, migrana con aura, epilepsia fotosensible—, y hay que
+   apretarla a proposito: no se prende sin querer.
+
+   NO apaga: acorta a 0,01s. Con `animation: none` las
+   animaciones que ARRANCAN invisibles (opacity: 0) dejan el
+   elemento invisible para siempre.
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ============================================================
+   LO QUE EL SISTEMA SE LLEVO ADENTRO (ficha de proyecto)
+   ------------------------------------------------------------
+   Celebra y Salon Manager absorbieron cuatro webs que antes
+   eran sueltas: lista de tareas, asignacion de mesas, tarjetas
+   de invitacion y confirmacion de asistencia. Esas webs se
+   dieron de baja, asi que no tienen tarjeta propia en la
+   grilla, pero el servicio se sigue ofreciendo.
+
+   Se muestran como items y no como un parrafo corrido porque
+   para vender siguen siendo cuatro cosas chicas y claras: quien
+   entra buscando "lo de las mesas" tiene que engancharlo de un
+   vistazo, aunque hoy sea una seccion adentro de otra cosa.
+   ============================================================ */
+.modal-incluye {
+  margin-bottom: var(--spacing-lg);
+  padding: var(--spacing-md);
+  border: 1px solid rgba(100, 255, 218, 0.14);
+  border-radius: 12px;
+}
+
+.modal-incluye__titulo {
+  margin: 0 0 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  text-align: left;
+}
+
+/* El `.modal-body p` de arriba centra todos los parrafos de la
+   ficha. Aca no: es texto de lectura, no un titulo. */
+.modal-body .modal-incluye__nota {
+  margin-bottom: 0.85rem;
+  font-size: 0.82rem;
+  text-align: left;
+}
+
+.modal-incluye__lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.modal-incluye__item {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.55rem 0.7rem;
+  border-left: 2px solid var(--primary);
+  border-radius: 8px;
+  background: rgba(100, 255, 218, 0.04);
+}
+
+.modal-incluye__item strong {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.modal-incluye__donde {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--primary);
+}
+
+.modal-incluye__detalle {
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--text-dim);
+}
+
+/* ============================================================
+   EL MINIMO PARA PODER TOCAR — enlaces del hero y del pie
+   ------------------------------------------------------------
+   Medido en el navegador: estos doce enlaces dibujaban entre 16 y
+   20 px de alto. La WCAG 2.5.8 pide 24 como minimo, y son enlaces
+   de navegacion de verdad —Inicio, Servicios, Tienda, el correo,
+   el WhatsApp—, no palabras sueltas adentro de un parrafo: la
+   excepcion de "texto en linea" no los cubre.
+
+   Se les da altura minima y se centra el texto adentro. El tamaño
+   de la letra no cambia: lo unico que crece es la caja, y en el
+   pie eso se nota como un poco mas de aire entre renglones.
+
+   La barra de rubros se resuelve aparte, con area invisible, porque
+   ahi son 19 chips en varias filas y agrandarlos de verdad empujaba
+   media pantalla. Aca son doce y el lugar sobra.
+   ============================================================ */
+.hero-contacto a,
+.footer-nav a,
+.footer-contact a,
+.footer-bottom__credits a {
+  min-height: 24px;
+  align-items: center;
+}
+
+/* El de creditos vive adentro de un parrafo, asi que es `inline` — y a un
+   inline el `min-height` no le hace nada: se lo ignora. Por eso seguia
+   midiendo 16px cuando los otros ya estaban en 24. Se pasa a inline-flex,
+   que acepta la altura sin cortar el renglon donde esta metido. */
+.footer-bottom__credits a {
+  display: inline-flex;
+}
+
+/* ===== ENLACES DE LA CABECERA (CV y Casos) =====
+   Chicos y debajo del logo: mismo gesto que el resto del sitio, texto
+   turquesa con un subrayado que crece. */
+.cabecera-enlaces {
+  display: flex;
+  justify-content: center;
+  gap: 1.4rem;
+  margin-top: 0.6rem;
+}
+.cabecera-enlaces a {
+  position: relative;
+  color: var(--primary);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding-bottom: 2px;
+}
+.cabecera-enlaces a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--primary);
+  transform: scaleX(0.3);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.22, 0.85, 0.3, 1);
+}
+.cabecera-enlaces a:hover::after,
+.cabecera-enlaces a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* ============================================================
+   SEGUNDA VUELTA (20/12): DOS VISTAS, «PEDÍ TU SISTEMA» Y TODO EL ANCHO
+   ============================================================ */
+
+/* ---- Todo el ancho de la pantalla ----
+   Antes el contenido quedaba en una columna de 1400px y en pantallas
+   grandes sobraban franjas vacías a los costados. */
+.container {
+  max-width: none;
+  padding: 0 clamp(1rem, 2.5vw, 3rem);
+}
+.footer-grid,
+.footer-bottom {
+  max-width: none;
+}
+.footer-grid {
+  padding-left: clamp(0rem, 2vw, 2rem);
+  padding-right: clamp(0rem, 2vw, 2rem);
+}
+/* La grilla de logos suma columnas a medida que hay lugar. */
+@media (min-width: 1700px) {
+  .projects-grid { grid-template-columns: repeat(5, 1fr); }
+}
+@media (min-width: 2100px) {
+  .projects-grid { grid-template-columns: repeat(6, 1fr); }
+}
+@media (min-width: 2600px) {
+  .projects-grid { grid-template-columns: repeat(7, 1fr); }
+}
+/* El ancla de cada rubro no puede quedar tapada por la barra pegajosa. */
+.category-section {
+  scroll-margin-top: 7rem;
+}
+/* Los rubros de la vista de logos van separados de la barra. */
+.proyectos__cuerpo[data-vista="logos"] {
+  padding-top: var(--spacing-sm);
+}
+.proyectos__cuerpo[data-vista="logos"] .project-link {
+  cursor: pointer;
+}
+/* El cartel de los que todavía no están publicados, chico y tenue. */
+.project-proximamente {
+  pointer-events: none;
+}
+
+/* ---- El logo de arriba lleva a la web ---- */
+.logo-enlace {
+  display: inline-block;
+  line-height: 0;
+}
+
+/* ---- Selector de vista: Logos / Tarjetas ----
+   Bien visible arriba de la grilla, dentro de la barra pegajosa (se ve
+   siempre). Mismo lenguaje que el filtro por
+   estado (dos botones pegados, el puesto con fondo), pero más grande:
+   es la primera decisión de cómo mirar el porfolio. */
+.vistas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0;
+}
+.vistas__titulo {
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-right: 0.3rem;
+}
+.vistas__boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.42rem 1.05rem;
+  border: 1px solid rgba(100, 255, 218, 0.3);
+  border-radius: 999px;
+  background: rgba(6, 13, 26, 0.55);
+  color: var(--text);
+  font: 600 0.9rem "Space Grotesk", sans-serif;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.vistas__boton:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.vistas__boton.esta-puesta {
+  background: rgba(100, 255, 218, 0.16);
+  border-color: var(--primary);
+  color: var(--primary);
+  box-shadow: 0 0 18px rgba(100, 255, 218, 0.18);
+}
+.vistas__boton:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Dentro de la barra de rubros (20/12): compacto, del mismo lenguaje que el
+   filtro por estado (dos botones pegados, el puesto con fondo). Antes era
+   grande y empujaba los controles a un renglón propio; ahora la barra entra
+   en uno o dos renglones. El «Ver como» se saca de la vista: el grupo ya
+   tiene su aria-label y los íconos + palabra se explican solos. */
+.barra-rubros .vistas {
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  gap: 0;
+  border: 1px solid rgba(100, 255, 218, 0.22);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.barra-rubros .vistas__titulo { display: none; }
+.barra-rubros .vistas__boton {
+  gap: 0.35rem;
+  padding: 0.3rem 0.75rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #8892b0;
+  font-size: max(11.5px, 0.74rem);
+}
+.barra-rubros .vistas__boton:hover { color: var(--text); }
+.barra-rubros .vistas__boton.esta-puesta {
+  background: rgba(100, 255, 218, 0.14);
+  color: var(--primary);
+  box-shadow: none;
+}
+.barra-rubros .vistas__boton:focus-visible { outline-offset: -2px; }
+/* En el celular quedan los íconos solos (la palabra sigue para el lector de
+   pantalla): así vista, estado y buscador entran en un solo renglón. */
+@media (max-width: 767px) {
+  .barra-rubros .vistas__boton { padding: 0.32rem 0.5rem; }
+  .barra-rubros .vistas__texto {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+/* ---- «Pedí tu sistema» ----
+   22/12 (regla de Ale: botones sin fondo ni borde, igual que la web
+   React): texto en mayúsculas con un subrayado de luz que se enciende.
+   La única «barra» es esa línea de abajo, no un fondo. */
+.pedi-sistema {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: var(--spacing-md);
+  min-height: 44px;
+  padding: 0.55rem 0.2rem 0.7rem;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(90deg, var(--gw-acento, #64ffda), var(--gw-acento-3, #4fb8ff) 60%, transparent) no-repeat left bottom / 100% 2px;
+  color: var(--gw-acento-texto, #64ffda);
+  font: 700 1rem "Space Grotesk", sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  text-shadow: 0 0 14px rgba(100, 255, 218, calc(0.35 * var(--gw-brillo-k, 1)));
+  box-shadow: none;
+  transition: transform 0.25s ease, background-size 0.35s ease, text-shadow 0.25s ease;
+}
+.pedi-sistema:hover,
+.pedi-sistema:focus-visible {
+  transform: translateY(-2px);
+  background-size: 100% 3px;
+  text-shadow: 0 0 20px rgba(100, 255, 218, calc(0.6 * var(--gw-brillo-k, 1)));
+}
+.pedi-sistema:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+/* En la fila de enlaces de la cabecera, chico y sin subrayado. */
+.cabecera-enlaces {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.4rem;
+}
+.cabecera-enlaces a.pedi-sistema--chico {
+  margin-top: 0;
+  padding: 0.35rem 0.1rem 0.45rem;
+  font-size: 0.78rem;
+  color: var(--gw-acento-texto, #64ffda);
+}
+.cabecera-enlaces a.pedi-sistema--chico::after {
+  display: none;
+}
+
+/* ---- Cierre: pedí el tuyo ---- */
+.pedi-cierre {
+  text-align: center;
+  margin: var(--spacing-xl) 0;
+  padding: var(--spacing-xl) var(--spacing-sm);
+  border-top: 1px solid rgba(100, 255, 218, 0.15);
+}
+.pedi-cierre__titulo {
+  font-size: clamp(1.3rem, 2.6vw, 2rem);
+  color: var(--primary);
+  font-weight: 600;
+}
+.pedi-cierre__texto {
+  margin: 0.8rem auto 0;
+  max-width: 46rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+.pedi-cierre__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem 1.8rem;
+}
+.pedi-cierre__otro {
+  margin-top: var(--spacing-md);
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.pedi-cierre__otro:hover,
+.pedi-cierre__otro:focus-visible {
+  text-decoration: underline;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pedi-sistema, .vistas__boton { transition: none; }
+}
+/* En el celular: dos columnas de logos (una sola era un scroll eterno) y
+   el selector de vista más compacto, para que la barra pegajosa no se
+   coma media pantalla. */
+@media (min-width: 340px) and (max-width: 399px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md) var(--spacing-sm);
+  }
+}
+@media (max-width: 767px) {
+  .vistas__titulo { display: none; }
+  .vistas__boton { padding: 0.32rem 0.85rem; font-size: 0.82rem; }
+}
+
+/* ============================================================
+   TERCERA VUELTA (20/12): LAS SECCIONES DE LA HOME DE LA WEB
+   Novedades, filtro por tecnología, gráficas, problemas, cómo
+   trabajamos, muro de marcas, equipo y preguntas frecuentes.
+   Todo a lo ancho de la pantalla.
+   ============================================================ */
+
+/* ---- Piezas comunes ---- */
+.seccion {
+  padding: clamp(3rem, 6vw, 5.5rem) 0;
+  border-top: 1px solid rgba(100, 255, 218, 0.1);
+  scroll-margin-top: 1rem;
+}
+.seccion-cabeza {
+  text-align: center;
+  margin-bottom: clamp(1.8rem, 3.5vw, 3rem);
+}
+.seccion-cabeza--fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 1.5rem;
+  text-align: left;
+  margin-bottom: 1rem;
+}
+.seccion-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 0.7rem;
+}
+.seccion-titulo {
+  font-size: clamp(1.45rem, 3vw, 2.3rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text);
+  text-wrap: balance;
+}
+.seccion-cabeza--fila .seccion-titulo {
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.seccion-sub {
+  margin-top: 0.7rem;
+  color: var(--text-dim);
+  font-size: clamp(0.9rem, 1.3vw, 1.02rem);
+  line-height: 1.6;
+}
+.seccion-cabeza--fila .seccion-sub { margin-top: 0; flex: 1; }
+.seccion-ir {
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+.seccion-ir:hover, .seccion-ir:focus-visible { text-decoration: underline; }
+.seccion-accion {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem 1.8rem;
+  margin-top: clamp(1.8rem, 3vw, 2.6rem);
+}
+.seccion-accion .pedi-sistema { margin-top: 0; }
+.texto-degrade {
+  background: linear-gradient(100deg, #64ffda 0%, #4fb8ff 55%, #a78bfa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Lo que entra en pantalla sube y aparece, una sola vez (js/secciones.js). */
+[data-aparece] {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 0.85, 0.3, 1);
+}
+[data-aparece].esta-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---- Por qué elegirnos ---- */
+.confianza {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.8rem;
+  margin: 0 0 clamp(1.8rem, 3vw, 2.6rem);
+}
+.confianza__item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid rgba(100, 255, 218, 0.14);
+  border-radius: 14px;
+  background: rgba(6, 13, 26, 0.55);
+  color: var(--text-dim);
+  font-size: 0.86rem;
+  line-height: 1.35;
+}
+.confianza__item i { font-size: 1.5rem; color: var(--primary); }
+.confianza__item strong { display: block; color: var(--text); font-size: 0.95rem; }
+.confianza__item:nth-child(2) { transition-delay: 0.08s; }
+.confianza__item:nth-child(3) { transition-delay: 0.16s; }
+.confianza__item:nth-child(4) { transition-delay: 0.24s; }
+
+/* ---- Novedades: la tira que corre sola ---- */
+.novedades { margin-bottom: clamp(1.8rem, 3vw, 2.6rem); }
+.novedades__tira {
+  overflow: hidden;
+  padding: 0.6rem 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.novedades__pista {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+  animation: novedadesCorre calc(var(--cuantos, 20) * 3.2s) linear infinite;
+}
+.novedades__tira:hover .novedades__pista,
+.novedades__tira:focus-within .novedades__pista { animation-play-state: paused; }
+@keyframes novedadesCorre { to { transform: translateX(calc(-50% - 0.5rem)); } }
+.novedad {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-width: 290px;
+  padding: 0.7rem 1rem 0.7rem 0.7rem;
+  border: 1px solid rgba(100, 255, 218, 0.18);
+  border-radius: 16px;
+  background: rgba(6, 13, 26, 0.7);
+  color: var(--text);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.novedad:hover, .novedad:focus-visible {
+  border-color: var(--primary);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4), 0 0 18px rgba(100, 255, 218, 0.15);
+}
+.novedad:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.novedad__logo {
+  flex: 0 0 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+}
+.novedad__logo img { max-width: 52px; max-height: 52px; object-fit: contain; }
+.novedad__texto { display: flex; flex-direction: column; gap: 0.2rem; flex: 1; }
+.novedad__nombre { font-weight: 600; font-size: 0.95rem; }
+.novedad__fecha { font-size: 0.74rem; color: var(--text-dim); }
+.novedad__estado {
+  align-self: flex-start;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid rgba(160, 124, 245, 0.6);
+  color: #c4b1fa;
+  white-space: nowrap;
+}
+.novedad__estado.es-vivo { border-color: rgba(100, 255, 218, 0.5); color: var(--primary); }
+
+/* ---- Filtro por tecnología (debajo de la barra de rubros) ---- */
+.tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem;
+  margin: -0.6rem 0 1.6rem;
+}
+.tecnologias__titulo {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-right: 0.3rem;
+}
+.tecnologias__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.7rem;
+  border: 1px solid rgba(100, 255, 218, 0.18);
+  border-radius: 999px;
+  background: rgba(6, 13, 26, 0.5);
+  color: var(--text-dim);
+  font: 500 0.78rem "Space Grotesk", sans-serif;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+.tecnologias__chip span { opacity: 0.7; font-variant-numeric: tabular-nums; }
+.tecnologias__chip:hover { color: var(--text); border-color: rgba(100, 255, 218, 0.45); }
+.tecnologias__chip.esta-puesta { color: var(--primary); border-color: var(--primary); background: rgba(100, 255, 218, 0.12); }
+.tecnologias__chip:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+@media (max-width: 767px) {
+  .tecnologias { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; padding-bottom: 0.3rem; margin-top: 0; }
+  .tecnologias::-webkit-scrollbar { display: none; }
+  .tecnologias__chip, .tecnologias__titulo { flex-shrink: 0; }
+}
+
+/* ---- En números: las gráficas ---- */
+.numeros__grilla {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+}
+@media (min-width: 1000px) {
+  .numeros__grilla { grid-template-columns: repeat(3, 1fr); }
+  .grafica--ancha { grid-column: 1 / -1; }
+}
+.grafica {
+  margin: 0;
+  padding: clamp(1rem, 2vw, 1.6rem);
+  border: 1px solid rgba(100, 255, 218, 0.12);
+  border-radius: 18px;
+  background: rgba(10, 25, 47, 0.72);
+  display: flex;
+  flex-direction: column;
+}
+.grafica figcaption {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+.grafica__svg { width: 100%; height: auto; display: block; overflow: visible; }
+.grafica[data-grafica="estado"] .grafica__svg { max-width: 280px; margin: 0 auto; }
+.grafica__etiqueta { fill: #c3cde0; font: 500 12px "Space Grotesk", sans-serif; }
+.grafica__valor { fill: #e6f1ff; font: 600 12px "Space Grotesk", sans-serif; }
+.grafica__eje { fill: #6b7896; font: 10px "Space Grotesk", sans-serif; }
+.grafica__guia { stroke: rgba(136, 146, 176, 0.14); stroke-width: 1; }
+.grafica__base { stroke: rgba(136, 146, 176, 0.35); stroke-width: 1; }
+.grafica__zona { fill: transparent; }
+.grafica__fila:hover .grafica__zona { fill: rgba(100, 255, 218, 0.05); }
+.grafica__fila { cursor: default; }
+/* Las barras crecen desde la base al aparecer, una detrás de otra. */
+.grafica__crece {
+  transform-box: fill-box;
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 0.9s cubic-bezier(0.22, 0.85, 0.3, 1);
+  transition-delay: calc(var(--i, 0) * 45ms);
+}
+.grafica__crece--sube { transform-origin: center bottom; transform: scaleY(0); }
+.grafica.esta-visible .grafica__crece { transform: none; }
+.grafica__valor { opacity: 0; transition: opacity 0.4s ease; transition-delay: calc(0.5s + var(--i, 0) * 45ms); }
+.grafica.esta-visible .grafica__valor { opacity: 1; }
+/* El anillo se dibuja de 0 a su largo. */
+.grafica__anillo-fondo { fill: none; stroke: rgba(136, 146, 176, 0.12); stroke-width: 26; }
+.grafica__arco {
+  fill: none;
+  stroke-width: 26;
+  stroke-dasharray: 0 var(--largo);
+  transition: stroke-dasharray 1.3s cubic-bezier(0.22, 0.85, 0.3, 1);
+}
+.grafica.esta-visible .grafica__arco { stroke-dasharray: var(--fin) var(--largo); }
+.grafica__centro { fill: #e6f1ff; font: 700 38px "Space Grotesk", sans-serif; }
+.grafica__centro-sub { fill: #8892b0; font: 500 13px "Space Grotesk", sans-serif; }
+.grafica__leyenda {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 1.2rem;
+  margin-top: 0.9rem;
+  font-size: 0.82rem;
+  color: #c3cde0;
+}
+.grafica__leyenda span { display: inline-flex; align-items: center; gap: 0.4rem; }
+.grafica__leyenda i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.grafica__tabla { margin-top: auto; padding-top: 0.9rem; font-size: 0.82rem; color: var(--text-dim); }
+.grafica__tabla summary { cursor: pointer; color: var(--primary); width: fit-content; }
+.grafica__tabla table { width: 100%; margin-top: 0.6rem; border-collapse: collapse; }
+.grafica__tabla th, .grafica__tabla td { padding: 0.3rem 0.5rem; border-bottom: 1px solid rgba(136, 146, 176, 0.15); text-align: right; }
+.grafica__tabla th:first-child { text-align: left; font-weight: 500; color: #c3cde0; }
+.grafica__tabla thead th { color: var(--text); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) {
+  .grafica__crece, .grafica__arco, .grafica__valor { transition: none; }
+}
+
+/* ---- Problemas que resolvemos ---- */
+.problemas-html__grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1rem;
+}
+.problema-html {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1.3rem 1.3rem 1.1rem;
+  border: 1px solid rgba(100, 255, 218, 0.12);
+  border-radius: 16px;
+  background: rgba(10, 25, 47, 0.72);
+  color: var(--text);
+  text-decoration: none;
+  overflow: hidden;
+  transition: border-color 0.25s ease, transform 0.25s ease, opacity 0.7s ease;
+}
+.problema-html::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--color, var(--primary));
+}
+.problema-html:hover, .problema-html:focus-visible { border-color: rgba(100, 255, 218, 0.45); transform: translateY(-4px); }
+.problema-html__icono {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--color, var(--primary));
+  font-size: 1.35rem;
+}
+.problema-html__titulo { font-weight: 600; font-size: 1.02rem; line-height: 1.35; }
+.problema-html__solucion { color: var(--text-dim); font-size: 0.88rem; line-height: 1.5; }
+.problema-html__solucion i { color: var(--primary); }
+.problema-html__ir { margin-top: auto; color: var(--primary); font-size: 0.85rem; }
+
+/* ---- Cómo trabajamos: la línea de tiempo ---- */
+.como__linea {
+  list-style: none;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(1rem, 2.5vw, 2.5rem);
+  opacity: 1;
+  transform: none;
+}
+/* La línea que une las etapas se dibuja de izquierda a derecha. */
+.como__linea::before {
+  content: "";
+  position: absolute;
+  top: 34px;
+  left: 6%;
+  right: 6%;
+  height: 2px;
+  background: linear-gradient(90deg, #64ffda, #4fb8ff, #a78bfa);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1.6s cubic-bezier(0.22, 0.85, 0.3, 1);
+}
+.como__linea.esta-visible::before { transform: scaleX(1); }
+.como__paso {
+  position: relative;
+  text-align: center;
+  padding: 0 0.5rem;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  transition-delay: calc(0.3s + var(--i) * 0.35s);
+}
+.como__linea.esta-visible .como__paso { opacity: 1; transform: none; }
+.como__num {
+  position: absolute;
+  top: -1.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 4.5rem;
+  font-weight: 700;
+  color: rgba(100, 255, 218, 0.1);
+  line-height: 1;
+  pointer-events: none;
+}
+.como__icono {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 1rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #0a192f;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  font-size: 1.6rem;
+  box-shadow: 0 0 0 6px rgba(10, 25, 47, 0.9), 0 0 26px rgba(100, 255, 218, 0.3);
+}
+.como__linea.esta-visible .como__icono { animation: comoLate 2.4s ease-in-out infinite; animation-delay: calc(1.2s + var(--i) * 0.35s); }
+@keyframes comoLate {
+  0%, 100% { box-shadow: 0 0 0 6px rgba(10, 25, 47, 0.9), 0 0 18px rgba(100, 255, 218, 0.25); }
+  50% { box-shadow: 0 0 0 6px rgba(10, 25, 47, 0.9), 0 0 34px rgba(100, 255, 218, 0.55); }
+}
+.como__titulo { font-size: 1.1rem; font-weight: 600; color: var(--text); margin-bottom: 0.5rem; }
+.como__texto { color: var(--text-dim); font-size: 0.92rem; line-height: 1.6; }
+@media (max-width: 860px) {
+  .como__linea { grid-template-columns: 1fr; gap: 2rem; padding-left: 0.5rem; }
+  .como__linea::before { top: 0; bottom: 0; left: calc(0.5rem + 33px); right: auto; width: 2px; height: auto; transform: scaleY(0); transform-origin: top; background: linear-gradient(180deg, #64ffda, #4fb8ff, #a78bfa); }
+  .como__linea.esta-visible::before { transform: scaleY(1); }
+  .como__paso { display: grid; grid-template-columns: 68px 1fr; column-gap: 1rem; text-align: left; padding: 0; }
+  .como__icono { grid-row: span 2; margin: 0; }
+  .como__num { left: auto; right: 0; transform: none; font-size: 3rem; top: -0.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .como__linea::before, .como__paso { transition: none; }
+  .como__linea.esta-visible .como__icono { animation: none; }
+}
+
+/* ---- Muro de marcas ---- */
+.muro__tiras { display: grid; gap: 1.2rem; margin: 0 calc(-1 * clamp(1rem, 2.5vw, 3rem)); }
+.muro__tira {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+.muro__pista { display: flex; align-items: center; gap: clamp(1.5rem, 3vw, 3rem); width: max-content; animation: muroIzq 140s linear infinite; }
+.muro__tira--der .muro__pista { animation-name: muroDer; }
+.muro__tira:hover .muro__pista { animation-play-state: paused; }
+@keyframes muroIzq { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes muroDer { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+.muro__item { display: grid; place-items: center; height: 84px; padding: 0 0.3rem; }
+.muro__item img {
+  max-height: 72px;
+  max-width: 190px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5)) grayscale(0.25);
+  opacity: 0.85;
+  transition: filter 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
+}
+.muro__item:hover img, .muro__item:focus-visible img { filter: drop-shadow(0 0 16px rgba(100, 255, 218, 0.45)); opacity: 1; transform: scale(1.08); }
+@media (prefers-reduced-motion: reduce) {
+  .muro__pista, .novedades__pista { animation: none; }
+  .muro__tira, .novedades__tira { overflow-x: auto; }
+}
+
+/* ---- Equipo ---- */
+.equipo__grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+  gap: 1.2rem;
+}
+.persona {
+  display: flex;
+  gap: clamp(1rem, 2.5vw, 2rem);
+  align-items: center;
+  padding: clamp(1.2rem, 2.5vw, 2rem);
+  border: 1px solid rgba(100, 255, 218, 0.14);
+  border-radius: 20px;
+  background: rgba(10, 25, 47, 0.72);
+}
+.persona:nth-child(2) { transition-delay: 0.15s; }
+.persona__foto {
+  flex: 0 0 auto;
+  width: clamp(110px, 12vw, 160px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid rgba(100, 255, 218, 0.5);
+  box-shadow: 0 0 28px rgba(100, 255, 218, 0.2);
+}
+.persona__nombre { font-size: 1.25rem; font-weight: 600; color: var(--text); }
+.persona__rol { color: var(--primary); font-size: 0.88rem; margin: 0.25rem 0 0.6rem; }
+.persona__bio { color: var(--text-dim); font-size: 0.92rem; line-height: 1.6; }
+.persona__redes { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem; margin-top: 0.9rem; }
+.persona__redes a { color: var(--text-dim); font-size: 1.2rem; text-decoration: none; }
+.persona__redes a:hover, .persona__redes a:focus-visible { color: var(--primary); }
+.persona__redes .persona__cv {
+  font-size: 0.85rem;
+  padding: 0.3rem 0.85rem;
+  border: 1px solid rgba(100, 255, 218, 0.4);
+  border-radius: 999px;
+  color: var(--primary);
+}
+@media (max-width: 560px) {
+  .persona { flex-direction: column; text-align: center; }
+  .persona__redes { justify-content: center; }
+}
+
+/* ---- Preguntas frecuentes ---- */
+.faq-html__grupos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+  gap: 1.2rem 1.6rem;
+  align-items: start;
+}
+.faq-html__cat {
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 0.6rem;
+}
+.faq-html__item {
+  border: 1px solid rgba(100, 255, 218, 0.12);
+  border-radius: 12px;
+  background: rgba(10, 25, 47, 0.72);
+  margin-bottom: 0.55rem;
+  transition: border-color 0.2s ease;
+}
+.faq-html__item[open] { border-color: rgba(100, 255, 218, 0.4); }
+.faq-html__item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 1rem;
+  color: var(--text);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+.faq-html__item summary::-webkit-details-marker { display: none; }
+.faq-html__item summary::after {
+  content: "+";
+  flex: 0 0 auto;
+  font-size: 1.3rem;
+  line-height: 1;
+  color: var(--primary);
+  transition: transform 0.25s ease;
+}
+.faq-html__item[open] summary::after { transform: rotate(45deg); }
+.faq-html__item summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 12px; }
+.faq-html__item p {
+  padding: 0 1rem 1rem;
+  color: var(--text-dim);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  animation: faqAbre 0.3s ease;
+}
+@keyframes faqAbre { from { opacity: 0; transform: translateY(-4px); } }
+@media (prefers-reduced-motion: reduce) {
+  .faq-html__item p { animation: none; }
+  [data-aparece] { opacity: 1; transform: none; transition: none; }
+}
+
+/* Vista de logos a todo el ancho (pedido de Ale 20/12): las columnas salen
+   del ancho disponible, unos 230 px por logo, en vez de cortes fijos. Así
+   en 1300 px entran 5 y no quedan 3 con un hueco grande entre cada uno. */
+@media (min-width: 768px) {
+  .projects-grid {
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: var(--spacing-lg) var(--spacing-md);
+  }
+}
+
+/* «Hecho con» oculto (20/12): el atributo hidden gana sobre el display:flex. */
+.tecnologias[hidden] { display: none !important; }
+
+/* ============================================================
+   CELULAR (revisión 20/12, medido a 360 y 390 px)
+   ------------------------------------------------------------
+   Todo lo de acá abajo es solo para pantallas angostas: en
+   escritorio no cambia nada.
+   ============================================================ */
+@media (max-width: 767px) {
+  /* Vista de logos: el logo más alto mide 75 px (js/proyectos.js), pero la
+     caja reservaba 116 y la celda tenía mucho relleno. Con 216 proyectos
+     eran 33.000 px de scroll solo de logos. */
+  .project-logo { height: 80px; }
+  .project-link {
+    gap: 0.4rem;
+    padding: 0.75rem 0.4rem;
+  }
+  .projects-grid { gap: 0.5rem 0.75rem; }
+  .category-section { margin-bottom: var(--spacing-lg); }
+  .category-header { margin-bottom: var(--spacing-sm); }
+}
+/* Dos columnas también en los celulares de 360 px: con una sola, la lista
+   de logos se hacía eterna. */
+@media (min-width: 340px) and (max-width: 399px) {
+  .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Celular: zonas de toque de 40 px como mínimo y ninguna letra por debajo
+   de 12 px. Donde agrandar el botón cambiaría el diseño, se agranda solo
+   la zona invisible que escucha el dedo (un ::before transparente). */
+@media (max-width: 767px) {
+  .cabecera-enlaces a:not(.pedi-sistema--chico)::before,
+  .seccion-ir::before,
+  .pedi-cierre__otro::before,
+  .persona__redes a:not(.persona__cv)::before,
+  .grafica__tabla summary::before {
+    content: "";
+    position: absolute;
+    left: -8px;
+    right: -8px;
+    top: 50%;
+    height: 40px;
+    transform: translateY(-50%);
+  }
+  .seccion-ir,
+  .pedi-cierre__otro,
+  .persona__redes a,
+  .grafica__tabla summary { position: relative; }
+  .persona__redes a:not(.persona__cv) { min-width: 28px; text-align: center; }
+  .cabecera-enlaces a.pedi-sistema--chico { min-height: 40px; padding: 0.65rem 1.1rem; }
+  .persona__redes .persona__cv { min-height: 40px; display: inline-flex; align-items: center; }
+  .footer-cta { min-height: 44px; }
+  .footer-contact,
+  .footer-nav { gap: 0; }
+  .footer-nav a,
+  .footer-contact a,
+  .footer-bottom__credits a { min-height: 40px; }
+
+  /* Controles de la barra pegajosa: 40 px de alto para el dedo. */
+  /* (Con «body» adelante: css/proyectos.css se carga después y si no, gana.) */
+  .barra-rubros .vistas__boton,
+  body .barra-rubros__estado button { min-height: 40px; }
+  .barra-rubros .vistas__boton { min-width: 42px; justify-content: center; padding-left: 0.65rem; padding-right: 0.65rem; }
+  /* 16 px en el campo: con menos, el iPhone hace zoom al tocarlo. */
+  body .barra-rubros__campo input { min-height: 40px; font-size: 16px; }
+
+  /* Letras chicas: piso de 12 px. */
+  .aviso__rubro,
+  .aviso__ir,
+  .novedad__estado,
+  .novedad__fecha,
+  .project-proximamente,
+  body .proyectos__datos,
+  body .barra-rubros__resultados,
+  .seccion-eyebrow,
+  .barra-rubros .vistas__boton,
+  body .barra-rubros__estado button { font-size: 12px; }
+  .grafica__eje { font-size: 12px; }
+
+  /* Título del rubro: la línea decorativa sigue al lado del título en vez
+     de caer sola a un segundo renglón. */
+  .category-line { min-width: 16px; }
+}
+
+/* Celular: al saltar a un rubro, el título no queda debajo de la barra
+   pegada (que con los controles de 40 px es más alta) ni de su velo. */
+@media (max-width: 767px) {
+  .category-section,
+  body .proy-categoria { scroll-margin-top: calc(var(--alto-barra-rubros, 7rem) + 30px); }
+}
+
+/* Celular: los datos del hero (216 proyectos · 68 en línea…) en dos
+   renglones al centro. En un solo renglón el último dato caía encima de
+   los televisores del fondo y no se leía. */
+@media (max-width: 767px) {
+  body .proyectos__datos {
+    max-width: 19rem;
+    margin-left: auto;
+    margin-right: auto;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9), 0 0 2px rgba(0, 0, 0, 0.8);
+  }
+}
+
+/* Celular: la cruz que limpia la búsqueda escucha el dedo en 40 px. */
+@media (max-width: 767px) {
+  body .barra-rubros__limpiar::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 40px;
+    height: 40px;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Celular: menos aire muerto entre el cierre «¿Querés uno así…?» y el pie. */
+@media (max-width: 767px) {
+  .pedi-cierre {
+    margin-bottom: var(--spacing-sm);
+    padding-bottom: var(--spacing-md);
+  }
+}
+
+/* Celular: la navegación del pie en dos columnas. Con 40 px por enlace
+   (para el dedo) eran ocho renglones uno abajo del otro. */
+@media (max-width: 767px) {
+  .footer-nav {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    column-gap: 1.75rem;
+  }
+  .footer-nav .footer-nav__link {
+    justify-content: flex-start;
+    white-space: nowrap;
+  }
+}
+
+/* Celular angosto (hasta 420 px): vista + estado + buscador no entraban en
+   el renglón y el buscador quedaba cortado contra el borde. Los números de
+   «En línea 68 / Todos 216» se esconden acá (ya están en el hero, arriba)
+   y el buscador toma todo lo que sobra. */
+@media (max-width: 420px) {
+  body .barra-rubros__estado button span { display: none; }
+  body .barra-rubros__campo { min-width: 0; }
+  .barra-rubros .vistas__boton { min-width: 40px; padding-left: 0.5rem; padding-right: 0.5rem; }
+  body .barra-rubros__buscar { flex: 1 1 auto; min-width: 0; }
+  /* Vacío no hace falta el lugar de la cruz: así entra «Buscar…» entero. */
+  body .barra-rubros__campo input:placeholder-shown { padding-right: 6px; }
+  body .barra-rubros__campo input::placeholder { font-size: 13px; }
+}
+
+/* ============================================================
+   BÚSQUEDAS, FAQ Y ACCESIBILIDAD (22/12, «profesionalizalo»)
+   Con las variables de css/tema.css: se ve bien de día y de noche.
+   ============================================================ */
+
+/* Foco visible en TODO lo que se puede tabular. Con :where no pesa nada:
+   los focos propios de cada parte (más arriba) siguen mandando. */
+:where(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--gw-acento-texto, #64ffda);
+  outline-offset: 3px;
+}
+
+/* «Sin resultados» que ayuda: lo buscado, lo parecido, rubros para probar
+   y el camino para pedirlo. Sin cajas: texto y opciones subrayadas
+   (regla de Ale: botones sin fondo ni borde). */
+.sin-resultados {
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1rem;
+  max-width: 980px;
+  text-align: center;
+  color: var(--gw-texto, #eef7ff);
+  font-family: "Space Grotesk", sans-serif;
+}
+.sin-resultados__titulo {
+  margin: 0 0 0.9rem;
+  font-size: clamp(1.05rem, 2.2vw, 1.3rem);
+  line-height: 1.4;
+}
+.sin-resultados__titulo i { color: var(--gw-acento-texto, #64ffda); margin-right: 0.35rem; }
+.sin-resultados__titulo strong { color: var(--gw-acento-texto, #64ffda); overflow-wrap: anywhere; }
+.sin-resultados__linea {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem 1.1rem;
+  margin: 0.4rem 0;
+  color: var(--gw-texto-suave, #b9f2ff);
+  font-size: 0.95rem;
+}
+.sin-resultados__opcion {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 40px;
+  padding: 0.3rem 0.1rem;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(90deg, var(--gw-acento, #64ffda), transparent) no-repeat left bottom / 100% 1px;
+  color: var(--gw-acento-texto, #64ffda);
+  font: 600 0.95rem "Space Grotesk", sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-size 0.25s ease, transform 0.25s ease;
+}
+.sin-resultados__opcion:hover,
+.sin-resultados__opcion:focus-visible { background-size: 100% 2px; transform: translateY(-1px); }
+.sin-resultados__acciones { margin-top: 0.9rem; }
+
+/* El contador de resultados no se corta en dos renglones. */
+.barra-rubros__resultados { white-space: nowrap; }
+
+/* Enlaces dentro de las respuestas de las preguntas frecuentes. */
+.faq-html__item p a {
+  color: var(--gw-acento-texto, #64ffda);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.faq-html__item p a:hover,
+.faq-html__item p a:focus-visible { text-decoration-thickness: 2px; }
+/* Al llegar con un enlace a una pregunta (#pregunta-…), que no quede tapada. */
+.faq-html__item { scroll-margin-top: 1.5rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .sin-resultados__opcion { transition: none; }
+}
+
+/* Celular: cuántos encontró, arriba de los resultados (en la barra no entra). */
+.resultados-movil { display: none; }
+@media (max-width: 767px) {
+  .resultados-movil {
+    display: block;
+    margin: 0.4rem 1rem 0.8rem;
+    color: var(--gw-texto-suave, #b9f2ff);
+    font: 500 0.9rem "Space Grotesk", sans-serif;
+  }
+  .resultados-movil i { color: var(--gw-acento-texto, #64ffda); margin-right: 0.3rem; }
+  .resultados-movil strong { color: var(--gw-acento-texto, #64ffda); overflow-wrap: anywhere; }
+}
+
+/* «Saltar a los proyectos» de día: el fondo se vuelve verde oscuro, la letra va blanca (contraste AA). */
+[data-tema="claro"] .saltar-al-contenido { color: #ffffff; outline-color: #0b1f33; }

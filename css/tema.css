@@ -1,0 +1,623 @@
+/* ============================================================
+   MODO CLARO / MODO OSCURO (22/12/2026)
+   Pedido de Ale: «de día y de noche en esos mismos paisajes y todo claro
+   o todo oscuro». Guía común con la web React:
+   «- DOCUMENTACION/MODO-CLARO-OSCURO.md» (paleta, data-tema, gw-tema).
+
+   · Se carga DESPUÉS de estilo.css y proyectos.css (y de cv-y-casos.css):
+     proyectos.css se compila del SCSS de React y no se toca a mano, así
+     que el modo claro de lo de proyectos vive acá, con selectores
+     [data-tema="claro"] …
+   · El oscuro es el de siempre: casi todo lo de abajo es solo de día.
+   · De día: los MISMOS paisajes en versión diurna (*-dia.webp, armados con
+     la web React: son copias de 00-gondraworld-react/public/img/00-fondos/*-dia.webp,
+     así las dos se ven iguales): cielo celeste → durazno, sin
+     estrellas, sol suave.
+   ============================================================ */
+
+/* ---------------- PALETA (variables --gw-*) ---------------- */
+:root {
+  --gw-fondo: #0a192f;
+  --gw-fondo-2: #06101f;
+  --gw-panel: rgba(17, 34, 64, 0.78);
+  --gw-panel-borde: rgba(100, 255, 218, 0.18);
+  --gw-texto: #eef7ff;
+  --gw-texto-suave: #b9f2ff;
+  --gw-titulo: #e6f1ff;
+  --gw-acento: #64ffda;
+  --gw-acento-2: #c9a227;
+  --gw-acento-3: #4fb8ff;
+  --gw-brillo: rgba(100, 255, 218, 0.45);
+  --gw-sombra: 0 14px 30px -12px rgba(0, 0, 0, 0.6);
+  --gw-peligro: #ff6b6b;
+  /* Extras de esta página (mismo criterio): */
+  /* Ayudantes con los MISMOS nombres y valores que la web React
+     (src/assets/scss/_01-General/_Tema.scss): */
+  --gw-fondo-rgb: 10, 25, 47;
+  --gw-texto-rgb: 238, 247, 255;
+  --gw-acento-rgb: 100, 255, 218;
+  --gw-acento-2-rgb: 201, 162, 39;
+  --gw-acento-3-rgb: 79, 184, 255;
+  --gw-sombra-rgb: 0, 0, 0;
+  --gw-brillo-k: 1;
+  --gw-sobre-acento: #04111f;
+  --gw-acento-texto: #64ffda;      /* el acento cuando es TEXTO (AA) */
+  --gw-acento-2-texto: #c9a227;
+  --gw-panel-solido: #0b1d36;
+  --gw-graf-vivo: #22b096;         /* gráficas: en línea */
+  --gw-graf-pronto: #a07cf5;       /* gráficas: próximamente */
+  --gw-graf-texto: #c3cde0;
+  --gw-graf-guia: rgba(136, 146, 176, 0.14);
+  /* 23/12: las que el SCSS de Proyectos y la Ficha de React ya usa (el
+     sincronizador avisaba que faltaban y no pisaba css/proyectos.css).
+     Mismos valores que _Tema.scss de React, de noche: */
+  --gw-hondo-rgb: 2, 12, 27;
+  --gw-panel-rgb: 17, 34, 64;
+  --gw-tinta-rgb: 230, 241, 255;
+  --gw-blanco-rgb: 255, 255, 255;
+  --gw-acento-hover: #e6fff8;
+  --gw-azul: #3aa0ff;
+  --gw-gris: #8892b0;
+  --gw-gris-rgb: 136, 146, 176;
+  --gw-gris-medio: #a8b2d1;
+  --gw-gris-claro: #ccd6f6;
+  --gw-sombra-k: 1;
+  --gw-aviso: #f5c777;
+  color-scheme: dark;
+}
+
+:root[data-tema="claro"] {
+  --gw-fondo: #eef6fb;
+  --gw-fondo-2: #f8fbff;
+  --gw-panel: rgba(255, 255, 255, 0.72);
+  --gw-panel-borde: rgba(10, 143, 122, 0.22);
+  --gw-texto: #0b1f33;
+  --gw-texto-suave: #24506b;
+  --gw-titulo: #06223a;
+  --gw-acento: #0a8f7a;
+  --gw-acento-2: #a8740a;
+  --gw-acento-3: #1a6fb5;
+  --gw-brillo: rgba(10, 143, 122, 0.25);
+  --gw-sombra: 0 14px 30px -14px rgba(16, 60, 90, 0.28);
+  --gw-peligro: #c62f3a;
+  /* #0a8f7a sobre #eef6fb da 3,7:1: alcanza para íconos, bordes y barras,
+     no para letra chica. La letra en acento usa un tono apenas más hondo
+     (#07705f, el mismo que la web React), y el oro igual (#855a00). */
+  --gw-fondo-rgb: 248, 251, 255;
+  --gw-texto-rgb: 11, 31, 51;
+  --gw-acento-rgb: 10, 143, 122;
+  --gw-acento-2-rgb: 168, 116, 10;
+  --gw-acento-3-rgb: 26, 111, 181;
+  --gw-sombra-rgb: 16, 60, 90;
+  --gw-brillo-k: 0.35;
+  --gw-sobre-acento: #ffffff;
+  --gw-acento-texto: #07705f;
+  --gw-acento-2-texto: #855a00;
+  --gw-panel-solido: #ffffff;
+  --gw-graf-vivo: #0a8f7a;
+  --gw-graf-pronto: #7c4fd6;
+  --gw-graf-texto: #24506b;
+  --gw-graf-guia: rgba(11, 31, 51, 0.1);
+  /* 23/12: las mismas de arriba, de día (valores de _Tema.scss de React) */
+  --gw-hondo-rgb: 232, 242, 250;
+  --gw-panel-rgb: 255, 255, 255;
+  --gw-tinta-rgb: 11, 31, 51;
+  --gw-blanco-rgb: 11, 31, 51;
+  --gw-acento-hover: #055a4c;
+  --gw-azul: #1a6fb5;
+  --gw-gris: #3d5670;
+  --gw-gris-rgb: 61, 86, 112;
+  --gw-gris-medio: #34506a;
+  --gw-gris-claro: #1d3a55;
+  --gw-sombra-k: 0.4;
+  --gw-aviso: #8a5a00;
+  color-scheme: light;
+
+  /* Las variables viejas de estilo.css y de cv-y-casos.css pasan a la paleta de día */
+  --primary: var(--gw-acento-texto);
+  --primary-dark: #055a4c;
+  --text: var(--gw-texto);
+  --text-dim: var(--gw-texto-suave);
+  --bg-dark: var(--gw-fondo);
+  --glass-border: var(--gw-panel-borde);
+  --fondo: var(--gw-fondo);
+  --panel: var(--gw-panel);
+  --texto: var(--gw-texto);
+  --suave: var(--gw-texto-suave);
+  --claro: var(--gw-titulo);
+  --acento: var(--gw-acento-texto);
+  --acento-2: var(--gw-acento-2-texto);
+  --borde: var(--gw-panel-borde);
+}
+
+/* Transición suave al cambiar (la pone js/tema.js unos 400 ms) */
+html.tema-cambiando,
+html.tema-cambiando *,
+html.tema-cambiando *::before,
+html.tema-cambiando *::after {
+  transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease,
+    fill 0.4s ease, stroke 0.4s ease, box-shadow 0.4s ease, opacity 0.4s ease !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.tema-cambiando, html.tema-cambiando *, html.tema-cambiando *::before, html.tema-cambiando *::after { transition: none !important; }
+}
+
+/* ---------------- EL BOTÓN SOL / LUNA ----------------
+   Sin caja ni borde (como todos los botones del sitio): el ícono con brillo. */
+.tema-boton {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+  color: var(--gw-acento);
+  cursor: pointer;
+  border-radius: 50%;
+  vertical-align: middle;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.tema-boton[hidden] { display: none; }
+.tema-boton svg {
+  grid-area: 1 / 1;
+  width: 1.35rem;
+  height: 1.35rem;
+  filter: drop-shadow(0 0 5px currentColor);
+  transition: opacity 0.35s ease, transform 0.5s cubic-bezier(0.22, 0.85, 0.3, 1);
+}
+/* Muestra adónde lleva: de noche el sol (dorado), de día la luna */
+.tema-boton { color: var(--gw-acento-2); }
+.tema-boton .tema-boton__sol { opacity: 1; transform: none; }
+.tema-boton .tema-boton__luna { opacity: 0; transform: rotate(90deg) scale(0.6); }
+[data-tema="claro"] .tema-boton { color: var(--gw-texto-suave); }
+[data-tema="claro"] .tema-boton .tema-boton__sol { opacity: 0; transform: rotate(-90deg) scale(0.6); }
+[data-tema="claro"] .tema-boton .tema-boton__luna { opacity: 1; transform: none; }
+.tema-boton:hover svg,
+.tema-boton:focus-visible svg { filter: drop-shadow(0 0 10px currentColor) drop-shadow(0 0 3px currentColor); }
+.tema-boton:hover { transform: rotate(-12deg); }
+.tema-boton:focus-visible { outline: 2px solid var(--gw-acento); outline-offset: 2px; }
+@media (max-width: 760px) {
+  .tema-boton { width: 2.75rem; height: 2.75rem; } /* 44 px para el dedo */
+}
+@media (prefers-reduced-motion: reduce) {
+  .tema-boton, .tema-boton svg { transition: none; }
+  .tema-boton:hover { transform: none; }
+}
+@media print { .tema-boton { display: none !important; } }
+
+/* ============================================================
+   PÁGINA PRINCIPAL (index.html)
+   ============================================================ */
+
+/* La entrada de la página arrancaba de negro: de día arranca de claro */
+@keyframes pageFadeInClaro {
+  0% { opacity: 0; background-color: #eef6fb; }
+  100% { opacity: 1; background-color: transparent; }
+}
+[data-tema="claro"] .page-load-animation { animation-name: pageFadeInClaro; }
+
+/* ---- Fondo fijo: el espacio con planeta, de día ---- */
+[data-tema="claro"] .layer-space { background-image: url(../img/00-fondos/fondo5b-espacioyplaneta-dia.webp); }
+[data-tema="claro"] .layer-space-secondary { background-image: url(../img/00-fondos/fondo5-espacio-dia.webp); opacity: 0.42; }
+[data-tema="claro"] .layer-vignette { background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0) 45%, rgba(253, 243, 225, 0.4) 100%); }
+[data-tema="claro"] .layer-glint { background: radial-gradient(circle at 30% 40%, rgba(255, 248, 232, 0.35) 0%, rgba(255, 255, 255, 0) 70%); }
+
+/* ---- Cabecera ---- */
+.logo-wrapper .tema-boton { margin-left: 0.4rem; }
+@media (max-width: 760px) {
+  /* En el celular el menú ocupa varias filas: el sol/luna va en la esquina */
+  .logo-wrapper { position: relative; }
+  .logo-wrapper .tema-boton { position: absolute; top: 0.35rem; right: 0.35rem; margin: 0; z-index: 3; }
+}
+[data-tema="claro"] .logo-wrapper .logo { filter: brightness(0.8) saturate(1.35) contrast(1.1) drop-shadow(0 1px 1px rgba(6, 34, 58, 0.55)) drop-shadow(0 6px 14px rgba(16, 60, 90, 0.22)); }
+[data-tema="claro"] .logo-wrapper .logo:hover { filter: brightness(0.8) saturate(1.35) contrast(1.1) drop-shadow(0 1px 1px rgba(6, 34, 58, 0.55)) drop-shadow(0 0 22px rgba(10, 143, 122, 0.35)); }
+[data-tema="claro"] .main-title { text-shadow: none; }
+/* 22/12: «Pedí tu sistema» ya no tiene fondo (estilo.css); de día, sin sombra ni brillo */
+[data-tema="claro"] .pedi-sistema,
+[data-tema="claro"] .pedi-sistema:hover,
+[data-tema="claro"] .pedi-sistema:focus-visible { box-shadow: none; text-shadow: none; }
+[data-tema="claro"] .pedi-sistema:focus-visible { outline-color: var(--gw-texto); }
+
+/* ---- Hero de proyectos: Marte de día ---- */
+[data-tema="claro"] .fondo-marte { background: #bfe6ff; }
+[data-tema="claro"] .fondo-marte__foto { background-image: url("../img/00-fondos/marte-proyectos-dia.webp") !important; }
+[data-tema="claro"] .fondo-marte__velo {
+  background:
+    radial-gradient(ellipse 45% 40% at 50% 45%, rgba(248, 251, 255, 0.4), transparent 75%),
+    linear-gradient(180deg, rgba(238, 246, 251, 0.15) 0%, transparent 30%, transparent 70%, var(--gw-fondo) 100%);
+}
+[data-tema="claro"] .fondo-marte__brillo { opacity: 0.55; }
+[data-tema="claro"] .proyectos__titulo { color: var(--gw-acento-texto); text-shadow: 0 0 18px rgba(255, 255, 255, 0.9), 0 0 2px rgba(255, 255, 255, 0.9); }
+[data-tema="claro"] .proyectos__subtitulo { color: var(--gw-texto); text-shadow: 0 0 10px rgba(255, 255, 255, 0.95); }
+[data-tema="claro"] .proyectos__datos { color: var(--gw-texto); text-shadow: 0 0 8px rgba(255, 255, 255, 0.95), 0 0 2px rgba(255, 255, 255, 0.9); }
+[data-tema="claro"] .proyectos__dato strong { color: var(--gw-acento-texto); }
+
+/* ---- Por qué elegirnos / novedades ---- */
+[data-tema="claro"] .confianza__item { background: var(--gw-panel); border-color: var(--gw-panel-borde); box-shadow: var(--gw-sombra); }
+[data-tema="claro"] .novedad { background: var(--gw-panel); border-color: var(--gw-panel-borde); box-shadow: var(--gw-sombra); }
+[data-tema="claro"] .novedad:hover,
+[data-tema="claro"] .novedad:focus-visible { border-color: var(--gw-acento); box-shadow: 0 10px 26px -10px rgba(16, 60, 90, 0.3), 0 0 18px rgba(10, 143, 122, 0.15); }
+[data-tema="claro"] .novedad__logo { background: rgba(11, 31, 51, 0.04); }
+[data-tema="claro"] .novedad__estado { border-color: rgba(124, 79, 214, 0.5); color: #5b34b0; }
+[data-tema="claro"] .novedad__estado.es-vivo { border-color: rgba(10, 143, 122, 0.5); color: var(--gw-acento-texto); }
+
+/* ---- Barra de rubros (pegajosa) y selector de vista ---- */
+[data-tema="claro"] .barra-rubros.esta-fija::before { background: rgba(248, 251, 255, 0.92); box-shadow: 0 8px 22px -14px rgba(16, 60, 90, 0.35); }
+[data-tema="claro"] .barra-rubros__flecha { border-color: var(--gw-panel-borde); background: rgba(255, 255, 255, 0.88); color: var(--gw-acento-texto); }
+[data-tema="claro"] .barra-rubros__flecha:hover { background: rgba(10, 143, 122, 0.12); box-shadow: 0 0 14px rgba(10, 143, 122, 0.2); }
+[data-tema="claro"] .barra-rubros__chips a,
+[data-tema="claro"] .barra-rubros__grupo { color: var(--gw-texto); }
+[data-tema="claro"] .barra-rubros__chips a::after,
+[data-tema="claro"] .barra-rubros__grupo::after { background: var(--gw-acento); }
+[data-tema="claro"] .barra-rubros__chips a.rubro-actual,
+[data-tema="claro"] .barra-rubros__grupo.rubro-actual { color: var(--gw-acento-texto); text-shadow: none; }
+[data-tema="claro"] .barra-rubros__menu { background: rgba(255, 255, 255, 0.98); border-color: var(--gw-panel-borde); box-shadow: 0 14px 40px -10px rgba(16, 60, 90, 0.3); }
+[data-tema="claro"] .barra-rubros__menu a { color: var(--gw-texto); }
+[data-tema="claro"] .barra-rubros__menu a small { color: var(--gw-texto-suave); }
+[data-tema="claro"] .barra-rubros__menu a:hover,
+[data-tema="claro"] .barra-rubros__menu a:focus-visible { background: rgba(10, 143, 122, 0.08); color: var(--gw-acento-texto); }
+[data-tema="claro"] .barra-rubros__menu a.rubro-actual { color: var(--gw-acento-texto); box-shadow: inset 2px 0 0 var(--gw-acento); }
+[data-tema="claro"] .barra-rubros__estado { border-color: var(--gw-panel-borde); background: rgba(255, 255, 255, 0.6); }
+[data-tema="claro"] .barra-rubros__estado button { color: var(--gw-texto-suave); }
+[data-tema="claro"] .barra-rubros__estado button:hover { color: var(--gw-texto); }
+[data-tema="claro"] .barra-rubros__campo i,
+[data-tema="claro"] .barra-rubros__limpiar { color: var(--gw-texto-suave); }
+[data-tema="claro"] .barra-rubros__campo input { background: rgba(255, 255, 255, 0.75); border-color: rgba(36, 80, 107, 0.28); color: var(--gw-texto); }
+[data-tema="claro"] .barra-rubros__campo input::placeholder { color: var(--gw-texto-suave); }
+[data-tema="claro"] .barra-rubros__campo input:focus { border-color: var(--gw-acento); box-shadow: 0 0 12px rgba(10, 143, 122, 0.2); background: #fff; }
+[data-tema="claro"] .barra-rubros__limpiar:hover { color: var(--gw-acento-texto); background: rgba(10, 143, 122, 0.1); }
+[data-tema="claro"] .barra-rubros__resultados { color: var(--gw-acento-texto); }
+[data-tema="claro"] .barra-rubros .vistas { border-color: var(--gw-panel-borde); background: rgba(255, 255, 255, 0.6); }
+[data-tema="claro"] .vistas__boton { background: rgba(255, 255, 255, 0.6); border-color: var(--gw-panel-borde); color: var(--gw-texto); }
+[data-tema="claro"] .barra-rubros .vistas__boton { color: var(--gw-texto-suave); background: transparent; }
+[data-tema="claro"] .barra-rubros .vistas__boton:hover { color: var(--gw-texto); }
+[data-tema="claro"] .vistas__boton.esta-puesta,
+[data-tema="claro"] .barra-rubros .vistas__boton.esta-puesta { background: rgba(10, 143, 122, 0.12); color: var(--gw-acento-texto); box-shadow: none; }
+[data-tema="claro"] .tecnologias__chip { background: rgba(255, 255, 255, 0.6); border-color: var(--gw-panel-borde); }
+[data-tema="claro"] .tecnologias__chip.esta-puesta { background: rgba(10, 143, 122, 0.12); }
+
+/* ---- Buscador y estados (los dos juegos de clases) ---- */
+[data-tema="claro"] .search-wrapper input,
+[data-tema="claro"] .proyectos__buscador input { background: rgba(255, 255, 255, 0.75); border-color: rgba(36, 80, 107, 0.28); color: var(--gw-texto); }
+[data-tema="claro"] .search-wrapper input:focus,
+[data-tema="claro"] .proyectos__buscador input:focus { background: #fff; border-color: var(--gw-acento); box-shadow: 0 0 12px rgba(10, 143, 122, 0.2); }
+[data-tema="claro"] .proyectos__buscador input::placeholder,
+[data-tema="claro"] .proyectos__buscador i.bi-search,
+[data-tema="claro"] .proyectos__buscador-clear { color: var(--gw-texto-suave); }
+[data-tema="claro"] .proyectos__resultados { color: var(--gw-acento-texto); }
+[data-tema="claro"] .no-results { background: var(--gw-panel); }
+[data-tema="claro"] .proy-estado { color: var(--gw-texto); }
+[data-tema="claro"] .proy-estado i,
+[data-tema="claro"] .proy-estado__accion { color: var(--gw-acento-texto); }
+[data-tema="claro"] .proy-estado--error { color: var(--gw-peligro); }
+[data-tema="claro"] .proy-estado__accion { border-color: rgba(10, 143, 122, 0.4); }
+
+/* ---- Vista LOGOS ---- */
+[data-tema="claro"] .category-header,
+[data-tema="claro"] .proy-categoria__header { border-left-color: rgba(10, 143, 122, 0.4); }
+[data-tema="claro"] .category-line,
+[data-tema="claro"] .proy-categoria__linea { background: linear-gradient(90deg, rgba(10, 143, 122, 0.35), transparent); }
+[data-tema="claro"] .proy-categoria__num,
+[data-tema="claro"] .proy-categoria__titulo i { color: var(--gw-acento-texto); }
+[data-tema="claro"] .proy-categoria__titulo { color: var(--gw-texto-suave); }
+[data-tema="claro"] .category-title span { color: var(--gw-texto); }
+[data-tema="claro"] .project-logo img,
+[data-tema="claro"] .proy-card__logo img { filter: drop-shadow(0 2px 3px rgba(16, 60, 90, 0.18)) drop-shadow(0 8px 16px rgba(16, 60, 90, 0.14)); }
+[data-tema="claro"] .project-link:hover .project-logo img,
+[data-tema="claro"] .project-link:focus-visible .project-logo img { filter: drop-shadow(0 4px 6px rgba(16, 60, 90, 0.22)) drop-shadow(0 14px 24px rgba(16, 60, 90, 0.2)) drop-shadow(0 0 18px rgba(10, 143, 122, 0.3)); }
+[data-tema="claro"] .project-link.is-proximamente .project-logo img { filter: grayscale(0.5) drop-shadow(0 2px 3px rgba(16, 60, 90, 0.15)); opacity: 0.72; }
+[data-tema="claro"] .project-nombre,
+[data-tema="claro"] .proy-card__nodisponible { color: var(--gw-texto-suave); }
+[data-tema="claro"] .project-proximamente { opacity: 0.92; }
+
+/* LOGOS CLAROS (los hechos para el fondo oscuro): js/tema.js los marca y,
+   si no hay un original que se lea, se dan vuelta los claros y oscuros
+   manteniendo los colores (invertir + girar el tono 180°). */
+[data-tema="claro"] img[data-logo-claro] {
+  filter: invert(1) hue-rotate(180deg) saturate(1.15) drop-shadow(0 2px 4px rgba(16, 60, 90, 0.16)) !important;
+}
+[data-tema="claro"] .project-link.is-proximamente img[data-logo-claro] {
+  filter: invert(1) hue-rotate(180deg) grayscale(0.6) !important;
+}
+
+/* ---- Vista TARJETAS ---- */
+[data-tema="claro"] .proy-card { background: rgba(255, 255, 255, 0.8); border-color: rgba(11, 31, 51, 0.09); box-shadow: var(--gw-sombra); }
+[data-tema="claro"] .proy-card:hover,
+[data-tema="claro"] .proy-card:focus-visible { border-color: rgba(10, 143, 122, 0.45); box-shadow: 0 18px 40px -14px rgba(16, 60, 90, 0.32), 0 0 0 1px rgba(10, 143, 122, 0.14), 0 0 30px rgba(10, 143, 122, 0.1); }
+[data-tema="claro"] .proy-card__vista { background: linear-gradient(145deg, #dcecf6, #eef6fb); }
+[data-tema="claro"] .proy-card__vista::after { background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.92)); }
+[data-tema="claro"] .proy-card__estado.es-vivo { background: rgba(222, 247, 240, 0.94); border-color: rgba(10, 143, 122, 0.45); color: var(--gw-acento-texto); }
+[data-tema="claro"] .proy-card__estado.es-espera { background: rgba(240, 244, 248, 0.94); border-color: rgba(11, 31, 51, 0.16); color: #46586b; }
+[data-tema="claro"] .proy-card__logo { background: rgba(255, 255, 255, 0.85); border-color: rgba(11, 31, 51, 0.1); }
+[data-tema="claro"] .proy-card__nombre { color: var(--gw-titulo); }
+[data-tema="claro"] .proy-card__desc { color: var(--gw-texto-suave); }
+[data-tema="claro"] .proy-card__chip { background: rgba(10, 143, 122, 0.08); border-color: rgba(10, 143, 122, 0.24); color: var(--gw-acento-texto); }
+[data-tema="claro"] .proy-card__pie { border-top-color: rgba(11, 31, 51, 0.08); }
+[data-tema="claro"] .proy-card__cta { color: var(--gw-acento-texto); }
+[data-tema="claro"] .proy-card:hover .proy-card__cta,
+[data-tema="claro"] .proy-card:focus-visible .proy-card__cta { color: #055a4c; }
+[data-tema="claro"] .proy-card__medalla { background: radial-gradient(circle, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0.55) 60%, transparent 72%); }
+[data-tema="claro"] .proy-card__medalla::before { border-color: rgba(10, 143, 122, 0.3); }
+[data-tema="claro"] .proy-card__medalla img { filter: drop-shadow(0 3px 6px rgba(16, 60, 90, 0.25)); }
+[data-tema="claro"] .proy-card__cinta { box-shadow: 0 4px 12px -4px rgba(16, 60, 90, 0.35); }
+[data-tema="claro"] .proy-card.is-proximamente { background: rgba(246, 249, 252, 0.8); border-color: rgba(11, 31, 51, 0.08); }
+[data-tema="claro"] .proy-card.is-proximamente .proy-card__medalla::before { border-color: rgba(11, 31, 51, 0.15); }
+[data-tema="claro"] .proy-card.is-proximamente .proy-card__nombre { color: #2c4157; }
+[data-tema="claro"] .proy-card.is-proximamente .proy-card__desc,
+[data-tema="claro"] .proy-card.is-proximamente .proy-card__cta { color: #4b5f73; }
+
+/* ---- Slider y muro de logos ---- */
+[data-tema="claro"] .proy-slider { border-color: rgba(10, 143, 122, 0.2); }
+[data-tema="claro"] .proy-slider__item img,
+[data-tema="claro"] .muro__item img { filter: drop-shadow(0 3px 6px rgba(16, 60, 90, 0.18)); }
+[data-tema="claro"] .proy-slider__item img:hover,
+[data-tema="claro"] .muro__item:hover img,
+[data-tema="claro"] .muro__item:focus-visible img { filter: drop-shadow(0 0 12px rgba(10, 143, 122, 0.4)); }
+
+/* ---- Ficha vieja (modal) y ficha nueva del proyecto ---- */
+[data-tema="claro"] .modal,
+[data-tema="claro"] .proy-modal { background: rgba(214, 230, 242, 0.82); }
+[data-tema="claro"] .modal-content,
+[data-tema="claro"] .proy-modal__contenido { background: linear-gradient(160deg, #ffffff, #f2f7fb); border-color: var(--gw-panel-borde); box-shadow: 0 30px 70px -20px rgba(16, 60, 90, 0.4); }
+[data-tema="claro"] .modal-header img,
+[data-tema="claro"] .proy-modal__preview-logo { filter: drop-shadow(0 4px 10px rgba(16, 60, 90, 0.2)); }
+[data-tema="claro"] .modal-details,
+[data-tema="claro"] .modal-incluye { border-color: rgba(10, 143, 122, 0.2); }
+[data-tema="claro"] .modal-incluye__item { background: rgba(10, 143, 122, 0.05); }
+[data-tema="claro"] .proy-modal__cerrar { background: rgba(11, 31, 51, 0.06); color: var(--gw-texto); }
+[data-tema="claro"] .proy-modal__cerrar:hover { background: var(--gw-peligro); color: #fff; }
+[data-tema="claro"] .proy-modal__nombre,
+[data-tema="claro"] .proy-modal__subtit,
+[data-tema="claro"] .proy-modal__reemplaza-item strong { color: var(--gw-titulo); }
+[data-tema="claro"] .proy-modal__desc,
+[data-tema="claro"] .proy-modal__features ul li,
+[data-tema="claro"] .proy-modal__item strong { color: var(--gw-texto); }
+[data-tema="claro"] .proy-modal__desc--extra,
+[data-tema="claro"] .proy-modal__item,
+[data-tema="claro"] .proy-modal__reemplaza-nota,
+[data-tema="claro"] .proy-modal__reemplaza-detalle { color: var(--gw-texto-suave); }
+[data-tema="claro"] .proy-modal__subtit i,
+[data-tema="claro"] .proy-modal__features ul li i,
+[data-tema="claro"] .proy-modal__shot figcaption i,
+[data-tema="claro"] .proy-modal__pronto i,
+[data-tema="claro"] .proy-modal__item i,
+[data-tema="claro"] .proy-modal__item a,
+[data-tema="claro"] .proy-modal__reemplaza-donde { color: var(--gw-acento-texto); }
+[data-tema="claro"] .proy-modal__shot { background: rgba(11, 31, 51, 0.04); border-color: rgba(10, 143, 122, 0.2); }
+[data-tema="claro"] .proy-modal__shot figcaption { color: var(--gw-texto); background: rgba(255, 255, 255, 0.88); }
+[data-tema="claro"] .proy-modal__shot--celular img { background: rgba(11, 31, 51, 0.06); }
+[data-tema="claro"] .proy-modal__detalles,
+[data-tema="claro"] .proy-modal__reemplaza { background: rgba(11, 31, 51, 0.04); }
+[data-tema="claro"] .proy-modal__reemplaza-item { background: #fff; }
+[data-tema="claro"] .proy-modal__proximo { color: var(--gw-acento-2-texto); background: rgba(243, 156, 18, 0.12); border-color: rgba(168, 116, 10, 0.35); }
+
+[data-tema="claro"] .ficha { color: var(--gw-texto); background: var(--gw-fondo); }
+[data-tema="claro"] .ficha__cuenta { color: var(--gw-texto); background: rgba(255, 255, 255, 0.88); border-color: var(--gw-panel-borde); }
+[data-tema="claro"] .ficha__cuenta-marca,
+[data-tema="claro"] .ficha__rubro,
+[data-tema="claro"] .ficha__estado.es-vivo,
+[data-tema="claro"] .ficha__subtit span,
+[data-tema="claro"] .ficha__subtit-chico,
+[data-tema="claro"] .ficha__cita i,
+[data-tema="claro"] .ficha__cita cite,
+[data-tema="claro"] .ficha__reemplaza span,
+[data-tema="claro"] .ficha__datos dd i,
+[data-tema="claro"] .ficha__quiero i,
+[data-tema="claro"] .ficha__vecino small,
+[data-tema="claro"] .ficha__flota > i,
+[data-tema="claro"] .ficha__flota small { color: var(--gw-acento-texto); }
+[data-tema="claro"] .ficha__dominio { color: var(--gw-acento-texto) !important; }
+[data-tema="claro"] .ficha__redondo { color: var(--gw-texto); background: rgba(255, 255, 255, 0.92); border-color: rgba(10, 143, 122, 0.35); box-shadow: var(--gw-sombra); }
+[data-tema="claro"] .ficha__redondo:hover,
+[data-tema="claro"] .ficha__redondo:focus-visible { color: #fff; background: var(--gw-acento); box-shadow: 0 0 20px rgba(10, 143, 122, 0.35); }
+[data-tema="claro"] .ficha__indice button { color: var(--gw-texto-suave); }
+[data-tema="claro"] .ficha__indice button.es-activa { color: var(--gw-acento-texto); }
+[data-tema="claro"] .ficha__indice button:hover { color: var(--gw-texto); }
+[data-tema="claro"] .ficha__portada-ambiente::after {
+  background:
+    radial-gradient(ellipse 70% 80% at 0% 50%, rgba(238, 246, 251, 0.94), transparent 70%),
+    linear-gradient(180deg, rgba(238, 246, 251, 0.25), #eef6fb 96%);
+}
+[data-tema="claro"] .ficha__logo { background: radial-gradient(circle at 30% 25%, #ffffff, #e2eef7 70%); border-color: rgba(10, 143, 122, 0.4); box-shadow: 0 16px 40px -14px rgba(16, 60, 90, 0.35), 0 0 30px rgba(10, 143, 122, 0.14); }
+[data-tema="claro"] .ficha__logo img { filter: drop-shadow(0 2px 5px rgba(16, 60, 90, 0.2)); }
+[data-tema="claro"] .ficha__nombre,
+[data-tema="claro"] .ficha__subtit,
+[data-tema="claro"] .ficha__tramo-de,
+[data-tema="claro"] .ficha__datos dd,
+[data-tema="claro"] .ficha__techs li,
+[data-tema="claro"] .ficha__quiero,
+[data-tema="claro"] .ficha__secciones li { color: var(--gw-titulo); text-shadow: none; }
+[data-tema="claro"] .ficha__frase,
+[data-tema="claro"] .ficha__estado,
+[data-tema="claro"] .ficha__estado-dominio,
+[data-tema="claro"] .ficha__bajar,
+[data-tema="claro"] .ficha__vitrina-nota,
+[data-tema="claro"] .ficha__reemplaza small,
+[data-tema="claro"] .ficha__tramo-de small,
+[data-tema="claro"] .ficha__datos dt,
+[data-tema="claro"] .ficha__abrir--grande small,
+[data-tema="claro"] .ficha__vecino span,
+[data-tema="claro"] .ficha__pie { color: var(--gw-texto-suave); }
+[data-tema="claro"] .ficha__bajar { border-bottom-color: rgba(36, 80, 107, 0.4); }
+[data-tema="claro"] .ficha__abrir { color: var(--gw-acento-texto); background: rgba(10, 143, 122, 0.06); border-color: var(--gw-acento); box-shadow: 0 0 22px rgba(10, 143, 122, 0.16), inset 0 0 14px rgba(10, 143, 122, 0.06); }
+[data-tema="claro"] .ficha__abrir:hover,
+[data-tema="claro"] .ficha__abrir:focus-visible { box-shadow: 0 0 30px rgba(10, 143, 122, 0.3), inset 0 0 18px rgba(10, 143, 122, 0.1); }
+[data-tema="claro"] .ficha__compu { box-shadow: 0 40px 80px -30px rgba(16, 60, 90, 0.45), 0 0 50px rgba(10, 143, 122, 0.1); }
+[data-tema="claro"] .ficha__cel { box-shadow: 0 30px 60px -24px rgba(16, 60, 90, 0.5), 0 0 0 1px rgba(10, 143, 122, 0.3); }
+[data-tema="claro"] .ficha__cartel { box-shadow: 0 10px 26px -10px rgba(16, 60, 90, 0.35); }
+[data-tema="claro"] .ficha__vitrina--logo { background: radial-gradient(circle at 45% 45%, rgba(10, 143, 122, 0.1), transparent 55%), radial-gradient(circle at 70% 70%, rgba(90, 70, 200, 0.08), transparent 60%); }
+[data-tema="claro"] .ficha__vitrina--logo img { filter: grayscale(0.85) drop-shadow(0 14px 26px rgba(16, 60, 90, 0.3)); }
+/* Las ondas que separan las secciones toman el color de la sección */
+[data-tema="claro"] .ficha__onda,
+[data-tema="claro"] .ficha__recorrido .ficha__onda,
+[data-tema="claro"] .ficha__seguir .ficha__onda { fill: var(--gw-fondo); }
+[data-tema="claro"] .ficha__proyecto,
+[data-tema="claro"] .ficha__datos-seccion { background: var(--gw-fondo-2); }
+[data-tema="claro"] .ficha__proyecto .ficha__onda,
+[data-tema="claro"] .ficha__datos-seccion .ficha__onda { fill: var(--gw-fondo-2); }
+[data-tema="claro"] .ficha__recorrido { background: radial-gradient(ellipse 50% 30% at 90% 20%, rgba(10, 143, 122, 0.06), transparent 70%), radial-gradient(ellipse 40% 30% at 5% 70%, rgba(90, 70, 200, 0.05), transparent 70%), var(--gw-fondo); }
+[data-tema="claro"] .ficha__seguir { background: radial-gradient(ellipse 60% 50% at 20% 30%, rgba(10, 143, 122, 0.08), transparent 70%), var(--gw-fondo); }
+[data-tema="claro"] .ficha__cita { color: var(--gw-titulo); background: radial-gradient(ellipse at 0% 0%, rgba(10, 143, 122, 0.1), transparent 60%), #ffffff; box-shadow: var(--gw-sombra); }
+[data-tema="claro"] .ficha__secciones li { background: rgba(10, 143, 122, 0.05); border-color: rgba(10, 143, 122, 0.24); }
+[data-tema="claro"] .ficha__reemplaza li { background: #ffffff; box-shadow: 0 6px 16px -10px rgba(16, 60, 90, 0.3); }
+[data-tema="claro"] .ficha__foto:hover { box-shadow: 0 30px 70px -24px rgba(16, 60, 90, 0.45), 0 0 30px rgba(10, 143, 122, 0.15); }
+[data-tema="claro"] .ficha__datos-panel { background: radial-gradient(ellipse at 100% 0%, rgba(10, 143, 122, 0.08), transparent 55%), #ffffff; box-shadow: var(--gw-sombra); }
+[data-tema="claro"] .ficha__techs li { border-color: rgba(10, 143, 122, 0.3); }
+[data-tema="claro"] .ficha__techs li:hover { border-color: var(--gw-acento); color: var(--gw-acento-texto); }
+[data-tema="claro"] .ficha__quiero::after { background: var(--gw-acento); }
+[data-tema="claro"] .ficha__quiero:hover,
+[data-tema="claro"] .ficha__quiero:focus-visible { color: var(--gw-acento-texto); }
+[data-tema="claro"] .ficha__vecino { color: var(--gw-texto); background: rgba(255, 255, 255, 0.85); border-color: var(--gw-panel-borde); }
+[data-tema="claro"] .ficha__flota { color: var(--gw-texto); background: rgba(255, 255, 255, 0.94); border-color: rgba(10, 143, 122, 0.3); box-shadow: var(--gw-sombra); }
+[data-tema="claro"] .ficha__ampliada { background: rgba(238, 246, 251, 0.95); }
+[data-tema="claro"] .ficha__ampliada img { box-shadow: 0 30px 80px -20px rgba(16, 60, 90, 0.45); }
+
+/* ---- Burbujas de ayuda ---- */
+[data-tema="claro"] .gw-tip { color: var(--gw-texto); background: rgba(255, 255, 255, 0.98); border-color: rgba(10, 143, 122, 0.35); box-shadow: 0 8px 22px -8px rgba(16, 60, 90, 0.35); }
+[data-tema="claro"] .gw-tip::after { border-color: rgba(10, 143, 122, 0.35); }
+
+/* ---- En números: las gráficas toman los colores de las variables ---- */
+[data-tema="claro"] .grafica { background: var(--gw-panel); border-color: var(--gw-panel-borde); box-shadow: var(--gw-sombra); }
+.grafica__etiqueta, .grafica__leyenda, .grafica__tabla th:first-child { fill: var(--gw-graf-texto); color: var(--gw-graf-texto); }
+[data-tema="claro"] .grafica__valor,
+[data-tema="claro"] .grafica__centro { fill: var(--gw-texto); }
+[data-tema="claro"] .grafica__eje { fill: #4f6275; }
+[data-tema="claro"] .grafica__centro-sub { fill: var(--gw-texto-suave); }
+[data-tema="claro"] .grafica__guia { stroke: var(--gw-graf-guia); }
+[data-tema="claro"] .grafica__base { stroke: rgba(11, 31, 51, 0.3); }
+[data-tema="claro"] .grafica__anillo-fondo { stroke: rgba(11, 31, 51, 0.08); }
+[data-tema="claro"] .grafica__fila:hover .grafica__zona { fill: rgba(10, 143, 122, 0.06); }
+[data-tema="claro"] .grafica__tabla th,
+[data-tema="claro"] .grafica__tabla td { border-bottom-color: rgba(11, 31, 51, 0.12); }
+
+/* Las palabras en degradé: de día con los tonos hondos de la paleta */
+[data-tema="claro"] .texto-degrade { background: linear-gradient(100deg, #0a8f7a 0%, #1a6fb5 55%, #6a3fc4 100%); -webkit-background-clip: text; background-clip: text; }
+[data-tema="claro"] .como__linea::before { opacity: 0.8; }
+
+/* ---- Problemas, cómo trabajamos, equipo, preguntas ---- */
+[data-tema="claro"] .problema-html,
+[data-tema="claro"] .persona,
+[data-tema="claro"] .faq-html__item { background: var(--gw-panel); border-color: var(--gw-panel-borde); box-shadow: var(--gw-sombra); }
+[data-tema="claro"] .problema-html:hover,
+[data-tema="claro"] .problema-html:focus-visible,
+[data-tema="claro"] .faq-html__item[open] { border-color: rgba(10, 143, 122, 0.45); }
+[data-tema="claro"] .problema-html__icono { background: #ffffff; box-shadow: 0 2px 8px rgba(16, 60, 90, 0.14); }
+[data-tema="claro"] .como__num { color: rgba(10, 143, 122, 0.14); }
+[data-tema="claro"] .como__icono { background: #ffffff; border-color: var(--gw-acento); color: var(--gw-acento-texto); box-shadow: 0 0 0 6px rgba(238, 246, 251, 0.9), 0 0 20px rgba(10, 143, 122, 0.22); }
+/* el latido de los íconos traía un aro azul noche: de día, aro claro */
+@keyframes comoLateClaro {
+  0%, 100% { box-shadow: 0 0 0 6px rgba(238, 246, 251, 0.9), 0 0 16px rgba(10, 143, 122, 0.18); }
+  50% { box-shadow: 0 0 0 6px rgba(238, 246, 251, 0.9), 0 0 30px rgba(10, 143, 122, 0.4); }
+}
+[data-tema="claro"] .como__linea.esta-visible .como__icono { animation-name: comoLateClaro; }
+[data-tema="claro"] .seccion,
+[data-tema="claro"] .pedi-cierre { border-top-color: rgba(10, 143, 122, 0.18); }
+[data-tema="claro"] .persona__redes .persona__cv { border-color: rgba(10, 143, 122, 0.45); }
+
+/* ---- Pie: el camino de día ---- */
+[data-tema="claro"] .site-footer {
+  color: var(--gw-texto);
+  background:
+    linear-gradient(180deg, rgba(248, 251, 255, 0.86), rgba(238, 246, 251, 0.72)),
+    url("../img/00-fondos/fondo3-dia.webp");
+  background-size: cover;
+  background-position: center bottom;
+  box-shadow: 0 -10px 40px -20px rgba(16, 60, 90, 0.3);
+}
+[data-tema="claro"] .footer-logo--planeta { filter: drop-shadow(0 4px 10px rgba(16, 60, 90, 0.3)); }
+[data-tema="claro"] .footer-contact__item,
+[data-tema="claro"] .footer-nav__link,
+[data-tema="claro"] .footer-bottom__credits { color: var(--gw-texto); }
+[data-tema="claro"] .footer-contact__item:hover,
+[data-tema="claro"] .footer-contact__item:focus-visible,
+[data-tema="claro"] .footer-nav__link:hover,
+[data-tema="claro"] .footer-nav__link:focus-visible { color: var(--gw-acento-texto); }
+[data-tema="claro"] .footer-social__icon { color: var(--gw-texto); background: rgba(255, 255, 255, 0.75); border-color: var(--gw-panel-borde); }
+[data-tema="claro"] .footer-social__icon:hover,
+[data-tema="claro"] .footer-social__icon:focus-visible { color: #fff; background: var(--gw-acento); box-shadow: 0 8px 18px -6px rgba(10, 143, 122, 0.5); }
+[data-tema="claro"] .footer-bottom__credits-link:hover,
+[data-tema="claro"] .footer-bottom__credits-link:focus-visible { color: var(--gw-acento-3); }
+[data-tema="claro"] .footer-cta { box-shadow: 0 8px 22px -6px rgba(10, 143, 122, 0.45); }
+
+/* ---- Volver arriba ---- */
+[data-tema="claro"] .back-to-top { background: rgba(255, 255, 255, 0.85); border-color: var(--gw-acento); color: var(--gw-acento-texto); box-shadow: var(--gw-sombra); }
+[data-tema="claro"] .back-to-top:hover { background: rgba(10, 143, 122, 0.14); box-shadow: 0 0 18px rgba(10, 143, 122, 0.3); }
+
+/* ============================================================
+   CV Y CASOS (cv.html, casos.html): casi todo sale de las variables
+   de cv-y-casos.css, que de día ya apuntan a la paleta clara.
+   ============================================================ */
+[data-tema="claro"] .fondo-cv { background: #bfe6ff; }
+[data-tema="claro"] .fondo-cv__espacio { background-image: url("../img/00-fondos/fondo5b-espacioyplaneta-dia.webp"); }
+[data-tema="claro"] .fondo-cv__espacio2 { background-image: url("../img/00-fondos/fondo5-espacio-dia.webp"); opacity: 0.4; mix-blend-mode: normal; }
+[data-tema="claro"] .cielo::before { background-image: url("../img/00-fondos/fondo5-espacio-dia.webp"); }
+[data-tema="claro"] .fondo-cv__aurora {
+  background:
+    radial-gradient(40% 30% at 20% 25%, rgba(10, 143, 122, 0.08), transparent 70%),
+    radial-gradient(35% 28% at 85% 70%, rgba(26, 111, 181, 0.07), transparent 70%),
+    radial-gradient(30% 25% at 60% 15%, rgba(255, 236, 200, 0.4), transparent 70%);
+}
+[data-tema="claro"] .fondo-cv__brillo { background: radial-gradient(circle at 30% 40%, rgba(255, 248, 232, 0.4), transparent 70%); }
+[data-tema="claro"] .fondo-cv__vineta { background: radial-gradient(ellipse at center, rgba(238, 246, 251, 0.35) 30%, rgba(238, 246, 251, 0.7) 100%); }
+[data-tema="claro"] .cielo::after {
+  background:
+    radial-gradient(60vw 50vh at 85% 10%, rgba(255, 248, 232, 0.4), transparent 70%),
+    linear-gradient(180deg, rgba(238, 246, 251, 0.35), rgba(238, 246, 251, 0.8));
+}
+[data-tema="claro"] .cc-nav { background: rgba(248, 251, 255, 0.88); box-shadow: 0 6px 20px -14px rgba(16, 60, 90, 0.35); }
+[data-tema="claro"] .cc-nav__marca img { filter: brightness(0.8) saturate(1.35) contrast(1.1) drop-shadow(0 1px 1px rgba(6, 34, 58, 0.55)); }
+[data-tema="claro"] .cc-nav__links .tema-boton { margin-left: 0.2rem; }
+[data-tema="claro"] .enlace:hover,
+[data-tema="claro"] .enlace:focus-visible { color: #055a4c; text-shadow: 0 0 12px rgba(10, 143, 122, 0.25); }
+[data-tema="claro"] .cvh__tag,
+[data-tema="claro"] .cvh__datos,
+[data-tema="claro"] .contadores span,
+[data-tema="claro"] .disponible p,
+[data-tema="claro"] .formacion p,
+[data-tema="claro"] .tecno__cab p,
+[data-tema="claro"] .grafica figcaption,
+[data-tema="claro"] .mosaico__cab p { text-shadow: none; }
+[data-tema="claro"] .cvh__frase em,
+[data-tema="claro"] .contadores strong,
+[data-tema="claro"] .flota { text-shadow: none; }
+[data-tema="claro"] .cvh__foto img { box-shadow: 0 20px 50px -18px rgba(16, 60, 90, 0.45), 0 0 0 6px rgba(255, 255, 255, 0.85); }
+[data-tema="claro"] .mancha { background: radial-gradient(circle at 30% 30%, rgba(10, 143, 122, 0.28), rgba(26, 111, 181, 0.16) 55%, transparent 72%); }
+[data-tema="claro"] .punto-vivo { box-shadow: 0 0 0 0 rgba(10, 143, 122, 0.6); }
+[data-tema="claro"] .disponible li i { filter: drop-shadow(0 0 6px rgba(10, 143, 122, 0.25)); }
+[data-tema="claro"] .tiempo__linea::before { background: linear-gradient(var(--gw-acento), rgba(10, 143, 122, 0.1)); }
+[data-tema="claro"] .tiempo__nodo { background: #ffffff; box-shadow: 0 0 0 2px var(--gw-acento), 0 0 14px rgba(10, 143, 122, 0.3); }
+[data-tema="claro"] .bloque,
+[data-tema="claro"] .formacion li { box-shadow: var(--gw-sombra); }
+[data-tema="claro"] .barras__riel { fill: rgba(10, 143, 122, 0.08); }
+[data-tema="claro"] .barras__barra { fill: var(--gw-acento); }
+[data-tema="claro"] .anillo__riel { stroke: rgba(10, 143, 122, 0.12); }
+[data-tema="claro"] .anillo__parte { stroke: var(--gw-acento); filter: none; }
+[data-tema="claro"] .columnas__col { fill: var(--gw-acento-2); }
+[data-tema="claro"] .mosaico__item a { box-shadow: 0 10px 26px -10px rgba(16, 60, 90, 0.4); }
+[data-tema="claro"] .mosaico__info { background: linear-gradient(transparent, rgba(255, 255, 255, 0.95)); }
+[data-tema="claro"] .contacto::before { background: radial-gradient(closest-side, rgba(10, 143, 122, 0.12), transparent); }
+[data-tema="claro"] .cc-pie__ola path { fill: rgba(255, 255, 255, 0.7); }
+[data-tema="claro"] .caso__escritorio { box-shadow: 0 20px 44px -18px rgba(16, 60, 90, 0.45); }
+[data-tema="claro"] .caso__celular { border-color: #c8d6e3; box-shadow: 0 12px 28px -12px rgba(16, 60, 90, 0.5); }
+[data-tema="claro"] .caso__recorrido img { box-shadow: 0 8px 18px -8px rgba(16, 60, 90, 0.35); }
+/* Franjas de proyectos del CV */
+[data-tema="claro"] .vit__p a { color: var(--gw-titulo); background: rgba(255, 255, 255, 0.72); box-shadow: inset 0 0 0 1px rgba(10, 143, 122, 0.14), 0 8px 20px -14px rgba(16, 60, 90, 0.35); }
+[data-tema="claro"] .vit__p a:hover,
+[data-tema="claro"] .vit__p a:focus-visible { background: rgba(255, 255, 255, 0.95); box-shadow: inset 0 0 0 1px rgba(10, 143, 122, 0.45), 0 14px 30px -12px rgba(10, 143, 122, 0.35); }
+[data-tema="claro"] .vit__logo { filter: drop-shadow(0 2px 4px rgba(16, 60, 90, 0.2)); }
+[data-tema="claro"] .vit__p--foto a::before { background: linear-gradient(180deg, rgba(255, 255, 255, 0) 20%, rgba(255, 255, 255, 0.94) 85%); }
+[data-tema="claro"] .vit__p--foto a::after { text-shadow: none; padding: 2px 7px; border-radius: 999px; background: rgba(255, 255, 255, 0.9); box-shadow: 0 2px 6px rgba(16, 60, 90, 0.18); }
+
+/* ============================================================
+   IMPRIMIR: siempre claro (js/tema.js además pone data-tema="claro"
+   antes de imprimir). Sin fondos ni canvas.
+   ============================================================ */
+@media print {
+  :root { color-scheme: light; }
+  .background-container, .fondo-cv, .cielo, .fondo-marte__estrellas, .fondo-cv__estrellas { display: none !important; }
+  body { background: #fff !important; color: #111 !important; }
+}

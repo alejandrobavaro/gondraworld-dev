@@ -1,0 +1,12 @@
+/* INCLINACIÓN 3D CON EL MOUSE (22/12) — estilos de js/inclinacion3d.js
+   (los mismos que _Inclinacion3D.scss de la web React). */
+.incl3d--vivo{transform-style:preserve-3d;will-change:transform;transition:transform .6s cubic-bezier(.2,.8,.3,1)}
+.incl3d--vivo.incl3d--encima{transition:transform .12s ease-out}
+.incl3d--vivo [data-prof]{transition:transform .6s cubic-bezier(.2,.8,.3,1);will-change:transform}
+.incl3d--vivo.incl3d--encima [data-prof]{transition:transform .12s ease-out}
+.incl3d--brillo{position:relative}
+.incl3d--brillo::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;
+  background:radial-gradient(circle at var(--luz-x,50%) var(--luz-y,50%),var(--gw-brillo,rgba(100,255,218,.45)) 0%,transparent 55%);
+  mix-blend-mode:soft-light;transition:opacity .4s ease;z-index:3}
+.incl3d--brillo.incl3d--encima::after{opacity:.9}
+@media (prefers-reduced-motion:reduce){.incl3d--vivo,.incl3d--vivo [data-prof]{transition:none;transform:none!important}}

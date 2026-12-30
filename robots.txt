@@ -1,0 +1,9 @@
+# Porfolio de Gondra World Dev — GitHub Pages
+#
+# Tres páginas públicas: el porfolio (/), el CV (cv.html) y los casos de
+# estudio (casos.html). Todo lo que se sirve es público y se quiere indexar.
+# La página de error (404.html) se excluye sola con su meta noindex.
+User-agent: *
+Allow: /
+
+Sitemap: https://alejandrobavaro.github.io/gondraworld-dev/sitemap.xml
